@@ -1,8 +1,8 @@
 # Soạn bài học tương tác "48 nguyên lý khai cuộc" (Triệu Hâm Hâm)
 
 Mục tiêu: mỗi video trong `video/` thành một thư mục
-`bai-NN/` (NN hai chữ số), giống `bai-02` (mẫu chuẩn — ĐỌC `bai-02/data.js` TRƯỚC).
-Bạn CHỈ viết `bai-NN/data.js`. `index.html`, `app.js`, `style.css`, `tranh/` do công cụ sinh ra — không sửa tay,
+`bai-hoc/bai-NN/` (NN hai chữ số), giống `bai-hoc/bai-02` (mẫu chuẩn — ĐỌC `bai-hoc/bai-02/data.js` TRƯỚC).
+Bạn CHỈ viết `bai-hoc/bai-NN/data.js`. `index.html`, `app.js`, `style.css`, `tranh/` do công cụ sinh ra — không sửa tay,
 không sửa `tpl/`, `tools/`, và không đụng tới thư mục bài của người khác.
 
 SP = _cong-cu
@@ -26,7 +26,7 @@ SP = _cong-cu
 - Thế cờ không bắt đầu từ thế xuất phát: dùng `fen` (10 hàng từ trên xuống, cách bằng "/", chữ hoa là Đỏ, "." là ô trống — đúng định dạng timeline in ra),
   hoặc `pre: [...]` (các nước đi ngầm từ thế xuất phát, không hiện trong danh sách nhưng số thứ tự nước vẫn tính tiếp). Với `fen` mà Đen đi trước, thêm `ply: 1`.
 
-## Cấu trúc data.js (xem bai-02/data.js)
+## Cấu trúc data.js (xem bai-hoc/bai-02/data.js)
 ```js
 (function (g) {
   g.LESSON = { no: N, title, lede, source: 'Bài N – <tên video>', art: { key: {file:'tranh/key.jpg', w, h, title, by, comp, chess, ov, tall?} },
@@ -67,10 +67,10 @@ Nét vẽ `ov` trên tranh: cùng các loại nhưng toạ độ tính theo % ch
 - BẮT BUỘC xem ảnh (Read tệp jpg; nên thu nhỏ trước: `ffmpeg -v error -y -i SP/pool/x.jpg -vf scale=700:-1 SP/tmp/x.jpg`; không ghi gì ra /tmp) trước khi đặt toạ độ `ov` cho tranh mới. Ảnh dọc (cao > 1,2 × rộng) đặt `tall: true`.
 
 ## Dựng và kiểm tra (bắt buộc cho từng bài)
-1. `node SP/tools/mk.js bai-NN` — kiểm tra luật đi quân của mọi biến, sinh index.html/app.js/style.css, chép tranh.
+1. `node SP/tools/mk.js bai-hoc/bai-NN` — kiểm tra luật đi quân của mọi biến, sinh index.html/app.js/style.css, chép tranh.
    Phải ra "OK". Đọc mục "ĐỐI CHIẾU VIDEO": mỗi biến cho biết bao nhiêu thế của nó trùng với thế nhận dạng trong video. Tỉ lệ thấp hoặc "THẾ CUỐI KHÔNG THẤY TRONG VIDEO" → xem lại biến đó
    (chấp nhận được nếu đoạn video đó bị nhiễu và bạn đã đối chiếu bằng lời thoại/khung hình).
-2. `zsh SP/tools/shot.sh bai-NN <số phần> [end]` → in đường dẫn ảnh chụp; Read để xem. Xem ít nhất 2 phần (1 phần có 'end' để thấy thế cuối + tranh). Sửa nếu chữ tràn, nét vẽ lệch, tranh đặt nét sai chỗ.
+2. `zsh SP/tools/shot.sh bai-hoc/bai-NN <số phần> [end]` → in đường dẫn ảnh chụp; Read để xem. Xem ít nhất 2 phần (1 phần có 'end' để thấy thế cuối + tranh). Sửa nếu chữ tràn, nét vẽ lệch, tranh đặt nét sai chỗ.
 3. Làm XONG HẲN từng bài (data.js → mk OK → xem ảnh) rồi mới sang bài kế.
 
 Báo cáo cuối: với mỗi bài một dòng — tên bài, số phần, kết quả đối chiếu video, điểm nào còn chưa chắc.

@@ -1,4 +1,4 @@
-// node _cong-cu/tools/gop.js : gộp nội dung 48 bài vào một tệp 48-bai.html ở thư mục gốc (tranh vẫn nằm trong bai-NN/tranh/).
+// node _cong-cu/tools/gop.js : gộp nội dung 48 bài vào một tệp 48-bai.html ở thư mục gốc (tranh vẫn nằm trong bai-hoc/bai-NN/tranh/).
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..', '..'), TPL = path.resolve(__dirname, '..', 'tpl');
 const load = f => { const w = {}; new Function('window', fs.readFileSync(f, 'utf8'))(w); return w; };
@@ -6,7 +6,7 @@ const pad = n => String(n).padStart(2, '0');
 
 // ---- Bài 1: chuyển từ định dạng riêng (window.XQ) sang định dạng chung ----
 function lesson1() {
-  const X = load(path.join(ROOT, 'bai-01/data.js')).XQ;
+  const X = load(path.join(ROOT, 'bai-hoc/bai-01/data.js')).XQ;
   const mv = a => a.map(o => [...o.m, o.note || '']);
   const MAIN = mv(X.MAIN), ring = (x, y, warn) => ({ t: 'ring', at: [x, y], rpx: 29, warn });
   return { no: 1, title: 'Cách học khai cuộc tốt nhất', lede: 'Khai cuộc là xác định chiến lược: chọn nơi quyết chiến, rồi dồn quân đến đó nhanh hơn đối thủ.',
@@ -62,8 +62,8 @@ function lesson1() {
 }
 
 const lessons = [lesson1()];
-for (let n = 2; n <= 48; n++) lessons.push(load(path.join(ROOT, 'bai-' + pad(n), 'data.js')).LESSON);
-for (const L of lessons) for (const k in L.art) { const a = L.art[k]; a.file = 'bai-' + pad(L.no) + '/' + a.file; if (!fs.existsSync(path.join(ROOT, a.file))) throw new Error('thiếu ' + a.file); }
+for (let n = 2; n <= 48; n++) lessons.push(load(path.join(ROOT, 'bai-hoc', 'bai-' + pad(n), 'data.js')).LESSON);
+for (const L of lessons) for (const k in L.art) { const a = L.art[k]; a.file = 'bai-hoc/bai-' + pad(L.no) + '/' + a.file; if (!fs.existsSync(path.join(ROOT, a.file))) throw new Error('thiếu ' + a.file); }
 
 // ---- Khung: bỏ chữ Việt trên quân cờ, thêm chọn bài ----
 let app = fs.readFileSync(path.join(TPL, 'app.js'), 'utf8');
