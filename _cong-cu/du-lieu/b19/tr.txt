@@ -1,0 +1,325 @@
+[0:00] Chào các bạn kỳ hiểu, mấy bài giảng trước chúng ta đã nói về pháo phong xa và ngoại mã phong xa. Thực ra, chiến trường chính của chúng đều giống nhau. Đó là các lộ 2. Lộ 8, tức là cái mà chúng ta thường gọi là lộ xe. Bài giảng này chúng ta chủ yếu nói về lộ trong. Bởi vì chúng ta biết, xe này ngoài đường thẳng là các lộ 2, lộ 8. Một yếu đạo khác trên đường thẳng chính là lộ trong.
+[0:30] Tác dụng mà xe phát huy ở lộ trong là vô cùng quan trọng
+[0:33] Vì đã quan trọng như vậy thì không thể nào có thể dễ dàng chiếm được
+[0:37] Tất yếu sẽ liên quan đến một số kỹ xảo tranh đoạt
+[0:40] Trước khi bắt đầu, mong các kỳ hữu hãy dành chút thời gian ủng hộ kênh bằng cách nhấn like, theo dõi kênh và chia sẻ video bài giảng cho bạn bè đồng hữu
+[0:49] Được rồi, chúng ta hãy xem ván cờ này trước
+[0:52] Đỏ đi pháo 2 bình 5, đèn mã 2 tấn 3, đỏ lên mã 2, đèn pháo 8 bình 6, đây là một biến của thế phản công mã
+[0:59] Tiếp theo, đỏ đã chọn xe 1 tấn 1
+[1:02] Bên kia nói chung là mã 8 tấn 7
+[1:04] Đỏ xe 1 bình 4
+[1:06] Ở đây nói đến hoành xa, chúng ta biết, chiếm lộ trong sẽ có 2 lựa chọn
+[1:11] Hoặc là lộ 4, hoặc là lộ 6
+[1:14] Lúc này đỏ thường sẽ chiếm lộ 4
+[1:17] Nguyên nhân thứ nhất là có thể kiềm chế pháo của đối phương
+[1:20] Nguyên nhân thứ 2 là để giữ sự cân bằng 2 cánh
+[1:24] Nếu không sau khi xe 1 bình 6, cánh phải sẽ có vẻ tương đối trống trải
+[1:28] Được rồi, đây là biến hóa thông thường, nhưng hôm nay chúng ta sẽ nói về một biến hóa khá bất thường
+[1:34] Đó là xe 9 tấn 1
+[1:36] Vậy sau khi đen xe 9 tấn 1 này, đỏ đã đi nước gì?
+[1:41] Chính là nước xe 1 bình 6
+[1:42] Lúc này rõ ràng cũng không có khả năng đi xe 1 bình 4
+[1:46] Bởi vì sau khi đỏ xe 1 bình 4
+[1:49] Đen sẽ trích thuận theo tự nhiên xe 9 bình 4 chiếm giữ được lộ này
+[1:54] Đỏ nếu nhảy mã 8 tấn, đen có thể bổ sỉ 4 tấn 5
+[1:57] Chúng ta biết, hoành xa đối chiến với phản công mã
+[2:00] Đỏ về đại thể là phải tấn công ở trung lộ
+[2:03] Nhưng sau khi xe này của đen chiếm giữ lộ 4
+[2:06] Giả sử trung binh của đỏ tiếp tục sông lên
+[2:09] Đen có thể trực tiếp xe 4 tấn 5, chiếm giữ tuyến tốt
+[2:13] Chặn lại, điều này đối với đỏ mà nói, áp lực là vô cùng lớn
+[2:17] Nếu đỏ cương quyết tấn mã 7 tiếng 5
+[2:19] Đen có thể sẽ đi trước một nước pháo 2 tấn 4
+[2:22] Nước sau, xe 4 bình 3 bắt tốt
+[2:25] Tấn công mã, chúng ta biết bàn đầu mã phụ thuộc vào hai con mã này, phải không? Một khi bị tấn công, sẽ tương đối đau đầu, vì vậy cách đi này là đỏ không muốn chấp nhận, cũng vì thế, sau khi đen xe 9 tấn 1, đỏ thuận theo tự nhiên đã đi một nước xe một bình 6.
+[2:40] Chúng ta biết, thông thường, nếu một bên đã ra hoành xa, bên kia sẽ không ra hoành xa. Bởi vì việc tranh chiếm lộ trong, luôn là ai đến trước. Người đó chiếm yêu thế, việc gì cũng có trước có sau, phải không? Điều quan trọng hơn là lộ trong này tuy có hai đường. Nhưng thông thường, trong một cuộc diện, vẫn có thể phân biệt được nặng nhẹ, quan trọng và không quan trọng.
+[3:02] Ví dụ như, lúc này đỏ xe 1 bình 6 tỏ ra tương đối quan trọng
+[3:07] Bởi vì xe này của đen bây giờ, nó không thể bình 6, phải không?
+[3:11] Bởi vì nếu bình 6, bị pháo chặn, nếu không thể bình 6, nó bình 4 lại bị chiếm mất rồi
+[3:16] Vậy có nghĩa là, hoành xa này của đen ra, sau khi bị đỏ chiếm trước, nó đã không còn mục đích
+[3:22] Vậy vấn đề là
+[3:23] Tại sao đen biết rõ?
+[3:26] Sau khi ra hoành xa, đối phương sẽ chiếm giữ lộ này, lại vẫn kiên trì nâng hoành xa
+[3:30] Lẽ nào đen thiếu tỉnh táo sao?
+[3:33] Trong tình huống bình thường, có lẽ thực sự sẽ nghĩ như vậy
+[3:36] Nhưng phải biết rằng, trong các giải đấu chính thức, các cao thủ hàng đầu cầm quân đen chơi cục diện này không phải là ít
+[3:42] Như Vương Thiên Nhất, Hướng Ngân Xuyên, Uông Dương, v.v. đều đã từng chơi
+[3:47] Và thành tích cũng không tồi, xem ra vẫn có lý lẽ nhất định
+[3:51] Vậy lý lẽ ở đâu?
+[3:53] Nước cờ tiếp theo rất quan trọng
+[3:54] Đen tiếp tục đi một nước xe 1 tấn 1, đen liền ra bá vương xa
+[3:58] Mục đích vô cùng rõ ràng
+[3:59] Chính là chuẩn bị giành giật lộ trông
+[4:01] Đối với hoành sa mà nói
+[4:03] Lộ trông là đường ra tốt nhất
+[4:05] Điều này chúng ta cũng đã nói đi nói lại
+[4:07] Vì vậy lộ trong một ngày nào đó nhất định
+[4:10] Sẽ biến thành nơi binh gia phải tranh đoạt
+[4:11] Hai bên tất yếu sẽ ở trên lộ trông này
+[4:14] Giao tranh một mất một còn
+[4:15] Không nhượng bộ
+[4:16] Ván này
+[4:17] Đèn rõ ràng đã nhắm vào lộ trông này
+[4:19] Được rồi
+[4:20] Bây giờ quyền lựa chọn nằm ở đó
+[4:22] Đỏ nên triển khai công thế như thế nào
+[4:24] Theo bài bản truyền thống
+[4:25] Là phải tấn công ở trung lộ
+[4:27] Nhưng vì đỏ bây giờ sau xe 1 bình 6
+[4:29] Đã để lại một vấn đề nhỏ
+[4:31] Đó là bây giờ không thích hợp đi mã 8 tấn 7 nữa
+[4:33] Bởi vì anh xe 1 bình 4
+[4:35] Anh tất nhiên thuận theo tự nhiên có thể nhảy mã
+[4:38] Tương lai tấn trung binh
+[4:39] Tạo thế bàn đầu mã
+[4:40] Nhưng bây giờ nếu đỏ mã 8 tấn 7i
+[4:43] Đèn có thể sẽ pháo 6 tấn 5
+[4:45] Nước này tương đối đau đầu
+[4:46] Kế hoạch tấn công trung lộ của đỏ đã phá sản
+[4:49] Vì vậy lúc này mã 8 tấn 7 là không được
+[4:52] Không nhảy được thì có vấn đề
+[4:53] Lúc này nếu vội vàng song lên
+[4:55] Cảm giác quân lực phía sau theo lên có chút chậm
+[4:57] Cảm giác có chút không ổn
+[4:59] Vậy lúc này làm thế nào?
+[5:01] Vẫn có cách
+[5:02] Đỏ lúc này đã chọn một nước pháo 8 bình 7
+[5:05] Nước pháo 8 bình 7 này trông có vẻ bình thường
+[5:08] Thực tế là một mũi tên trúng 3 con chim
+[5:10] Con chim thứ nhất là chuẩn bị pháo 7 tấn 4
+[5:13] Chỉ một chút lợi thế, rất rõ ràng
+[5:15] Thứ hai là
+[5:17] Sau khi pháo này bình xong
+[5:18] Chờ khi đen đổi xe
+[5:19] Đỏ có thể cũng nối thành một bá vương xa
+[5:22] Đây là mục đích thứ hai
+[5:23] Bởi vì sau khi pháo này bình xong
+[5:25] Mã sẽ không bị pháo đen đánh mất
+[5:27] Con chim thứ 3 là
+[5:28] Tương lai sau khi pháo này phóng ra
+[5:30] Mới có mã 8 tấn 7
+[5:31] Không đến nổi bị họ pháo 6 tấn 5 bắt đôi
+[5:34] Đây là một nước cờ hay
+[5:36] Một mũi tên trúng 3 con chim
+[5:38] Được rồi, sau pháo 8 bình 7
+[5:40] Đen rõ ràng không thể đổi xe lúc này
+[5:42] Nếu lúc này bình xe đổi
+[5:44] Sẽ xuất hiện vấn đề gì
+[5:45] Đỏ xe 9 tấn 1 trước
+[5:47] Đen tượng 3 tấn 5 không bay được nữa
+[5:49] Vì vậy tiếp theo
+[5:50] Nếu đỏ pháo 7 tấn 5 đánh tốt
+[5:52] Tượng này có chút khó xử
+[5:53] Nên chắc chắn phải bay trước một tượng
+[5:55] Đỏ tấn pháo ăn tốt
+[5:57] Đen xe 9 bình 4
+[5:58] Qua đây, đỏ xe 9 tấn 1
+[6:01] Giữ lại
+[6:01] Được rồi, lúc này
+[6:02] Hai xe của hai bên ở trên lộ trong này
+[6:05] Đã triển khai tranh đoạt quyết liệt
+[6:06] Đây là một màn kịch hay
+[6:08] Được rồi, bây giờ đối với bên đen
+[6:10] Việc cấp bách dường như là phải đưa mã này ra
+[6:13] Phải không?
+[6:14] Vì vậy phải tốt 7 tấn 1
+[6:15] Nước cờ này cũng rất quan trọng
+[6:17] Đỏ đã đi binh 5 tấn 1
+[6:19] Đen mã 8 tấn 7
+[6:21] Đỏ mã 8 tấn 7
+[6:23] Cục diện hiện tại đã rất rõ ràng, hai bên ở trên lộ trong này cũng không dám hành động thiếu suy nghĩ
+[6:29] Ai cũng không dám ra tay trước, ra tay trước, lộ trong này sẽ mất đi
+[6:34] Bên đỏ, hướng tấn công vẫn là ở trung lộ
+[6:37] Quán triệt tư duy cơ bản
+[6:39] Bên đen, bây giờ mã lộ 7 này có thể nhảy lên, mặt khác, đen cũng đang cân nhắc
+[6:45] Làm thế nào để kiềm chế thế công của anh ở trung lộ?
+[6:48] Đây là cục diện của toàn bộ khai cuộc
+[6:50] Đi đến đây, trong các giải đấu, đèn đại khái đã xuất hiện 2 cách đi. Thứ nhất là mã 7 tấn 6. Thứ hai là pháo 2 tấn 4. Chúng ta chủ yếu chọn nước pháo 2 tấn 4 để nói một chút. Sau pháo 2 tấn 4, đỏ vẫn kiên quyết, đưa tốt giữa này qua sông. Đèn ăn tốt, đỏ mã 3 tấn 5. Điều này tất nhiên cũng rất bình thường.
+[7:11] Đèn pháo 6 tấn 1, nước cờ này là chuẩn bị đưa pháo vào trung lộ, đối với thế công trung lộ của đỏ, tiến hành một sự kiềm chế
+[7:19] Đỏ pháo 5 tấn 3 đánh tốt, đèn bình pháo theo kế hoạch, đỏ tượng 3 tấn 5, lúc này, đèn vẫn chưa lên sỉ, nên sỉ 4 tấn 5
+[7:28] Sau khi bổ sỉ xong, có nước dọa đánh mã, đỏ đi trước một nước binh 7 tấn 1, lúc này, cũng không thích hợp trực tiếp lao mã lên, cảm giác có chút vội vàng
+[7:37] Đen chỉ cần xe 4 tấn 1, giữ mã này lại trước, nước sau họ còn có nước xe 1 bình 4, đỏ tương đối khó xử.
+[7:44] Vì vậy, binh 7 tấn 1 vẫn là lựa chọn không ngoan.
+[7:47] Sau khi binh 7 tấn 1, đen đã chọn pháo 2 bình 7 bắt tốt, đỏ xe 9 bình 8.
+[7:53] Nước xe 9 bình 8 này, mọi người tuyệt đối đừng dễ dàng bỏ qua.
+[7:56] Ở đây ẩn chứa rất nhiều điều tin dịu.
+[7:58] Chúng ta phải biết, tình huống 4 xe đang tranh giành lộ trong này, trong thực chiến, cũng không phải là ít cặp.
+[8:04] Vấn đề chính vẫn là lộ trong này quá quan trọng
+[8:07] Tinh túy của nó nằm ở chỗ ai ăn trước, người đó thiệt
+[8:11] Lý lẽ này cũng rất dễ giải thích
+[8:14] Bởi vì hai bên đã là giành vật lộ trong, tự nhiên lại nhường lộ trong này ra là không hợp lý
+[8:20] Bởi vì đã muốn nhường thì lúc trước đã không phải tranh giành, phải không?
+[8:24] Vì vậy lộ trong này giống như thái độ của chúng ta đối với những kẻ xâm lược ngoại bang là tất đất không nhường
+[8:30] Nhưng bốn con xe cứ để như vậy, dường như cũng không phải là một giải pháp, phải không? Vẫn phải có tác dụng, vì vậy hai bên, đang đấu trí đấu dũng, xem ai không giữ được bình tĩnh trước, đỏ xe 9 bình 8, thực ra là đã phát đi một tín hiệu
+[8:44] Chính là anh bây giờ ăn tôi, có nghĩa là, xe 9 bình 8 của tôi là đi vô ích, tương đương với việc là đã cho không đối phương một nước tiên
+[8:52] Theo lý mà nói, thành ý này, cũng tương đối lớn rồi, phải không?
+[8:57] Tôi tương đương với việc tốn một nước cờ, để chiếm lộ trong này, dù sao thì trong thực chiến, giá trị của một nước tiên, vẫn rất lớn
+[9:04] Nhưng ở đây, chính lộ trong này, quả thực vô cùng quan trọng, đến nổi, đèn đối mặt với thành ý lớn của đỏ, cuối cùng vẫn phải nhịn, đã không ăn
+[9:13] Chúng ta hãy xem trước, nếu như đen không nhịn được mà ăn trước, sẽ có hậu quả gì?
+[9:18] Được rồi, sau khi đen ăn, đỏ ăn lại, tuy nói là đã nhường một nước tiên, nhưng đã chiếm được lộ này trước, sau khi đổi xe xong, xe này của đen, cũng chỉ có lộ 2 này thôi, sau khi đen xe 1 bình 2, đỏ thuận thế, đã đưa mã 5 này tấn 6 xong lên, mã này một khi xong lên, đen nếu như bình xe khống chế
+[9:36] Đỏ có thể xem xét, đi một nước xe 6 tấn 2, bởi vì đối với đỏ mà nói, lúc này xe mã bị khống chế, thật ra vấn đề không lớn, bởi vì đen về cơ bản không có khả năng đi tấn công mã này, phải không?
+[9:49] Bởi vì hai pháo đều ở phía trên mà, họ không thể lùi về tuyến đáy để đánh anh
+[9:54] Được rồi, sau khi phi mã lên, đỏ tương lai có thể mã 7 tấn 8, rồi binh 7 tấn 1, vừa có thể tỏa căng cho xe, vừa có thể iểm trợ tiến công
+[10:02] Tóm lại, xe này của đen, trên danh nghĩa là đã phong tỏa xe mã của đỏ, trên thực tế là đã bị đỏ phong tỏa, không thể ra được nữa, vì vậy cũng không muốn dùng xe này để cản lắm
+[10:13] Cách đi hiệu quả hơn là pháo 5 bình 4 để cản mã bắt xe, cản như thế này, đỏ sẽ đi một nước xe 6 bình 4, đèn xe 2 tấn 5, chiếm giữ tuyến tốt này, đỏ bộ trước một sỉ
+[10:25] Thế cờ này rốt cuộc như thế nào? Thực ra chúng ta phân tích kỹ ra
+[10:29] Đèn rất thiệt thòi, bởi vì vị trí ở tiền tuyến của đỏ là vô cùng vững chắc
+[10:36] Tương lai binh 7 tấn 1 sông lên, tất cả các quân đều có căng, tiếp theo cũng có thể từ từ tiến quân
+[10:42] Còn đen bây giờ, không gian phát triển, thực ra có hạn, mọi người cũng có thể suy nghĩ một chút, thế cờ này dù để đen đi, cũng không biết có nước cờ hay nào để đi
+[10:51] Quân pháo này không ra được, vì vậy, thế cờ này đen tương đối thiệt thòi, cũng chính vì thế, đó sau khi đã thể hiện thành ý to lớn như thế, đen vẫn mặc kệ, không hề ăn
+[11:02] Quay về thực chiến, đèn đã đi một nước pháo 7 bình 8. Nước pháo 7 bình 8 này, chính là muốn tùy thời cơ xem, có khả năng chiếu một nước rồi thoái một bắt xe không, ép anh phải ăn trước, hoặc là pháo 8 thoái 2, tiến hành một cuộc đổi quân để đơn giản hóa, một tư duy như vậy, để giảm bớt một chút áp lực.
+[11:20] Lúc này bên đỏ, có chút không giữ được bình tĩnh, trong thực chiến, đỏ đã trực tiếp ăn xe trước.
+[11:25] Đỏ sở dĩ ăn là cho rằng xe này đã ở lộ 8, tương lai có thể xe 8 tấn 6 tấn công mã này, nhưng ván này, đỏ chính vì một sai lầm như vậy, đã làm mất hết tiên thủ.
+[11:37] Trong thực chiến, đen ăn lại xe, khi đỏ tấn xe đuổi bắt mã, đen đã đi một nước xe 4 tấn 5, nước này rất khéo léo, đã kiềm chế được thế công của đỏ.
+[11:47] Được rồi, tiếp theo, một số nước đi cụ thể
+[11:50] Tôi cũng đã đặt ván thực chiến này
+[11:52] Ở bên dưới, có thể tham khảo
+[11:54] Tóm lại, đi đến đây, đỏ đã mất hết tiên thủ
+[11:57] Quay lại đây, vậy vấn đề là lúc này bên đỏ
+[12:00] Nếu chọn không ăn xe, thì nên đi gì?
+[12:03] Đỏ tất nhiên là vẫn phải kiên nhẫn
+[12:04] Tiếp tục dằn co, nên đi một nước binh 7 tấn 1
+[12:08] Tường đối thỏa đáng
+[12:09] Sau binh 7 tấn 1, rất rõ ràng
+[12:11] Đèn có thể bay tường đạp tốt
+[12:13] Vậy tại sao đỏ lại vẫn sông lên?
+[12:15] Tính toán của đỏ, thật ra rất sâu xa
+[12:18] Lúc này bên đỏ, đã không còn chú trọng vào lộ trong này nữa
+[12:22] Lúc này bên đỏ, sẽ đi một nước xe 6 bình 2, bắt pháo
+[12:26] Bởi vì lúc này, đỏ phát hiện, pháo này của đen, có vấn đề
+[12:30] Lúc này, đen nếu pháo 8 bình 7, đỏ xe 2 tấn 2 bắt một nước
+[12:34] Mọi người phát hiện, pháo này không còn đường thoát
+[12:37] Có kỳ hữu hỏi, mặc dù pháo này của tôi không có đường
+[12:40] Lúc này tôi không phải còn có thể tấn tốt 7 sao?
+[12:43] Nhưng đỏ lúc này chỉ cần mã bắt tốt, đen dù anh có chiếu, rồi bình qua né đi, mã này của đỏ có thể tấn 4 hoặc tấn 2, lúc nào cũng có thể lao vào ngòa tàu, đối với đen mà nói, mới là đòn tấn công chí mạng thực sự
+[12:56] Vì vậy khi bị xe 6 bình 2 truy bắt, đen không thể pháo 8 bình 7 như thế, mà có một hướng đi khác, là pháo 8 bình 6, bên này có vấn đề, đỏ có thể tấn xe dọa bắt mã, đen lên xe phòng thủ, đỏ tiếp tục xe 8 bình 4 lại dọa bắt pháo
+[13:11] Lúc này bên đen, nếu là pháo 6 bình 7, đỏ còn có thể tiếp tục bình xe bắt, cái này đau đầu rồi, phải không? Pháo này, lại chỉ có thể quay về, rồi đỏ trực tiếp ăn tốt 7 tấn công lên, pháo này không mất, mã này mất, cái này rất đau đầu.
+[13:27] Vậy quay lại đây, nếu không đi pháo 6 bình 7, cũng chỉ có xe 4 bình 6, rồi đỏ thuận thế lại đi một nước mã 7 tấn 6, thừa thắng xong lên. Tóm lại, bên đen, là cực kỳ bị động, rất khó xử.
+[13:40] Vì vậy, nước binh 7 tấn 1 này trước đó của đỏ, vô cùng lợi hại
+[13:44] Đây là một thủ đoạn để đỏ giữ tiên thủ
+[13:47] Được rồi, đi đến đây, chúng ta hãy tóm tắt lại một chút
+[13:50] Chính là tình huống song xe dành lộ trong, nói chung, là ai ăn trước, người đó thiệt
+[13:55] Nguyên nhân chính là ai ăn trước lộ trong đó, đã chủ động nhường lộ đó cho đối thủ
+[14:01] Vì chúng ta là dành dập lộ trong, việc chủ động nhường đi, dù sao cũng là điều không hợp lý lắm
+[14:06] Được rồi, còn một tình huống nữa là hai bên thực sự dằn co, đều không muốn ăn
+[14:12] Vậy phải làm sao? Chúng ta hãy lấy một ví dụ tương đối thú vị
+[14:15] Ví dụ này xảy ra trong thế thuận pháo
+[14:18] Đỏ đã đi một nước binh 3 tấn 1, chủ động hoãn khai cuộc
+[14:22] Đen nhảy mã, đỏ nhảy mã, lúc này bên đỏ, đã hình thành thế lưỡng đầu xa
+[14:27] Đen nâng một hoành xa, sau khi đen hoành xa, đỏ cũng nâng một hoành xa
+[14:31] Như chúng ta đã nói, hai bên chắc chắn sẽ ở trên lộ trông, phải tranh đoạt một phen
+[14:37] Vậy thì, lộ trông này, đối với cả hai bên, quả thực đều tương đối quan trọng
+[14:42] Bởi vì, lộ trông này, ảnh hưởng trực tiếp đến, hai con mã của hai bên
+[14:47] Bởi vì hai con mã này, tương đối mà nói, là tương đối yếu, không có quân lực bảo vệ
+[14:54] Vì vậy ai giành được lộ trông này trước, người đó có cơ hội tấn công một trong hai con mã này
+[14:59] Được rồi, bây giờ, đen đã chuẩn bị, tranh chiếm lộ trong
+[15:03] Vì vậy đã xe 8 tấn 4 nâng một tuần hạ xa
+[15:06] Khi đỏ xe 1 bình 6, đen đi một nước xe 8 bình 4
+[15:09] Đen rõ ràng là không nhượng một bước, nhường là khó chịu
+[15:13] Qua đây xong
+[15:14] Đen thậm chí không còn là dằn co nữa, mà là ép buộc
+[15:18] Bởi vì đỏ bây giờ bắt buộc phải có động thái
+[15:20] Đúng như câu nói, mềm nắng, rắn buông, mẫu chốt là phải xem đúng thời cơ
+[15:26] Lúc này, đỏ nên nắm, hay nên buông?
+[15:30] Rõ ràng vẫn nên buông
+[15:31] Bởi vì lộ trong này, thực sự quá quan trọng
+[15:34] Nhưng quan trọng là buông như thế nào lại là một vấn đề lớn
+[15:37] Lúc này, về phía bên đỏ, dường như cũng không có lựa chọn nào tốt
+[15:42] Anh không ăn họ, thì họ thiệt anh
+[15:45] Anh ăn họ, người ta được nước tấn công lên
+[15:48] Lộ trong này, cũng là nên tuyên bố từ bỏ, phải không?
+[15:51] Trông có vẻ, đỏ bây giờ chỉ có thể nhẫn nhịn chấp nhận
+[15:54] May mắn là lúc này, Đỏ đã phát hiện ra một ngước cờ thần sâu. Xin lưu ý, đoạn tiếp theo sẽ vô cùng đặc sắc. Trong thực chiến, Đỏ đã đi như thế nào? Đó chính là nước thượng tướng, tướng 5 tấn 1. Đỏ là thà lên tướng, cũng không muốn nhường lộ trong này. Thể hiện một thái độ cực kỳ cứng rắn. Tất nhiên ở đây chúng ta phải nói rõ trước, nước đi này, mọi người nhất định phải thận trọng, nói chung.
+[16:18] Giai đoạn khai cuộc
+[16:20] Nếu chủ động lên tướng, kiểu như thế này, đều bị cho là hành vi không biết chơi cờ
+[16:25] Nhưng đối với cao thủ mà nói, không có đúng sai, chỉ có lợi và hại
+[16:29] Chỉ vì lộ trông, quá quan trọng như vậy, việc lên tướng lại có thể giúp chiếm được yếu đạo, thì nó đã có giá trị
+[16:36] Bởi vì lên tướng súng tướng, cũng chỉ là hai nước cờ
+[16:40] Về mặt toán học mà nói, hiệu suất của hai nước cờ và giá trị của lộ trông
+[16:44] Nếu là một phép so sánh, Đỏ cho rằng giá trị của lộ trong vẫn lớn hơn hai nước cờ thì cũng là điều có thể chấp nhận được
+[16:51] Vậy sau khi Đỏ lên tướng, chúng ta hãy xem vài biến hóa
+[16:54] Thứ nhất, tất nhiên đen chỉ có thể ăn thôi, Đỏ cũng ăn, Đen tiếp tục tấn xe bắt, Đỏ ra tướng bắt lại xe
+[17:01] Một cuộc diễn như vậy, Đỏ cho rằng vẫn tương đối chiếm yêu
+[17:05] Điều này quả thực cũng rất rõ ràng, bởi vì thế lưỡng đầu xa này đã kiềm chế được hai mã của Đen
+[17:10] Trong cờ mã pháo, hai mã của đỏ đã khai thông
+[17:13] Hai mã của đen chưa mở
+[17:15] Yêu thế này đã tương đối rõ ràng
+[17:17] Biến hóa thứ hai
+[17:18] Thứ hai là đen có khả năng không cần đối phó được không
+[17:21] Tất nhiên cũng có khả năng
+[17:23] Nhưng lúc này không đối phó
+[17:25] Quả thực không biết đi nước gì
+[17:26] Anh không thể nào tấn binh biên chứ
+[17:28] Và lúc này, anh cũng không thể đổi binh
+[17:31] Bởi vì nếu đổi binh, tôi ăn luôn
+[17:33] Xe này của anh không ăn qua được
+[17:34] Đây là một nhược điểm của việc đen kết nối xe theo đường thẳng
+[17:37] Xe bên này, sẽ bị ăn không
+[17:39] Anh lúc này tấn binh lên đổi, tương đương với việc để người ta ăn không, vì vậy, cũng không dễ chờ.
+[17:45] Vì vậy trong thực chiến, đèn đã chọn xe 4 tấn 1.
+[17:49] Nước cờ này vẫn tương đối dài dặn, bởi vì nước xe 4 tấn 1 này.
+[17:53] Giả sử anh đi mã 3 tấn 4, đèn có thể đi một nước xe 4 bình 6 chặn một nước, xe này đã có căng.
+[17:59] Anh nếu tấn công lên, người ta thuận thế pháo 2 bình 4 lại đánh vào, tương đương với một cuộc đổi quân chủ động.
+[18:05] Đèn vẫn chiếm một chút lợi thế.
+[18:07] Vì vậy nước hậu xe tấn 1 này của đen
+[18:09] Cũng là một chiêu thức tương đối cao cấp
+[18:11] Lúc này bên đỏ
+[18:12] Đã rất đơn giản đổi cách đi
+[18:14] Trực tiếp ăn xe lên
+[18:16] Đen ăn lại
+[18:17] Đỏ xe 9 bình 6
+[18:18] Tiếp tục đổi quân
+[18:19] Lúc nãy đen không muốn đổi
+[18:21] Bây giờ chắc chắn cũng không muốn đổi
+[18:23] Vì vậy chỉ có thể né đi
+[18:25] Được rồi
+[18:25] Một khi né đi
+[18:26] Đỏ tất nhiên thuận lợi
+[18:28] Đưa tướng hồi cung
+[18:29] Dù sao ở trên quả thực cũng không an toàn
+[18:31] Đi đến đây
+[18:32] Chúng ta phát hiện một chuyện thần kỳ
+[18:34] Đó là
+[18:35] Đỏ lên tướng
+[18:36] Súng tướng, rõ ràng đã thiệt 2 nước cờ
+[18:39] Nhưng nhìn tổng thể, đỏ lại không thua thiệt
+[18:41] Mọi người hãy quan sát một chút, rốt cuộc đã xảy ra chuyện gì?
+[18:45] Tại sao đỏ lại không thiệt?
+[18:47] Chúng ta hãy đếm số nước đi trước
+[18:48] Đỏ đã đi xong mã 1 pháo
+[18:50] 3 bước này cộng với 2 binh, là 5 bước
+[18:53] Cộng với hoành sa này, 7 bước
+[18:55] Còn đen, xong mã pháo 3 bước
+[18:57] Xe 9 bình 8, xe 8 tấn 4
+[19:00] Cộng lại lại chỉ có 5 bước
+[19:02] Đỏ lại có 7 bước
+[19:03] Bây giờ đến lượt đen đi, tức là
+[19:05] Đỏ vẫn chiếm một chút lợi thế
+[19:07] Đây là một hiện tượng vô cùng thân kỳ
+[19:10] Các bạn kỳ hiểu
+[19:12] Cũng có thể suy nghĩ về vấn đề này
+[19:13] Hãy viết câu trả lời của mình vào phần bình luận bên dưới
+[19:16] Để làm một bài tập về việc bố trí quân hiệu quả
+[19:19] Được rồi
+[19:20] Chúng ta hãy tổng kết lại
+[19:21] Bài giảng này
+[19:22] Chúng ta chủ yếu nói về
+[19:24] Một số kỹ xảo dành dật lộ trong
+[19:26] Ở ví dụ đầu tiên
+[19:27] Đã nói rất rõ ràng
+[19:28] Dành dật lộ trong
+[19:29] Nhiều khi
+[19:30] Chính là so kè sự kiên nhẫn
+[19:32] Ai ăn trước
+[19:33] Người đó thiệt
+[19:34] Ván cờ này
+[19:35] Lại là một ví dụ ngoại lệ khác, một bên thậm chí sẵn lòng, thông qua thao tác lên tướng như thế này, để ép chiếm lộ trong
+[19:43] Nhưng chúng ta không thể không nói, điểm thứ nhất, thao tác lên tướng này, đa số kỳ hữu chúng ta, vẫn phải rất thận trọng, dù sao thì, nó cũng là một chiến thuật tương đối mạo hiểm
+[19:53] Điểm thứ 2, đỏ lên tướng, là có một tiền đề
+[19:58] Lúc này, đã chắc chắn rằng đen, không muốn đổi xe
+[20:01] Bởi vì sau khi đổi xe xong, do đỏ đã đi trước một thế lưỡng đầu xà, đổi xong đen còn cờ mã pháo, nên tương đối thiệt thôi
+[20:08] Trường hợp đen không muốn đổi, đã bị đỏ thuần thế chiếm giữ lộ trong này
+[20:13] Và về mặt bố trí quân, tuy trong có vẻ thiệt hai nước đi của tướng, nhưng kết quả cuối cùng, lại còn được lợi một chút
+[20:19] Đây cũng là một kỹ xảo cao cấp, mang lại lợi ích bất ngờ
+[20:23] Về kỹ xảo cao cấp tranh chiếm lộ trong, xin giới thiệu với mọi người đến đây, hẹn gặp lại các bạn ở bài giảng tiếp theo
+[20:30] Một lần nữa, hãy ủng hộ chúng tôi bằng cách nhấn like, theo dõi kênh và chia sẻ video bài giảng cho đồng hữu để cùng theo dõi

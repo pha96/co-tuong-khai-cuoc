@@ -1,0 +1,355 @@
+[0:00] CỜ TƯỢNG 360
+[0:30] Sâu vào tư duy cốt lõi, những đòn đánh chiến lược, và các biến hóa then chốt, giúp bên đi tiên chiếm trọn ưu thế.
+[0:36] Dù bạn là người mới tìm hiểu hay đã có kinh nghiệm, bài giảng này chắc chắn sẽ mang lại những kiến thức vô cùng giá trị.
+[0:42] Trong bài giảng này, tôi sẽ tận dụng biến hóa, ngũ cử pháo công tả mã bàn hà, để trình bày một số tư tưởng cốt lõi của thế trận ngũ cử pháo.
+[0:51] Mà thực ra chúng ta đã đề cập đến khá nhiều trong các bài giảng trước.
+[0:55] Ví dụ như, thế trận bình pháo đấu xe sau đó chuyển thành ngũ cử pháo.
+[0:58] Chúng ta cũng đã từng phân tích một biến, trong đó là nước xe 8 tấn 6, cả hai xe cùng gây sức ép cho trận hình đối phương
+[1:06] Vậy tại sao trong việc đối phó với chiến thuật tả mã bàn hà cho đến tận ngày nay, mọi người vẫn sử dụng ngũ cửu pháo nhiều nhất
+[1:14] Nguyên nhân sâu xa là gì? Đó chính là vấn đề mà chúng ta sẽ cùng tìm hiểu trong bài giảng này
+[1:19] Đen suốt xe, xe 1 bình 2, đỏ xe 9 bình 8, đây đều là những nước đi chuẩn mực
+[1:24] Hình cờ đến đây, bước đầu tiên chúng ta vẫn cần phải phân tích
+[1:28] Đó chính là thế ngũ cửu pháo
+[1:30] Các bạn hãy thử phân tích một cách trực quan
+[1:32] Xem yêu và nhược điểm của nó là gì
+[1:34] Điều này rất đáng để suy ngẩm
+[1:36] Có thể tràn luyện khả năng phân tích kỳ lý của các bạn
+[1:39] Trước hết, bên đỏ đã đảm bảo được thế song chánh mã
+[1:43] Về song chánh mã chúng ta cũng đã bàn
+[1:46] Nó khá có lợi trong tấn công
+[1:48] Tuy nhiên, so với ngũ cửu pháo
+[1:50] Yêu điểm của nó là khiến xe của đen ra chậm hơn một chút
+[1:53] Không đến nổi sau khi đối phương ra xe xong liền bình pháo, khiến xe chính của đỏ không thể xúc động
+[1:58] Chúng ta cũng biết, đây là một nhược điểm của ngũ lục pháo, và tương ứng là một ưu điểm của ngũ cựu pháo
+[2:04] Vì vậy trong thế trận ngũ cựu pháo, hai bên thường sẽ hình thành sự tranh đoạt quyết liệt ở hai lộ 2 và 8
+[2:10] Nhược điểm cũng rất rõ ràng, dù sao thì bên đỏ cũng đã đi một quân pháo biên
+[2:15] Nó không giống như ngũ lục pháo, quân nào cũng có căng, trồng rất an toàn
+[2:19] Thứ hai, quần pháo ở biên hay ở các lộ trong thì tốt hơn
+[2:24] Trong đa số trường hợp, pháo ở các lộ trong vẫn lý tưởng hơn một chút
+[2:28] Đương nhiên, nhận định này cũng không thể đưa ra một cách tùy tiện
+[2:32] Trên thực tế, khi mặt trận chính diện không thể tấn công
+[2:36] Việc đột phá ở cánh thường có thể trở thành cửa đột phá then chốt
+[2:39] Về điểm này, các biến hóa tiếp theo của chúng ta cũng sẽ đề cập một cách thích hợp
+[2:45] Vậy chúng ta đã phân tích xong yêu và nhược điểm của thế trận này
+[2:48] Tiếp theo, hãy xem bên đen đối phó như thế nào
+[2:51] Về cơ bản, Thế tả mã Bàng Hà đã bày binh bố trận nửa ngày rồi
+[2:56] Nếu nước binh 7 tiếng 1 này mà không sông lên, thì có vẻ hơi vô lý
+[3:00] Vì vậy, biến hóa chủ đạo ở đây về cơ bản đều là tấn tốt qua sông
+[3:05] Đương nhiên, trước khi giới thiệu biến hóa chủ đạo này, chúng ta có thể nói qua một biến hóa khác
+[3:10] Đó là pháo 2 tiếng 4
+[3:13] Dù sao đi nữa, nước pháo phong xe này là một cách đi chính quy
+[3:17] Không thể nào là quá tệ.
+[3:19] Vào lúc này đi pháo 2 tiếng 4.
+[3:22] Thực ra cũng ổn.
+[3:23] Nhưng, có thể sẽ phải đối mặt với một đòn phản công của bên đỏ.
+[3:27] Đòn gì vậy?
+[3:28] Đó là bên đỏ lúc này, có thể sẽ lựa chọn xe 2 bình 4.
+[3:31] Vì chúng ta đã đề cập trước đó, đối với bên đỏ mà nói.
+[3:35] Việc họ phải thỏa hiệp cũng có chút khó khăn.
+[3:38] Dù sao thì nước xe 2 bình 4 này, trông có vẻ là một nước thiệt tiên.
+[3:42] Bởi vì quân xe của bạn ở lộ 2 hay lộ 4, sự khác biệt cũng không quá lớn
+[3:47] Trong khi đó, bên đen lại ăn được một quân binh một cách thực dụng
+[3:50] Nhưng tình thế hiện tại đã khác, bên đỏ có một nước tiên là mã 7 tiếng 6
+[3:55] Nước tiên này khá là thoải mái, nước tiếp theo có binh 7 tiếng 1, bên đen sẽ phải ứng phó
+[4:00] Đồng thời, sau khi quân mã này nhảy lên, còn có một ưu thế tìm ẩn
+[4:05] Đó là nước tiếp theo, bên đỏ chuẩn bị đi xe 4 bình 2 để ghim quân
+[4:09] Có kỳ hữu sẽ hỏi, vậy tại sao lúc nãy không ghim? Nếu lúc nãy bạn ghim, bên đen mã 7 thoái 6, lại quay về. Nước đi đó sẽ trở nên vô ích. Vì vậy sau khi đen nhảy mã, mới chuẩn bị đi xe 4 bình 2. Vậy bên đen có giải pháp nào hay không?
+[4:27] Thực ra, bên đen có một giải pháp một mũi tên trúng 2 đích. Đó là pháo 8 tiếng 4.
+[4:31] Nước pháo 8 tiếng 4 này vừa giải quyết được nước xe 4 bình 2 của bạn, đồng thời lại giải quyết được nước binh 7 tiếng 1. Bây giờ bạn xong binh lên thì tôi ăn luôn. Đỏ xe ăn pháo, đèn chỉ cần đơn giản tấn xe ăn lại. Nếu đỏ nhảy mã về ăn xe, đèn lại mã ăn trung pháo. Và bên này, mã của đỏ, đèn lại có thể ăn được. Bên đèn hơn 2 tốt, thế cờ vô cùng thoải mái.
+[4:57] Vì vậy, đây được xem là một mũi tên trúng hai đích
+[5:01] Trong thực chiến, bên đỏ có nước mã 6 tiếng 5
+[5:04] Ăn thẳng vào tốt trung lộ của đen
+[5:06] Nước ăn tốt này cũng rất lợi hại
+[5:09] Nếu đen ăn lại, đỏ sẽ chiếu tướng, bên đen sẽ rất khó xử lý
+[5:13] Bên này xe pháo mất căng, bên này lại có trung pháo
+[5:17] Tương lai bất cứ lúc nào cũng có thể tấn công vào các lộ trong
+[5:20] Bên đen sẽ rất phiền phức
+[5:22] Vì vậy, bên đen chắc chắn phải tiêu diệt trung pháo trước
+[5:25] Đỏ bay tượng, đen ăn mã, đỏ ăn lại mã
+[5:30] Sau một loạt đổi quân như vậy, bên đỏ vẫn vững vàng chiếm được tiên thủ
+[5:35] Dù sao thì, chất binh tốt hơn, đồng thời, bên này tôi còn ghim giữ quân xe pháo không có căng của bạn
+[5:41] Quân xe này, với khả năng của nó, tương lai khả năng cao có thể ăn được một loạt binh
+[5:46] Đương nhiên, bên đỏ cũng có một số điểm yếu
+[5:49] Ví dụ như quân mã này, bên đen có thể sẽ đè lên
+[5:52] Bên đỏ vẫn cần phải cẩn thận đối phó
+[5:55] Tóm lại, đây là một cuộc diện mà bên đỏ hơi ưu thế
+[5:58] Đương nhiên trong thực chiến, khi đỏ đi mã ăn trung binh
+[6:02] Cũng biết rằng sau một chiến thuận đổi quân như vậy
+[6:04] Đồ khó của ván cờ cũng không hề nhỏ
+[6:07] Vì vậy trong thực chiến, cũng có người lựa chọn pháo 5 thoái 1
+[6:11] Để tạm thời tránh việc đổi quân, đơn giản hóa thế cờ
+[6:15] Như vậy, đổi biến hóa pháo 2 tiếng 4 này, chúng ta phân tích đến đây
+[6:19] Trong thực tế, biến hóa này cũng tương đối ít cặp
+[6:23] Biến hóa chủ đạo đương nhiên vẫn là tốt 7 tiếng 1
+[6:26] Không thể nhượng bộ mà tiến thẳng qua
+[6:28] Dù sao thì khúc dạo đầu của chúng ta cũng đã diễn ra khá lâu rồi
+[6:31] Cũng đã đến lúc phải vào phần 9, đúng không nào?
+[6:35] Về phía bên đỏ, có những nước đi chuẩn mực
+[6:37] C2 bình 4 và C2 thoái 1
+[6:40] Là 2 phương án chính để đối phó với tả mã bàn hà
+[6:43] Hiện tại, thực ra cả 2 phương án đều khả thi
+[6:46] Nhưng các kỳ thủ hàng đầu, cách đánh xe 2 thoái 1
+[6:50] Vẫn có xu hướng được ưu trụng hơn
+[6:52] Tuy nhiên, biến hóa xe 2 bình 4 chúng ta cũng có thể đề cập sơ qua
+[6:56] Nếu không, các kỳ hữu của chúng ta nếu đi hậu
+[6:59] Đối phương đi xe 2 bình 4 mà chúng ta nhất thời không biết ứng phó thế nào
+[7:04] Thì cũng không ổn lắm
+[7:05] Với nước xe 2 bình 4, bên đen khả năng cao sẽ đi mã 6 tiếng 8 để bắt mã
+[7:11] Vậy bên đỏ phải chạy mã về cung
+[7:13] Đen ăn tốt xuống, nước tiếp theo có các nước tiên như, mã 8 tiếng 6
+[7:18] Vì vậy, bên đỏ có thể sẽ đi mã 7 tiếng 6
+[7:21] Sau khi nhảy xong, nước tiếp theo đỏ sẽ đi xe 4 bình 2, để ghim quân
+[7:26] Nên đen chắc chắn phải chạy pháo, pháo 8 bình 9
+[7:30] Bên đỏ, thuần thế đưa xe 8 tấn 6, kiềm chế
+[7:33] Hai bên về tổng thể, cũng là mỗi bên đều có được lợi ích riêng
+[7:38] Bên đỏ, thực hiện được sự áp chế của song xe
+[7:40] Về không gian có chút ưu thế
+[7:42] Nhưng bên đen, dù sao tốt cũng đã qua xong
+[7:46] Cũng có thể xem là có sự bù đắc
+[7:48] Đại khái là một cục diện như vậy
+[7:50] Vì vậy đối với bên đỏ mà nói
+[7:52] Có thể cảm thấy hình thế này
+[7:54] Không dễ hài lòng cho lắm
+[7:55] Nên có xu hướng đi nước xe 2 thoái 1 hơn
+[7:58] Với mục tiêu là để bắt mã
+[8:00] Với nước bắt mã này
+[8:02] Bên đen, về cơ bản đều đi mã 6 thoái 7
+[8:05] Ở đây cũng có thể đề cập sơ qua một biến hóa khác
+[8:08] Ví dụ, nếu ăn tốt 7 tiếng 1 xuống
+[8:11] Bên đỏ có thể sẽ ăn mã, đen ăn lại mã
+[8:15] Đỏ sẽ lại đi tiếp xe 4 bình 2
+[8:17] Thế ghim quân này tại sao lại lợi hại?
+[8:20] Là vì bên đỏ ở lộ 8
+[8:22] Thực ra cũng đang ghim giữ xe pháo của bên đen
+[8:25] Vì vậy quân xe của đen
+[8:26] Không có khả năng đi hoành xa
+[8:28] Hay thậm chí là bã vương xa
+[8:31] Vì vậy
+[8:32] Xe pháo ở lộ 8 của đen sẽ dễ gặp vấn đề
+[8:35] Tương lai nếu không cẩn thận có thể sẽ bị bắt mất
+[8:38] Do đó biến tốt 7 tấn một ngày
+[8:40] Đối với đen không được lý tưởng cho lắm
+[8:42] Phương án thứ 2 là đen đi mã 6 tiếng 7
+[8:45] Nước này
+[8:46] Ý nghĩa cũng không lớn
+[8:48] Bên đỏ
+[8:48] Có thể thuần thế đưa xe 8 tấn 6 qua áp chế
+[8:51] Điều cả 2 xe qua tham gia tấn công
+[8:54] Xe bên này vẫn đang ghim giữ xe pháo của bạn
+[8:56] Mã và tốt của bên đen
+[8:58] Cũng không thể gây ra sóng gió gì
+[9:00] Cách đi này nhìn chung cũng là thiệt nước đi
+[9:02] Vì vậy
+[9:03] Bên đen khả năng cao sẽ đi mã 6 thoái 7
+[9:06] Và khi bên đỏ đi xe 2 tiếng 1
+[9:08] Bên đen có thể binh 7 tấn 1 và giành được nước tiên
+[9:12] Về điểm này chúng ta cũng đã từng nói đến
+[9:14] Sau khi đi mã 6 thoái 7, vì đã bay tượng
+[9:17] Bên đỏ không thể đi xe 2 bình 3
+[9:20] Nên chỉ có thể tấn 1 đè lên
+[9:22] Sau khi đen tấn tốt xuống, đỏ thoái mã về vị trí qua tâm
+[9:26] Bên đen, đi pháo 8 bình 9 đối xe
+[9:29] Bởi vì lúc này, nếu bạn lại nhảy mã
+[9:33] Tôi lại đuổi, bạn lại về
+[9:35] Tôi lại lên, bên đèn sẽ bị bắt lập đi lập lại
+[9:39] Nên phải đổi biến
+[9:40] Do đó chỉ có thể đi pháo 8 bình 9
+[9:43] Bên đỏ, thuận thế bình xe đè mã
+[9:46] Đèn đi xe 8 tiếng 2 giữ mã
+[9:48] Đối với bên đỏ mà nói, lựa chọn đầu tiên có thể là ăn tốt
+[9:52] Nhưng biến hóa này, có lẽ nhiều kỳ hữu sẽ cảm thấy quá đơn giản
+[9:56] Chúng ta vẫn nên chơi một cách nghệ thuật hơn một chút
+[9:59] Thế là, trong thực chiến, đã xuất hiện một số biến hóa khác
+[10:03] Trong đó, nước mã 7 tiếng 6 là biến xuất hiện nhiều hơn cả
+[10:07] Tức là, còn tốt lộ 7 của bạn
+[10:10] Tôi ăn sớm hay muộn cũng vậy
+[10:12] Tôi không vội
+[10:13] Nhưng việc đưa mã này tiếng lên
+[10:15] Vẫn là có tính quan trọng hơn
+[10:17] Nó chủ yếu nhắm vào một điểm
+[10:20] Đó là nếu bên đen thoái pháo
+[10:22] Bên đỏ có thể sẽ đi mã 6 tiếng 4 để truy đuổi mã của bạn
+[10:26] Như vậy, cuốn mã của bạn có phải sẽ vĩnh viễn bị tôi đè chết không?
+[10:31] Bên đỏ có tính toán như vậy
+[10:32] Nhưng rất thú vị
+[10:34] Bên đen quả nhiên là biết rõ trong núi có hổ mà vẫn cứ đi vào núi hổ
+[10:39] Quả thực trong thực chiến họ đã đi nước pháo chính thoái một
+[10:42] Và bên đỏ cũng rất thú vị
+[10:44] Quả nhiên
+[10:45] Rất nhiều lúc họ cũng không nhảy mã
+[10:48] Đương nhiên chúng ta phải xem nếu nhảy thì sẽ thế nào
+[10:51] Nước mã nhảy qua đương nhiên là nước tiên không có vấn đề gì
+[10:55] Biến hóa này cũng là một biến hóa không tồi
+[10:58] Điều đáng nói là bên đen ở đây lại đi một nước tượng năm thoái ba
+[11:02] Rất thú vị
+[11:03] Họ đã khéo léo lợi dụng quân pháo ở lộ 2
+[11:06] Để tăng cường sự bảo vệ cho mã ở lộ 7
+[11:09] Ý đồ của họ là tôi nhất quyết phải đi pháo 9 bình 7
+[11:13] Để tấn công xe của bạn
+[11:15] Tôi phải phản công
+[11:16] Thà rằng đưa tượng vòng về
+[11:18] Tôi cũng phải phản công
+[11:20] Quyết tâm này quả thực rất lớn
+[11:22] Đối với bên đỏ mà nói
+[11:24] Tiếp theo vẫn phải ứng phó
+[11:26] Nếu không sẽ bị tấn công một cái cũng khá đau
+[11:28] Nhưng nếu bạn chỉ đơn giản đổi quân
+[11:31] Thì lại có chút không cam tâm
+[11:33] Tóm lại
+[11:34] Việc nhảy mã qua cũng chưa chắc đã thu được lợi ích lớn
+[11:37] Ở đây
+[11:38] Tôi vẫn nên giới thiệu cho các bạn một cách đi khác
+[11:41] Đó là đỏ đi pháo 9 tiếng 4 ăn tốt
+[11:44] Nước cờ này
+[11:45] Đặc cấp đại sư Tôn Dũng Chinh của đội Thượng Hải
+[11:48] Rất ưu chuộng
+[11:49] Nước pháo 9 tiếng 4 đánh qua
+[11:52] Đã thắng được mấy ván cờ
+[11:53] Chúng ta hãy xem sơ qua vài nước tiếp theo
+[11:56] Bên đen
+[11:57] Trong thực chiến đã đi pháo 2 tiếng 3
+[11:59] Và đã bị bên đỏ
+[12:01] Pháo 9 bình 5
+[12:03] Ăn tốt trung lộ
+[12:04] Đen mã 7 tiếng 5
+[12:06] Ăn lại
+[12:06] Đỏ mã 6 tiếng 5 bắt lại mã
+[12:09] Đen mã 3 ăn lên
+[12:10] Đỏ pháo 5 tấn 4
+[12:12] Đánh qua
+[12:13] Bên đen
+[12:14] Đi pháo 9 bình 5 đổi quân
+[12:16] Bên đỏ
+[12:17] Cũng đổi luôn
+[12:18] Đen sỉ 6 tấn 5
+[12:20] Sau một loạt nước cờ đổi quân
+[12:22] Bên đỏ đã nắm bắt được yếu điểm của cuộc diện
+[12:25] Đúng vậy
+[12:26] Yếu điểm không phải là con tốt lộ 7
+[12:28] Mà là, xe 8 tiếng 3, đưa quân xe pháo này của đen, ghim chặt lại
+[12:34] Nếu không để cho xe pháo của đen dân lên đè ép, thì đỏ sẽ gặp rất nhiều khó khăn
+[12:40] Tuy nhiên, ván cờ này, diễn biến đến đây, yêu và nhược cũng rất dễ phán đoán
+[12:45] Bên đỏ không chỉ hơn binh, mà bên này còn đang ghim giữ xe pháo của đen
+[12:50] Và khả năng cao cũng sẽ ăn lại được con tốt lộ bẫy này của đen
+[12:54] Được rồi, quay trở lại hình trận lúc này, sau khi đỏ đi mã 7 tiếng 6
+[12:59] Đèn pháo 9 thoái 1
+[13:01] Tuy chưa chắc đã sợ nước mã 6 tiếng 4 của đỏ
+[13:04] Nhưng có chút e ngại nước pháo 9 tấn 4 ăn tốt biên
+[13:08] Sau khi ăn xong, lại loại bỏ mấy quân binh của tôi
+[13:11] Điều này khá là đau đớn
+[13:14] Vì vậy các bạn sẽ phát hiện ra
+[13:15] Trong thế trận ngũ cửu pháo
+[13:17] Bên đỏ vì có một quân pháo biên, tương lai có khả năng sẽ ăn được tốt biên
+[13:22] Và sau đó, huy hiếp đến tốt trung lộ của đen
+[13:25] Sau vài lần tấn công như vậy
+[13:27] Có thể sẽ hình thành thế hơn binh
+[13:30] Trong biến hóa kinh điển bình pháo đấu xe chuyển ngũ cửu pháo
+[13:33] Cũng có một biến pháo ăn tốt biên
+[13:35] Lát nữa, tôi có thể sẽ trình bày cho các bạn xem
+[13:39] Được rồi, quay lại ván cờ này
+[13:41] Bên đen, ngoài nước pháo 9 thoái 1
+[13:44] Còn có một cách đi khác là tốt 7 bình 6
+[13:46] Cách đi này có ý nghĩa gì?
+[13:49] Nó rõ ràng là, tôi đang xin mời bạn sơi
+[13:52] Nhưng nếu bạn ăn tốt của tôi, cuốn mã của bạn dù sao cũng từ vị trí mã tuần hà, một vị trí rất đẹp, lại quay về một vị trí hơi khó xử một chút
+[14:01] Ít nhất thì, bạn không còn thủ đoạn mã 6 tiếng 4 để uy hiếp tôi nữa, coi như là một cách đi có phần thỏa hiệp
+[14:10] Trong thực chiến, bên đỏ đương nhiên cũng có thể cân nhắc ăn, dù sao thì con tốt này cũng rất lớn, đương nhiên, chúng ta có thể ăn, cũng có thể lựa chọn không ăn
+[14:20] Ví dụ trong thực chiến, bên đỏ chọn không ăn tốt, mà đi nước mã 6 tiếng 4, kiên quyết xong lên, họ cho rằng, bên đỏ lúc này cần phải duy trì thế tấn công
+[14:32] Còn tốt này không quan trọng, tương lai có cơ hội, tôi sẽ tiêu diệt anh sau
+[14:39] Đây cũng là một thái độ tương đối cứng rắn, điều này cũng tương đối khả thi
+[14:43] Về biến hóa này, chúng tôi đã chọn ván cờ giữa Uông Xuyên đi tiên thắng Lưu Điện Trung
+[14:48] Các bạn cũng có thể thưởng thức
+[14:51] Được rồi, ngũ cửu pháo
+[14:53] Với tư cách là chiến thuật mà hiện tại mọi người đều cho rằng để tấn công tả mã bàn hà
+[14:58] Là tương đối lý tưởng
+[15:00] Tự nhiên cũng có những nguyên nhân của nó
+[15:02] Trước hết, sau khi thế ngũ cửu pháo được bày ra
+[15:06] Xe lộ chính của đỏ xuất ra
+[15:08] Ghim giữ xe pháo của đen mang một ý nghĩa chiến lược
+[15:11] Bởi vì chúng ta đã nhiều lần đề cập
+[15:14] Xe lộ 2 của đỏ
+[15:15] Ghim giữ xe pháo của đối phương
+[15:17] Trạng thái lý tưởng nhất là lộ 8 của tôi cũng ghim giữ bạn
+[15:22] Như vậy, xe lộ 2 của bạn
+[15:24] Tương lai sẽ không thể thông qua hoành xa
+[15:27] Để liên kết giải trừ thế ghim bên này
+[15:29] Điều này vô cùng quan trọng
+[15:31] Thực tế trong nhiều ván cờ tả mã bàn hà
+[15:34] Chính là vì bên đỏ đã ghim giữ cả 2 quân xe pháo của đen
+[15:38] Và cuối cùng
+[15:39] Đã bắt được pháo ở lộ 8
+[15:41] Để giành chiến thắng
+[15:43] Thứ hai
+[15:44] Pháo lộ chính của đỏ
+[15:45] Vào thời điểm thích hợp
+[15:47] Cũng có thể phát huy vai trò tương đối quan trọng
+[15:50] Ví dụ như
+[15:51] Sau khi đen đi pháo chính thoái 1
+[15:53] Đỏ đi pháo chính tiến 4
+[15:55] Cũng là một chiến thuật được mọi người công nhận hiện nay
+[15:58] Ít nhất thì
+[15:59] Có thể liên tục ăn được mấy quân binh của bạn
+[16:02] Để hình thành thế cờ tàn chiếm ư
+[16:04] Điều này
+[16:05] Có lẽ cũng là chiến thuật
+[16:07] Dễ xuất hiện trong thế trận ngũ cửu pháo
+[16:10] Ở đây
+[16:11] Có thể bày ra ví dụ trong thế bình pháo đấu xe của chúng ta.
+[16:15] Trong hình cờ này, đối với thế, bình pháo đấu xe.
+[16:18] Đỏ đi xe 2 bình 3, đè mã.
+[16:21] Đen pháo 9 thoái 1.
+[16:23] Đỏ mã 8 tấn 7.
+[16:25] Đen bổ sỉ 4.
+[16:26] Đỏ đi ngũ cửu pháo.
+[16:28] Đen xuất xe, đỏ cũng xuất xe.
+[16:31] Đen pháo 9 bình 7, đuổi xe.
+[16:33] Đỏ xe 3 bình 4, né 1 nước.
+[16:36] Đen mã 7 tiếng 8.
+[16:37] Được rồi, đến đây, chúng ta đã từng nói qua.
+[16:41] Bên đỏ, ngoài nước xe 8 tiếng 6 mà chúng ta đã nói trước đây, còn có một nước nữa, là pháo 9 tiếng 4.
+[16:48] Ăn thẳng qua luôn, chính là để hơn binh.
+[16:51] Sau khi đánh qua, bên đen có hai lựa chọn.
+[16:54] Một là tốt 7 tiếng 1, hai là pháo 7 tiếng 5, ăn tốt.
+[16:59] Trong biến hóa này, ví dụ như, đen đi tốt 7 tiếng 1, bên đỏ, đi pháo 5 tiếng 4 đánh qua.
+[17:06] Đen bay tượng 3, đỏ lại đi xe 4 bình 3.
+[17:09] Bên đen lúc này
+[17:11] Mạ 8 thoái 9
+[17:12] Đỏ lại ăn về tốt
+[17:14] Bố cục đến đây
+[17:15] Chúng ta hãy điểm lại
+[17:17] Bên đỏ đã hơn được tới 3 quân binh
+[17:20] Vì vậy biến hóa pháo 9 tiếng 4 trong thế ngũ cử pháo này
+[17:23] Thông thường mà nói là bên đỏ sẽ hơn binh
+[17:27] Còn bên đen
+[17:28] Sẽ phản công nhanh
+[17:30] Một bên đánh nhanh
+[17:31] Một bên đánh chậm
+[17:32] Đại khái
+[17:33] Là một cuộc diện như vậy
+[17:35] Nếu bên đỏ đứng vững
+[17:37] Với sức mạnh hơn binh này
+[17:39] Bên đen cũng khó lòng chống đỡ
+[17:41] Nhưng
+[17:42] Nếu bên đen phản công hiệu quả
+[17:44] Bên đỏ cũng sẽ có chút đau đầu
+[17:46] Tóm lại
+[17:47] Tùy thuộc vào việc bên nào nắm bắt tốt hơn
+[17:50] Như vậy
+[17:51] Chúng ta vừa cùng nhau đi qua những tinh hoa
+[17:53] Của khai cuộc ngũ cửu pháo
+[17:55] Đặc biệt là trong vai trò khắc chế tả mã bàn hà
+[17:58] Hy vọng rằng qua bài giảng này
+[18:00] Các kỳ hữu đã nắm được hai tư tưởng cốt lõi
+[18:03] Một là sức mạnh chiến lược
+[18:04] Từ việc ghim quân hai cánh
+[18:06] Và 2 là thủ đoạn dùng pháo biên đoạt tốt để tích lũy ưu thế
+[18:10] Hành trình khám phá 4 biến thể chính của pháo đầu bao gồm
+[18:14] Ngũ lục pháo
+[18:14] Ngũ thất pháo
+[18:16] Ngũ bác pháo và ngũ cửu pháo
+[18:18] Của chúng ta đến đây là tạm kết thúc
+[18:20] Ở bài giảng tiếp theo, chúng ta sẽ tiếp tục khám phá sức mạnh của quân pháo ở những vị trí và vai trò quan trọng khác
+[18:27] Nếu bạn thấy bài giảng này hữu ích, đừng quên nhấn nút thích
+[18:30] Và đăng ký kênh cờ tướng 360
+[18:33] Mọi thắc mắc hay ý kiến đóng góp
+[18:35] Các bạn hãy để lại ở phần bình luận bên dưới nhé. Xin chào và hẹn gặp lại các kỳ hữu trong những video tiếp theo.

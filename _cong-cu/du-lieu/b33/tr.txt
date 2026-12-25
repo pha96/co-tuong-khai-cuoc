@@ -1,0 +1,351 @@
+[0:00] Chào các bạn kỳ hữu thân mến, sau khi đã cùng nhau đi qua tứ đại biến hóa của pháo đầu là ngũ lục pháo, ngũ thấp pháo, ngũ bác pháo và ngũ cử pháo, hôm nay chúng ta sẽ khám phá một cách vận dụng pháo đầy thú vị và mang đậm tính chiến thuật, đó chính là tuần hạ pháo. Nhưng bài giảng này còn đặc biệt hơn thế, không chỉ phân tích cách đi của bên tiên, chúng ta sẽ tập trung vào một tình huống mà bất kỳ ai trong chúng ta cũng từng gặp.
+[0:29] Đối phương sử dụng một khai cuộc độc, lạ, một khai cuộc ít gặp. Lúc đó, chúng ta nên phản ứng ra sao? Có nên hoảng sợ và cho rằng đối thủ đang khinh thường mình? Hay vội vàng tìm một đòn kết liễu? Bài học hôm nay sẽ trang bị cho các bạn một tư duy đúng đắn, một lối đánh đường đường chín chín, để không chỉ hóa giải cạm bẫy mà còn trừng phạt những điểm yếu trong các khai cuộc không chính thống. Hãy cùng tôi đi sâu vào phân tích ngay sau đây.
+[0:53] Trước hết hãy xem một biến hóa khai cuộc, vẫn là thế trung pháo, đèn tấn tốt 7, đỏ cũng tấn binh 7, đèn xuất xe, đỏ mã 8 tấn 7, đèn mã 2 tiếng 3
+[1:04] Lúc này nếu đi xe 1 tiếng 1 thì sẽ là hoành sa thất lộ mã, còn nếu đi mã 7 tiếng 6 thì là tiên phong mã
+[1:11] Vậy nếu đi pháo 8 tiếng 2, thì đó chính là tuần hạ pháo
+[1:17] Bởi vì quân xe tạm thời chưa vội xuất động, nên được gọi là biến hóa tuần hạ pháo hoảng khai xe
+[1:22] Đương nhiên, lúc này nếu bên đen không biên ngoại mã phong xa
+[1:26] Mà bay tượng, bên đỏ có thể sẽ ra trực xa
+[1:30] Như vậy lại biến thành trực xa tuần hạ pháo
+[1:33] Đó là về định nghĩa về tên gọi
+[1:36] Vậy hôm nay, chúng ta chủ yếu sẽ bàn về chiến thuật tuần hạ pháo
+[1:40] Rốt cuộc nó có những yêu điểm và nhược điểm nào
+[1:43] Thực ra, biến hóa này chúng ta ít nhiều cũng đã từng đề cập đến
+[1:47] Tôi tin rằng các bạn cũng đã có một vài khái niệm
+[1:50] Nhưng trong bài giảng này, chúng ta vẫn sẽ phân tích một cách chi tiết
+[1:54] Trước hết, hãy thử nghĩ xem giá trị của tuần hạ pháo rốt cuộc là gì?
+[1:59] Câu hỏi này rất quan trọng
+[2:01] Điểm thứ nhất
+[2:02] Sau khi đen đi tốt 7 tiếng 1
+[2:05] Bên đỏ tiếng pháo rõ ràng có một nước binh 3 tiếng 1 để đổi quân
+[2:09] Đây là một trong những mục đích chính của tuần hạ pháo
+[2:14] Sau khi đổi quân xong, có thể làm cho quân mã lộ 3 trở nên linh hoạt
+[2:18] Bởi vì chúng ta đã từng nói, trong giai đoạn khai cuộc, vấn đề chủ yếu của quân mã chính là phải làm cho nó linh hoạt
+[2:25] Chúng ta đã giới thiệu rất chi tiết trong bài về đơn pháo phong xa
+[2:29] Sau nước tuần hạ pháo, binh 3 tiếng 1 song lên, có thể gây ra uy hiếp như thế nào đối với pháo quá hà
+[2:35] Đương nhiên cũng đã đề cập, đối với bên đen, làm thế nào để phá giải
+[2:40] Kế hoạch muốn đi binh 3 tiếng 1 của bên đỏ sau khi đi tuần hạ pháo
+[2:44] Về phần này, nếu các bạn đã quên, có thể tìm lại tập đó để xem
+[2:48] Đó là mục đích thứ nhất
+[2:50] Mục đích thứ hai là
+[2:53] Sau khi đỏ đi pháo 8 tiếng 2
+[2:55] Các bạn cần chú ý
+[2:57] Đây là một vị trí tuần hà
+[2:58] Vị trí tuần hà có ý nghĩa gì?
+[3:01] Đó là
+[3:02] Nếu quân của đối phương muốn tiến vào trận địa của ta
+[3:04] Chắc chắn phải đi qua tuyến tuần hà
+[3:06] Vì vậy
+[3:08] Nước pháo 8 tiếng 2 lúc này
+[3:10] Thực ra có một mục đích ngầm
+[3:12] Đó là không muốn cho quân pháo của đen đi qua
+[3:14] Ở đây tôi xin đưa ra một ví dụ
+[3:17] Ví dụ như bên đỏ vào lúc này, đương nhiên còn có cách đi khác, đó là xe 1 bình 2. Sau khi đi xe 1 bình 2, bên đen sẽ có nước pháo 2 tiếng 4. Sau nước pháo 2 tiếng 4 chuẩn bị ăn binh, bên đỏ khả năng cao sẽ đi binh 5 tiếng 1, và đen đi pháo 8 tiếng 4 phong tỏa. Đây là một thế song pháo quá hạ kinh điển.
+[3:36] Biến hóa này, chúng ta sẽ để dành cho một bài giảng sau, sẽ được phân tích trọng điểm
+[3:41] Được rồi, trở lại chủ đề chính với biến hóa, pháo 8 tiếng 2
+[3:45] Vì vậy, nước cờ này tương đương với việc, bày ra một thế trận muốn đánh theo kiểu trận địa chiến
+[3:50] Chặn tất cả các quân của bạn ở bên này, không cho bạn đi qua
+[3:54] Và quân tuần hạ pháo này, tương đương với một pháo đài, đóng vai trò ngăn chặn
+[3:58] Đây là điểm thứ 2
+[4:01] Điểm thứ ba là, trong tương lai, nó có thể iểm trợ cho quân mã lộ 7 xông lên. Sau khi mã lộ 7 nhảy lên, quân pháo này sẽ bảo vệ cho mã. Vì vậy, đây cũng là một cấu trúc tương đối ổn định.
+[4:13] Về điểm này, chúng ta hãy xem tiếp một vài nước
+[4:16] Sau khi đỏ đi pháo 8 tiếng 2, bên đen có một hướng đi là mã 7 tiếng 8, ngoại mã phong xa, đây là biến hóa chủ đạo
+[4:24] Bởi vì, bên đen nhìn thấy bạn, bên đỏ đã không muốn ra trực xa, vậy thì tôi sẽ phong tỏa bạn, để bạn khỏi phải ra luôn
+[4:31] Vì vậy, trước tiên là phong tỏa
+[4:34] Việc phong tỏa này, còn có một mục đích khác
+[4:37] Nếu bên đỏ muốn binh 3 tấn một đổi binh, sau khi đổi xong, đen có thể nhanh chóng đi một nước xe 1 tiếng 1
+[4:43] Nước hoành sa này được đưa ra rất có mục đích
+[4:46] Sau khi nâng lên, nếu đỏ ra xe, đen thuận thế đi một nước xe một bình bẫy để bắt pháo
+[4:51] Đây là một nước tiên, đúng không? Chắc chắn là một nước tiên
+[4:54] Vậy bên đỏ khả năng cao sẽ phải bay tượng, nhưng dù sao đi nữa
+[4:58] Đối với bên đen, việc ép tượng của bạn phải bay ra biên, đã là một thắng lợi cuộc bộ
+[5:03] Hơn nữa, bên đen tương lai bất cứ lúc nào cũng có thủ đoạn mã 8 tiếng 7 nhắm vào con tượng biên này
+[5:09] Về ép đổi tượng của bạn, rồi dùng xe ăn pháo
+[5:12] Đây là những thủ đoạn giúp bên đen dễ dàng hình thành phản công nhanh
+[5:16] Vì vậy, sau khi đen đi mã 7 tiếng 8, bên đỏ thông thường cũng sẽ không đi binh 3 tiếng 1
+[5:22] Dựa theo lý lẽ chúng ta đã nói
+[5:24] Ngoài mã phong xa, trung lộ thường trống trải
+[5:27] Thế là đỏ đi mã 7 tiếng 6, xông lên
+[5:30] Đây là một nước đi hợp lý, đen bay tượng
+[5:33] Đương nhiên, sau khi đen bay tượng, đối với bên đỏ cũng không phải là cứ thế mà xông thẳng lên
+[5:39] Điều này cũng không cần phải quá vội vàng
+[5:42] Tấn công cũng phải xem nhịp độ, thông thường sẽ không nhảy mà ăn tốt.
+[5:46] Nguyên nhân chính là gì? Các bạn hãy xem, hai xe của mình vẫn chưa xuất động, đúng không nào?
+[5:52] Khi hai xe của bạn còn chưa xuất ra, mà đã chuẩn bị tấn công đối thủ, chỉ có thể nói là một suy nghĩ rất ngây thơ.
+[5:59] Vì vậy, cách đi chuẩn theo kỳ lý, chắc chắn là phải ra xe, xe 1 tiếng 1 hoặc xe 9 tiếng 1.
+[6:06] Giai đoạn đầu, thông thường đi xe 1 tiếng 1 nhiều hơn.
+[6:08] Giai đoạn sau, cũng đã xuất hiện một số ví dụ đi xe 9 tiếng 1
+[6:13] Nhìn chung, cả hai cách đi này, đều khả thi
+[6:17] Chúng ta chủ yếu xem xét nước xe 1 tiếng 1
+[6:20] Sau khi đi xe 1 tiếng 1, toàn bộ hướng phát triển tiếp theo, về cơ bản là bên đỏ tương lai, sẽ đi xe 1 bình 4 để chiếm yếu đạo
+[6:29] Về phía bên đen, khả năng cao là sẽ phải đi mã 8 tiếng 7 để ăn vào tốt, nếu không thì các quân bên này làm sao triển khai được
+[6:36] sau khi ăn tốt, bên đỏ hoặc là tạm thời không chạy pháo, nếu chạy pháo thì hoặc là bình 6, hoặc là bình 7.
+[6:46] Tóm lại, các biến hóa này cũng đều có yêu và nhược điểm riêng.
+[6:51] Chúng ta có thể thấy, khí chất tổng thể của tuần hạ pháo đại khái là một thế trận địa chiến,
+[6:56] phù hợp với những kỳ hữu thích vận quân ở tuyến trong, từ từ đánh môn võ công thái cực quyền.
+[7:01] Những kỳ hữu thích lối chơi đối công sát phạt, có lẽ khi nhìn thấy thế trận này, sẽ cảm thấy có chút buồn ngủ
+[7:07] Được rồi, thế trận địa chiến kiểu này, có phần giống với cờ thế tán thủ
+[7:11] Các biến hóa tiếp theo của hai bên, tuy cũng rất nhiều, nhưng đa số vẫn là so kè về sự am hiểu cuộc diện
+[7:18] Chúng ta, cũng sẽ không đi sâu thêm nữa
+[7:21] Các bạn cứ từ từ nghiên cứu thêm, để tìm cảm giác là được
+[7:25] Tiếp theo, đây mới là nội dung trọng tâm của chúng ta hôm nay
+[7:30] Trung pháo đối bình phong mã
+[7:33] Sau khi đen đi tốt 7 tiếng 1, đỏ đi xe 1 bình 2
+[7:37] Vào lúc này, bên đen thực ra có một nước đi ít gặp, gọi là pháo 8 tiếng 2 tuần hà
+[7:42] Đúng vậy, bài giảng này, ngoài việc nói về giá trị của tuần hà pháo như vừa rồi
+[7:48] Tôi còn muốn cùng các bạn bàn về vấn đề khai cuộc ít gặp
+[7:52] Khóa học của chúng ta đã diễn ra khá lâu
+[7:54] Về cơ bản, chưa từng nói về các khai cuộc ít gặp
+[7:57] Đối với các khai cuộc ít gặp, thẳng thắng mà nói, tôi khá là phản đối
+[8:02] Mặc dù, nhiều kỳ hữu nói rằng, khai cuộc ít gặp đôi khi hiệu quả cũng rất tốt
+[8:06] Đặc biệt là với những đối thủ trình độ thấp hơn, thì gần như là đánh đầu thắng đó
+[8:11] Sát phạt rất đã tay, nhưng xin hãy chú ý đến cách dùng từ, cái từ, đánh, này
+[8:16] Đúng vậy, tâm lý sử dụng khai cuộc ít gặp, dường như là để lừa đối phương không biết, rồi ra đòn bất ngờ
+[8:24] Điều này, với quan niệm nhất quán của tôi, là có xung đột. Tôi cho rằng, chúng ta học kỳ lý khai cuộc. Hay kỳ lý trung cuộc, chắc chắn phải theo con đường chính quy.
+[8:36] Việc cố tình đi những nước cờ có vẻ kỳ quặc, rồi bắt nạt đối thủ không biết, chuyện này, thỉnh thoảng làm thì không có vấn đề gì.
+[8:45] Dù sao thì người xưa cũng có câu, dĩ chính hợp, dĩ kỳ thắng, thực sự không có vấn đề gì, nhưng nếu xem việc dùng khai cuộc ít gặp như cơm bữa, thì không được tốt cho lắm.
+[8:56] Trong đa số trường hợp, chúng ta vẫn nên đi cờ theo con đường chính đạo, ngay cả khi đối mặt với khai cuộc ít gặp, cũng hy vọng, các bạn đi những nước cờ chính quy, sẽ tốt hơn.
+[9:06] Tại sao tôi lại nhấn mạnh điểm này? Khi chúng ta đối mặt với khai cuộc ít gặp, về mặt tâm lý, nhất định phải chú ý điều chỉnh, vì có một số kỳ hữu cảm thấy, đối thủ, đi một khai cuộc ít gặp, có phải là không tôn trọng mình không? Đến để bắt nạt mình, vừa vào trận, trong lòng đã có chút bực tức. Tâm lý này không nên có, vẫn phải giữ tâm thế bình thường.
+[9:27] Thứ hai, cũng đừng cho rằng, khai cuộc ít gặp này, chắc chắn có điểm yếu chí mạng, để chúng ta có thể một đòn giành thắng lợi
+[9:35] Điều này, cũng là suy nghĩ viễn vong, khai cuộc, chắc chắn cũng có tính hợp lý của nó
+[9:40] Đôi khi, chỉ là thay đổi thứ tự một chút, khiến bạn tưởng rằng đó là khai cuộc ít gặp, nhưng thực tế đi một hồi, cũng không khác gì thế trận chính quy
+[9:49] Được rồi, những điều vừa nói, đều là vấn đề về mặt tâm lý, chúng ta hãy đến với những thao tác thực tế
+[9:55] Ví dụ như bên đen lúc này, nâng một quân tuần hạ pháo, chắc chắn là một nước đi ít gặp rồi, bởi vì nếu chúng ta dùng kỳ lý để phân tích, nó quả thực không hợp lý lắm.
+[10:06] Các bạn hãy xem, trước hết, lúc này bên đen vốn có thể xuất xe, ấy vậy mà lại không xuất, vậy xe lộ chính, tương lai muốn phát huy tác dụng, cũng không dễ dàng gì.
+[10:16] Nếu ra trực xa, cảm giác sẽ hơi kỳ, đúng không? Nếu ra hoành xa, cánh trái khó tránh khỏi sẽ tương đối trống trải. Vì vậy hướng khả thi, có lẽ là, sau khi bộ tượng, đi một nước thiếp thân xa, có vẻ thực tế hơn, nhưng cách xuất quân này dù sao cũng khá chậm.
+[10:32] Thứ hai, chúng ta biết rằng, sau khi đi pháo 8 tiếng 2, có vấn đề về việc định hình quá sớm. Bởi vì sau khi chúng ta đi xe 9 bình 8, quần pháo này rất linh hoạt, tương lai có thể đi pháo 8 tiếng 4 phong tỏa, đúng không? Hoặc là, sau khi xe của bạn qua, tôi bình pháo đấu xe, tương lai ở lộ 7, tìm kiếm cơ hội phản công, những điều này đều khả thi.
+[10:55] Hơn nữa, ở khu vực cung đỉnh, ít nhất 2 pháo còn có cơ hội hình thành thế đạn tự pháo, pháo gánh
+[11:01] Sau khi đi nước này xong, những cơ hội đó, đều không còn nữa
+[11:05] Nhưng tôi cũng đã nhiều lần nói, mọi việc, đều có lợi và có hại
+[11:09] Khai cuộc ít gặp, cũng có tính hợp lý của nó
+[11:12] Ví dụ, quân tuần hạ pháo này, có ưu điểm không? Nó cũng có
+[11:17] Ví dụ như chúng ta vừa nói, pháo 8 tiếng 2 muốn làm gì?
+[11:21] Là để ngăn chặn pháo của đối phương qua sông, đúng không?
+[11:25] Thứ hai, tương đương với việc, xe một tiếng sáu của bạn, có phải là không thể đi được nữa không? Trong một thời gian rất dài, có lẽ bạn sẽ không thể tấn công được quân mã lộ 7 của tôi. Đây cũng là một ưu điểm của nó. Chúng ta nhìn nhận vấn đề cũng không thể chỉ nhìn vào nhược điểm, đúng không?
+[11:42] Thứ hai, bên đèn vẫn có một số thủ đoạn nhỏ tìm ẩn. Thủ đoạn nhỏ này, chúng ta hãy tạm giữ bí mật.
+[11:48] Nói nhiều như vậy, bên đỏ nên làm gì? Một câu thôi, tôi xin chia sẻ với các bạn một kinh nghiệm của mình. Ý kiến của tôi là, cứ đi như bình thường.
+[11:59] Bạn đừng xem nó là khai cuộc ít gặp, cứ xem nó là một khai cuộc bình thường.
+[12:04] Đối với bên đỏ, cứ đi theo kỳ lý là được.
+[12:08] Ví dụ, lúc này theo lễ thường, xe mã pháo của đỏ đã xuất động, vậy cánh trái có phải cũng nên xuất động không? Thông thường xuất động thế nào, bạn có thể đi ngủ lục pháo, đúng không?
+[12:18] Ngủ lục pháo không có vấn đề gì, hoặc trực tiếp, mã 8 tiếng 7, đen cũng nhảy mã, rồi đỏ đi một nước pháo 8 bình 9, đi một thế ngủ cử pháo cũng được, cũng sẽ không sai.
+[12:29] Đương nhiên, nếu bạn đi một nước pháo biên, sau khi đối phương nhảy mã, bạn đi một nước ngủ thất pháo, cũng không có vấn đề gì.
+[12:37] Tuy nhiên, lúc này nếu đi ngủ báp pháo, có lẽ hơi thiếu ý đồ, pháo qua đó, người ta nhảy mã lên, bạn cũng không biết muốn làm gì.
+[12:45] Ngủ báp pháo chúng ta tạm thời không xét đến.
+[12:48] còn những cách đi này thực ra đều có thể.
+[12:51] Đương nhiên nói như vậy, các bạn trong lòng chắc chắn sẽ không phục,
+[12:55] bởi vì nhiều kỳ hiểu, luôn cảm thấy,
+[12:57] bạn vẫn nên cho tôi một phương án tốt nhất,
+[13:00] hoặc một phương án bạn đề xuất cũng được,
+[13:02] dù sao thì chúng ta đều rất thực tế, đúng không?
+[13:06] Được rồi, tôi sẽ giới thiệu cho các bạn một phương án mà tôi cho rằng,
+[13:10] trong cuộc diện hiện tại có lẽ dễ nắm bắt hơn,
+[13:12] chính là điều chúng ta vừa nói.
+[13:14] Tôi cho rằng ngũ lục pháo,
+[13:16] có lẽ là tương đối lý tưởng,
+[13:18] Được rồi, sau nước ngũ lục pháo, đen nhảy mã, đỏ nhảy mã, bên đen lúc này về cơ bản không có khả năng ra xe, nếu ra đen xe, xe của đỏ cũng xuất ra, thế thì lúc này, tuần hạ pháo của đen, đi lên có phần hơi khó hiểu
+[13:36] Bởi vì chúng ta vừa đề cập, trong 3 mục đích lớn, một trong số đó là đội quân, nhưng binh bẫy của đỏ bây giờ chưa xong lên, vậy mục đích đội quân của đen, không thể thực hiện được
+[13:46] Mục đích thứ 2 thì có thể là ngăn bạn qua sông
+[13:50] Còn điểm thứ 3, muốn nhiễm trợ cho mã lộ 7 lên cũng không khả thi
+[13:54] Vì lúc này, pháo lộ 8 là một gánh nặng, mã lộ 7 không thể đi được
+[13:59] Vì vậy nước pháo 8 tiến 2, hiệu suất khá thấp
+[14:02] Hơn nữa còn làm chậm việc xuất động của xe lộ 9
+[14:05] Ở đây phải nói đến, tuần hạ pháo của đen có những điểm khả thi của nó
+[14:09] Vì vậy nó có thủ đoạn, chính là nước pháo 2 thoái 1
+[14:12] Nước pháo 2 thoái 1 là một thủ đoạn tương đối kinh điển
+[14:16] Họ chuẩn bị tập trung quân pháo này sang cánh bên kia để tăng cường phản công
+[14:21] Được rồi, đỏ sẽ đi xe 2 tiếng 4, đèn lúc này đi một nước pháo 2 bình 7
+[14:28] Nước pháo 2 bình 7 này chính là tư duy điển hình của khai cuộc ít gặp
+[14:33] Khai cuộc ít gặp sở dĩ
+[14:35] Giám đi những nước cờ có phần kỳ quặc, vi phạm kỳ lý
+[14:39] Mục đích chính là vì nó có tính lừa phỉnh
+[14:42] Quân pháo này vừa qua, nếu người mới học như chúng ta nhất thời không để ý, đơn giản ra một xe, bởi vì kỳ lý chúng ta đã nói, xe này mọi người vẫn nên tranh thủ ra, ai ra trước người đó chiếm yêu thế, nhưng lúc này đỏ mà ra xe, sẽ có vấn đề, bên đen, có một nước đi khéo léo, chính là tốt 7 tiếng 1, nước tốt 7 tiếng 1 này, bên đỏ sẽ khó xử, bây giờ bạn không thể ăn xe vào, nếu ăn thì người ta dùng pháo đánh lại, anh đánh tốt lên, đen bình pháo,
+[15:12] Pháo đuổi, xe đỏ chỉ có thể chạy ra biên, người ta lại xông tốt lên, xe này sẽ bay màu.
+[15:18] Đây là thủ đoạn kinh điển của khai cuộc ít gặp, tuần hạ pháo bên đen.
+[15:22] Được rồi, thủ đoạn này cũng chỉ là trò trẻ con, đối với bên đỏ mà nói, cũng có thể nhìn ra, vì vậy lúc này, phải đi trước một nước xe 2 bình 4.
+[15:31] Nước cờ này cũng tương đối quan trọng
+[15:33] Sau khi đi xe 2 bình 4, nước tiếp theo tôi sẽ đi xe 4 tiến 3, bắt đôi
+[15:38] Đòn bắt này đen sẽ sụp đổ
+[15:40] Vì vậy đen chắc chắn phải bay tượng
+[15:42] Nước tiên xe 2 bình 4 sở dĩ quan trọng
+[15:45] Vẫn phải nói rằng, xe 9 bình 8, quần xe này ai ra trước người đó có lợi
+[15:50] Nói cách khác, nếu nước xe 2 bình 4 của đỏ không phải là nước tiên
+[15:54] Mà bị đen đi được nước xe 1 bình 2
+[15:56] Thì biến hóa này tôi đã không thể giới thiệu cho các bạn
+[15:59] Được rồi, đến đây, chúng ta hãy đánh giá, đối với bên đỏ, song xe song mã song pháo, đều đã xuất động, hơn nửa hình thế, cũng rất chính thống
+[16:10] Tuy rằng, chưa thực hiện được đòn đánh chính xác nào vào đối thủ, nhưng chúng ta đi theo kỳ lý, ít nhất đảm bảo không có vấn đề gì
+[16:18] Bên đen, tương đối mà nói, vấn đề chính là hai xe một mã chưa động, sẽ tương đối hơi thiệt thòi một chút, chỉ có điều, dù đối phương có hơi không hợp kỳ lý, chúng ta cũng không thể một lúc mà đánh bại được đối thủ, cờ vẫn phải từ từ mà đi
+[16:33] Được rồi, tuy rằng, bây giờ toàn bộ trận hình của đen cũng xem như tương đối vững chắc
+[16:39] Nhưng đối với bên đen mà nói, cũng tuyệt đối không được chủ quan
+[16:43] Dù sao thì, sau khi các quân lớn của đỏ xuất động, chắc chắn vẫn có một số thủ đoạn
+[16:49] Lấy một ví dụ, ví dụ như lúc này, bên đen nếu muốn đi một nước tốt 3 tiếng 1, cố gắng, tương lai mã 3 tiếng 4 tranh tiên các kiểu, thì ở đây, có vấn đề rồi
+[17:00] Chúng ta nói, kỳ lý khai cuộc bạn đi chạch một chút có thể là lách luật, nhưng nếu bạn cứ đi chạch mãi thì sẽ phiền phức
+[17:09] Lúc này, bạn còn muốn thông đường cho mã linh hoạt bằng cách sông binh ba, nhưng lại bỏ qua vấn đề 2 xe chưa xuất động
+[17:16] Đồng thời, khi quân lực bị tụt lại, không gia cố phòng thủ thì sẽ dễ xảy ra vấn đề
+[17:23] Ở đây đỏ sẽ tấn công như thế nào?
+[17:25] Nước đầu tiên, xe 8 tiếng 7 bắt mã
+[17:28] Nước cờ này, là một đòn đánh chính xác, vô cùng lợi hại
+[17:32] Một nước bắt mã, thông thường, bên đèn có hai phương án ứng phó
+[17:36] Thứ nhất là xe 1 tiếng 2 đổi xe
+[17:39] Dù sao thì đây là ám xa của tôi, đổi với bạn
+[17:42] Trông có vẻ có lợi, nhưng thực tế, đỏ có thể ăn
+[17:46] Đèn bay tượng, đỏ đi xe 4 tiếng 3 bắt một cái, là đèn sụp đổ
+[17:50] Đòn bắt này, đèn sẽ rất phiền phức
+[17:53] Bên này ăn mã, bên này ăn tượng
+[17:55] Chắc chắn không thể thiếu một trong hai
+[17:57] Đen phải đi mã 7 tiếng 6
+[17:59] Và đỏ, xe 4 bình 2 lại bắt một cái
+[18:02] Đen sẽ sụp đổ
+[18:03] Tuần hạ pháo của đen
+[18:05] Lập tức trở thành điểm yếu
+[18:07] Còn quân mã này
+[18:08] Nó không thể bảo vệ nhiều như vậy
+[18:10] Bây giờ phải bảo vệ tượng
+[18:12] Thì không thể ăn binh
+[18:13] Ăn binh thì trung lộ bị xuyên thủng
+[18:15] Nếu không ăn binh
+[18:17] Quần pháo này phải làm sao
+[18:18] Bạn bình ra biên tôi xong binh lên
+[18:20] Ấy, anh mất pháo
+[18:22] Vì vậy, nước xe 4 tiếng 3 bắt một cái là chí mạng
+[18:25] Bên đen thấy rồi, không thể đổi
+[18:27] Mã 3 tiếng 4 được không?
+[18:30] Nếu mã 3 tiếng 4, tôi đi xe 4 bình 6 chặn lại
+[18:33] Nước chặn này, lại xuyên thủng rồi
+[18:35] Bên đen rất phiền phức
+[18:37] Bên đen lúc này, nếu thoái mã về
+[18:39] Đỏ sẽ trực tiếp pháo ăn sỉ
+[18:41] Thế là đã đánh vào và phá vỡ phòng tuyến bên đen
+[18:44] Bên đen ra xe chậm
+[18:45] Có thể nói thế trận này nếu phát triển tiếp
+[18:48] Xe lộ chính của đen chưa động đã bị đánh tan tác
+[18:50] Chính vì vậy, bên đen có phương án thứ 2 là pháo 7 bình 4
+[18:55] Bên đen dường như có một nước tiên nhỏ, nước này trông có vẻ không tồi.
+[19:01] Nhưng, đỏ đi xe 8 bình 6 chặn lại, đèn vẫn phiền phức.
+[19:05] Nước chặn này làm sao đây?
+[19:06] Đèn có thể sẽ đi xe 9 tiếng 1 để bảo vệ, đúng không?
+[19:10] Hoặc xe 9 tiếng 1 hoặc xe 1 tiếng 1, nhưng không quan trọng.
+[19:14] Bên đỏ sẽ đi một nước xe 6 bình 2, trước tiên bình ra, sau khi bình ra, đèn phát hiện phiền phức rồi.
+[19:21] Mã này không thể chạy, chạy thì bên này pháo ăn lên.
+[19:24] Nhưng bạn không chạy, xe đỏ sẽ ăn pháo
+[19:27] Pháo của đen lại không thể chạy
+[19:29] Bạn chạy thì lại bị ăn mất sỉ
+[19:31] Rất khó xử, không còn cách nào
+[19:33] Trước tiên đi xe 1 tiếng 1, bảo vệ đã
+[19:36] Hai xe cùng bảo vệ, trông có vẻ cũng khá an toàn
+[19:40] Hình như không có chuyện gì, tưởng rằng đã qua một kiếp nạn
+[19:43] Nhưng thực tế chúng ta tự phân tích, sẽ thấy
+[19:48] Bên đen, về cơ bản đã không còn nước để đi
+[19:50] Bên đỏ chỉ cần sông binh ba lên
+[19:54] 2 xe của đen bị giêm giữ, pháo lộ 4, không thể chạy, mã lộ 4, bởi vì, pháo này đã chặn mất mắt tượng, mã này cũng không thể chạy, chạy thì bị tấn công trung tượng, 4 quân này không thể động, pháo lộ 8, từ khai cuộc đến giờ, không thể động, bây giờ cũng không thể động, mã lộ 7, gánh nặng quá lớn cũng không thể động, tức là xong xe xong mã xong pháo, đều không thể động, chỉ có thể nhìn bên đỏ đi cơ, về cơ bản, là không ổn rồi.
+[20:22] Nếu bạn ăn qua, tôi ăn lại, vậy mã này làm sao đây?
+[20:27] Con mã bên này cũng đang bị ăn nữa
+[20:28] Nếu bạn nhảy mã lên, tôi đánh vào trung lộ một cái
+[20:32] Về cơ bản là đã giải quyết được vấn đề
+[20:34] Vì vậy, cờ này bên đen không thể chống đỡ
+[20:38] Được rồi, ví dụ này
+[20:40] Về cơ bản đã cho các bạn thấy một cách khá hình tượng
+[20:43] Tại sao chúng ta luôn nói rằng trận hình phải điều chỉnh cho tốt
+[20:46] Mặc dù trận hình không tốt trong nhiều lúc
+[20:48] Bạn cũng không thấy đối phương có thủ đoạn rõ ràng nào
+[20:51] Nhưng lúc này, dễ bị mất cảnh giác, tưởng rằng không có chuyện gì
+[20:54] Nhưng trận hình không tốt nếu chúng ta không chủ động điều chỉnh
+[20:58] Sớm muộn gì cũng sẽ xảy ra vấn đề
+[21:00] Ví dụ như ván cờ hiện tại của đen
+[21:02] Trận hình của họ chỗ nào không tốt
+[21:04] Chính là quân pháo ở hàng dưới, đã chặn mất mắt tượng
+[21:07] Đây là một hình cờ rất kỳ quặc
+[21:09] Đến nổi, các quân khác đều không thể động
+[21:12] Các bạn có thể thử nghĩ xem
+[21:14] Nếu như bây giờ tượng của đen, là tượng ở lộ 7
+[21:17] Tượng này không có vấn đề gì
+[21:19] Lúc đó đen có thể ung dung đi mã 4 tiếng 3 ăn qua
+[21:22] Hình thế đó, có lẽ bên đen đã không tệ như thế này
+[21:26] Vì vậy, chỉ vì con tượng có chút kỳ quạt
+[21:29] Đã dễ dàng xảy ra vấn đề chí mạng
+[21:31] Được rồi, về việc am hiểu trận hình
+[21:33] Vẫn cần các bạn dành thời gian suy ngẩm kỹ
+[21:36] Vậy quay trở lại nước tốt 3 tiếng 1
+[21:39] Trông có vẻ không có vấn đề gì
+[21:41] Nhưng lại có vấn đề rất lớn như vậy
+[21:43] Đối với bên đen, cách đi lý trí nhất vẫn là phải
+[21:46] Sỉ 6 tấn 5, củng cố phòng tuyến
+[21:49] Bạn ra sông xe chậm, lúc này phải cân nhắc đến vấn đề rủi ro
+[21:53] Bên đỏ, nhất thời cũng chưa chắc có thủ đoạn nào hay
+[21:56] Vậy thì cứ ra quân bình thường, binh 7 tiếng 1, trước tiên sông lên một chút
+[22:00] Đối với bên đỏ mà nói chúng ta đã nói, tầm lý đừng quá cực đoan, đừng quá tham lam
+[22:05] Cứ đi cờ bình thường là được, sông binh để mở đường cho mã, thuận theo tự nhiên
+[22:10] Tương lai mã 7 tiếng 6 sông lên, đây đều là những nước cờ hết sức bình thường
+[22:15] Đến đây, nói một cách nghiêm túc đã thuộc giai đoạn Trung Quốc
+[22:18] Về mặt lý thuyết, đã không còn trong phạm vi khai cuộc, chúng ta hãy đi tiếp vài nước, để các bạn có được sự am hiểu sâu sắc hơn.
+[22:27] Lúc này đối với bên đen, ý nghĩ đầu tiên là đổi xe.
+[22:31] Dù sao thì xe này xúc động quá chậm, vẫn phải đổi đi.
+[22:35] Sau khi đổi xong, đỏ thuần thế đi mã 7 tiếng 6 xong lên.
+[22:40] Tình hình hiện tại, xe của đỏ tốt hơn xe của đen.
+[22:42] Quân mã này, vị trí cũng không tồi
+[22:45] Vì vậy, vẫn chiếm yêu thế
+[22:47] Vậy nếu đen lợi dụng thủ đoạn của tuần hạ pháo
+[22:50] Thúc tốt 3 lên đổi quân
+[22:51] Bên đỏ lúc này, có thể cân nhắc đi xe 8 tiếng 7 bắt trước một nước
+[22:57] Khi đen đi xe 1 tiếng 2
+[22:58] Đỏ lại thoái về, nhữ một chút, đưa xe này lên đây
+[23:02] Vậy đen sẽ không thể đi, xe 1 bình 2 đổi xe nữa
+[23:05] Thủ pháp này, cũng tương đối cao cấp
+[23:08] Các bạn có thể từ từ cảm nhận
+[23:10] Như vậy, xe của đen sẽ trở nên khá khó xử, nó không biết nên xuất động thế nào
+[23:16] Vì vậy nhìn chung, đỏ vẫn nắm giữ một chút tiên thủ nhỏ
+[23:20] Tương lai khi thời cơ chín mùi, có thể mã ăn tốt trung lộ, tiến hành một cuộc đổi quân lớn
+[23:25] Sau đó, chúng ta có xe mã pháo đối với xe song pháo của đối phương
+[23:29] Hình thành một tàn cuộc ưu thế, về đại thể vẫn có thể chấp nhận được
+[23:34] Phương án thứ 2, đen không đổi xe, trực tiếp tiến tốt, cũng khả thi
+[23:39] Vậy lúc này bên đen tấn tốt 3
+[23:41] Bên đỏ lại có một số thủ đoạn khá sắc bén
+[23:43] Ví dụ như xe 4 tiếng 4 bắt pháo
+[23:46] Cục bộ của đen vẫn có chút kỳ quặc
+[23:48] Vậy nếu xe đỏ đuổi bắt
+[23:50] Đen về cơ bản là phải bình xe bảo vệ mã
+[23:53] Nếu bạn thoái pháo
+[23:55] Xe này lại không phát huy được tác dụng
+[23:58] Hơn nữa
+[23:58] Đỏ nói không chừng còn có nước xe 4 bình 3 đánh mã
+[24:01] Đen đành phải xe 9 bình 7 bảo vệ pháo
+[24:06] Đỏ
+[24:06] Đi xe 8 tiếng 7 bắt mã
+[24:08] Mã này, không dám nhảy, nhảy thì tôi ăn tốt qua, đúng không? Vậy là đổi xe
+[24:14] Sau khi đổi xong, đỏ, còn có thể đi tiếp một nước pháo 6 tiếng 6
+[24:20] Nước tiên này vẫn khá là thoải mái, đúng không? Tôi đang dọa bắt pháo
+[24:24] Đen chỉ có một nước duy nhất là pháo 7 bình 9
+[24:27] Sau đó, đỏ lại ăn tốt
+[24:30] Đen đánh lại
+[24:31] Đỏ mã 7 tiếng 6
+[24:33] Nước mã 7 tiếng 6 xong lên, vẫn tương đối có lợi
+[24:37] Đen nhìn chung, cũng có một số áp lực
+[24:40] Tóm lại, sau khi đỏ đi binh 7 tiếng 1, đèn có 2 cách đi là tốt 3 tiếng 1 và xe 9 binh 6
+[24:47] Tuy rằng, cũng đều có thể đi, nhưng, đỏ vẫn chiếm ưu thế hơn một chút
+[24:52] Nói đến đây, các bạn có thể sẽ có một thắc mắc
+[24:56] Đối mặt với khai cuộc ít gặp, ưu thế của chúng ta dường như cũng không lớn lắm
+[25:01] Đúng vậy, tôi cho rằng, khai cuộc ít gặp tuy có những điểm không hợp lý
+[25:05] Nhưng chúng ta cũng không thể một đòn tạo sát
+[25:08] Khai cuộc ít gặp đối phó với thế trận chính quy
+[25:11] Cũng không phải là không thể đi
+[25:12] Đối với bên tấn công mà nói
+[25:15] Vẫn phải chú ý
+[25:16] Những thủ đoạn nhỏ tìm ẩn trong các khai cuộc ít gặp này
+[25:19] Phải học cách né tránh những cạm bẫy nhỏ đó
+[25:22] Đồng thời dùng lối đánh chính thống
+[25:25] Chủng kỳ lý
+[25:26] Từ từ tiến công là được
+[25:27] Về mặt tâm lý
+[25:29] Đừng quá nóng vội
+[25:31] Đừng cảm thấy đối phương có phải đang bắt nạt mình không
+[25:33] Quan trọng nhất là
+[25:35] đã là khai cuộc ít gặp, nó khó tránh khỏi có một số vấn đề nhỏ về trận hình.
+[25:40] Vậy đối thủ ở phương diện này, sát xuất phạm lỗi sẽ lớn hơn một chút.
+[25:44] Ví dụ như lúc này nếu đen nhất thời không để ý mà không bổ sĩ,
+[25:48] bị đỏ tiếng xe bắt mã này một cái, sẽ dễ xảy ra vấn đề.
+[25:52] Ngược lại, về phía bên đỏ, vì trận hình khá vững chắc, đen muốn đánh vào cũng sẽ không dễ dàng gì.
+[25:58] Vì vậy, từ góc độ, độ khó mà nói, độ khó phát triển của bên khai cuộc ít gặp,
+[26:03] là lớn hơn rất nhiều so với bên tấn công.
+[26:05] Các kỳ hữu thân mến, chúng ta sẽ còn một bài giảng nữa để nói về những khai cuộc ít gặp, có tính phổ biến hơn, đến lúc đó, chúng ta sẽ lại bàn về vấn đề này
+[26:15] Tuần Hà Pháo, cho người ta các cảm giác là tương đối vững chắc, một lối chơi thiên về, trận địa chiến
+[26:21] Bài giảng tiếp theo, chúng ta sẽ bàn về, một cách vận dụng pháo tương đối thú vị, đừng quên like, share, theo dõi cũng như ủng hộ kênh cờ tướng 360, chào tạm biệt và hẹn gặp lại
+[26:35] Các bạn hãy đăng ký kênh để ủng hộ kênh của mình nhé.

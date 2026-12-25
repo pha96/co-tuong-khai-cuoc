@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 1 · Cách học khai cuộc tốt nhất</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">48 bài giảng nguyên lý khai cuộc · Triệu Hâm Hâm</p>
+    <h1>Bài 1 — Cách học khai cuộc tốt nhất</h1>
+    <p class="lede">Khai cuộc là xác định chiến lược: chọn nơi quyết chiến, rồi dồn quân đến đó nhanh hơn đối thủ.</p>
+    <div class="toggles">
+      <label><input type="checkbox" id="tgViet"> Quân cờ chữ Việt</label>
+      <label><input type="checkbox" id="tgOv" checked> Hiện đường bố cục</label>
+    </div>
+  </div>
+  <nav class="steps wrap" aria-label="Các phần">
+    <a href="#s1"><b>1</b> Rừng biến hoá</a>
+    <a href="#s2"><b>2</b> Chọn chiến trường</a>
+    <a href="#s3"><b>3</b> Hai yếu tố</a>
+    <a href="#s4"><b>4</b> Khung tư duy</a>
+    <a href="#s5"><b>5</b> Tự kiểm</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+<section id="s1">
+  <h2><span>1</span> Vì sao khai cuộc khó học</h2>
+  <div class="cols">
+    <div class="boardcol">
+      <div class="board" id="b1"></div>
+      <p class="movecap" id="b1cap"></p>
+    </div>
+    <div class="textcol">
+      <p class="say">Tài liệu rất nhiều, nên khai cuộc tưởng dễ học. Nhưng nó khó cũng chính vì tài liệu quá nhiều: đây mới chỉ là lựa chọn cho <em>nước đi đầu tiên</em> của bên Đỏ.</p>
+      <p class="hint">Bấm từng nước đầu để xem trên bàn cờ.</p>
+      <div class="chips" id="firstChips"></div>
+      <p class="say" id="firstSay"></p>
+      <p class="say key">Không ai nhớ hết ngần ấy biến hoá. Bỏ ý định đó đi và tìm một con đường học khác.</p>
+      <div id="art1"></div>
+    </div>
+  </div>
+</section>
+
+<section id="s2">
+  <h2><span>2</span> Khai cuộc dùng để làm gì</h2>
+  <div class="cols">
+    <div class="boardcol">
+      <div class="board" id="b2"></div>
+      <div class="ctrl">
+        <button id="m0" title="Về đầu">⏮</button>
+        <button id="mPrev" title="Lùi">◀</button>
+        <button id="mNext" class="primary" title="Tiến">▶ Nước tiếp</button>
+        <button id="mEnd" title="Tới thế cờ trong video">⏭</button>
+        <button id="mAuto">Tự chạy</button>
+      </div>
+      <p class="movecap" id="b2cap"></p>
+    </div>
+    <div class="textcol">
+      <p class="say key">Khai cuộc chính là xác định chiến lược. Chiến lược là lựa chọn <em>quyết chiến ở đâu</em>.</p>
+      <p class="say">Ví dụ: ý đồ chiến lược của cấp tiến trung binh là quyết chiến ở trung lộ.</p>
+      <ol class="moves" id="moveList"></ol>
+      <p class="src">Chuỗi nước đi được dựng lại từ thế cờ hiển thị trong video; chú giải từng nước là phần bổ sung.</p>
+      <div class="quiz" id="zoneQuiz">
+        <p><b>Thử đọc thế cờ:</b> đi tới nước cuối, rồi bấm vào vùng bàn cờ mà Đỏ chọn làm nơi quyết chiến.</p>
+        <button id="zoneGo">Bật chọn vùng</button>
+        <p class="fb" id="zoneFb" role="status"></p>
+      </div>
+      <div id="art2"></div>
+    </div>
+  </div>
+</section>
+
+<section id="s3">
+  <h2><span>3</span> Hai yếu tố để chọn chiến lược</h2>
+  <div class="cols">
+    <div class="boardcol">
+      <div class="board" id="b3"></div>
+      <div class="ctrl">
+        <button id="fCenter" class="primary">Binh lực ở trung lộ</button>
+        <button id="fEdge">Binh lực ở biên lộ</button>
+      </div>
+      <p class="movecap" id="b3cap"></p>
+    </div>
+    <div class="textcol">
+      <h3>Thứ nhất: hiểu kỳ lý</h3>
+      <p class="say">Hiểu quy luật của cờ tướng, rồi vào <em>thời điểm thích hợp</em>, tại <em>địa điểm thích hợp</em>, tập trung <em>binh lực ưu thế</em> để quyết chiến. Người luôn thích quyết chiến ở biên lộ thì khả năng cao sẽ thua rất thảm.</p>
+      <div id="art3a"></div>
+      <h3>Thứ hai: lấy nhanh đánh chậm</h3>
+      <p class="say">Chơi cờ cực kỳ coi trọng hiệu suất: nhanh hơn một nước là thắng, chậm hơn một nước là thua. Thời cơ đã qua thì không trở lại.</p>
+      <p class="say key">Tiền đề là phải thoả mãn điều thứ nhất. Đột kích ở biên lộ, không nắm được mâu thuẫn chính trên bàn cờ, thì hiệu suất càng cao càng chết nhanh.</p>
+      <div class="tempo" id="tempo"></div>
+      <div id="art3b"></div>
+    </div>
+  </div>
+</section>
+
+<section id="s4">
+  <h2><span>4</span> Khung tư duy của khoá học</h2>
+  <div class="cols">
+    <div class="boardcol">
+      <div class="board" id="b4"></div>
+      <p class="movecap" id="b4cap"></p>
+    </div>
+    <div class="textcol">
+      <p class="say key">Biến hoá khai cuộc có ngàn vạn, nhưng vạn biến bất ly kỳ tông: muôn vàn thay đổi không rời cái gốc.</p>
+      <ul class="frame">
+        <li><b>Khung tư duy:</b> ba nguyên tắc lớn và bốn loại hình của khai cuộc, dùng để hiểu mọi biến hoá.</li>
+        <li><b>Hoạch định chiến lược:</b> bảy loại quân — xe, mã, pháo, tướng, sĩ, tượng, binh — bố trí thế nào trong khai cuộc là hợp lý nhất.</li>
+        <li><b>Các hệ thống khai cuộc:</b> đặt từng hệ thống vào khung lý thuyết để có cái nhìn vĩ mô.</li>
+      </ul>
+      <p class="hint">Bấm một hệ thống để xem hình cờ đặc trưng.</p>
+      <div class="chips" id="sysChips"></div>
+      <div id="art4"></div>
+    </div>
+  </div>
+</section>
+
+<section id="s5">
+  <h2><span>5</span> Tự kiểm</h2>
+  <div class="cols even">
+    <div>
+      <h3>Những câu hỏi khoá học sẽ trả lời</h3>
+      <p class="hint">Tự trả lời trước khi học tiếp; bấm để đánh dấu câu bạn còn bối rối.</p>
+      <ul class="openq" id="openq"></ul>
+      <h3>Học xong, bạn tiến bộ khi</h3>
+      <ul class="goals" id="goals"></ul>
+    </div>
+    <div>
+      <h3>Câu hỏi nhanh</h3>
+      <div id="mcq"></div>
+      <p class="score" id="score" role="status"></p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="wrap">
+  <div class="pager"><button id="pgPrev">◀ Phần trước</button><span id="pgNow"></span><button id="pgNext" class="primary">Phần sau ▶</button></div>
+  <p>Thế cờ và lời giảng lấy từ video “Bài 1 – Cách học khai cuộc tốt nhất”. Liên hệ mỹ thuật là phần bổ sung, không có trong video. Tranh thuộc phạm vi công cộng, tải từ Wikimedia Commons.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

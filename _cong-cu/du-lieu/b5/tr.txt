@@ -1,0 +1,222 @@
+[0:00] Chào các bạn kỳ hưởng, bài giảng trước chúng ta đã nói về cách sử dụng trực xa và hoành xa trong khai cuộc dạng tấn công nhanh.
+[0:11] Vậy thì tiếp theo, chúng ta sẽ cùng đổi quân về tình hình trong khai cuộc dạng tấn công chậm.
+[0:18] Chúng ta hãy xem một ví dụ trước, trung pháo đối bình phong mã.
+[0:22] Đây cũng là một nước đi đúng bài bản, được rồi, ví dụ chính mà chúng ta đưa ra hôm nay là nước binh 3 tấn 1.
+[0:29] Bên đen cũng tốt 3 tấn 1
+[0:31] Bên đỏ mã 8 tấn 9
+[0:33] Nói chung
+[0:35] Sau khi binh 3 này xông lên
+[0:37] Về mặt cảm giác
+[0:39] Nhịp độ sẽ có xu hướng chậm lại
+[0:41] Đặc biệt là sau khi con mã biên này nhảy lên
+[0:44] Tại sao vậy?
+[0:45] Bởi vì bên đỏ về cơ bản không còn nhiều khả năng tấn công từ trung lộ nữa
+[0:49] Phải không?
+[0:50] Thế bàn đầu mã không thể hình thành được nữa
+[0:52] Chỉ còn lại một mã ở trung lộ thôi
+[0:54] Vì vậy, trong các khai cuộc tiến tam binh
+[0:57] Đại đa số đều thuộc dạng tấn công chậm
+[0:59] Tất nhiên cũng có một số ít biến hóa giao tranh nảy lửa
+[1:02] Vậy thì ở đây, đã hình thành một biến hóa phổ biến nhất trong giới cờ
+[1:07] Gọi là ngũ thất pháo tiến tam binh
+[1:10] Vậy thế nào là ngũ thất pháo tiến tam binh?
+[1:14] Chính là khi đi đến đây, bên đen đi một nước tốt 1 tấn 1, bên đỏ pháo 8 bình 7, bên đen mã 3 tấn 2, bên đỏ xe 9 tấn 1
+[1:22] Nếu như nói, cấp tiến trung binh là khai cuộc dạng tấn công nhanh có độ nổi tiếng đứng đầu
+[1:27] thì ngũ thất pháo tiếng Tam Vinh có lẽ là khai cuộc dạng tấn công chậm có độ nổi tiếng đứng đầu.
+[1:34] À, biến hóa này không chỉ trường tồn với thời gian, mà hơn nữa, hàng năm, trong các khai cuộc thuộc loại trung pháo.
+[1:42] Nó đều chỉ một tỷ lệ rất lớn. Vậy tại sao khai cuộc này lại có thể nổi tiếng đến vậy?
+[1:48] Thực ra lý lẽ rất đơn giản, chúng ta chỉ cần dùng kỳ lý để phân tích là được.
+[1:53] Bên đỏ hiện tại song xe, song mã, song pháo đều đã xuất động.
+[1:57] Sau đó, hai cánh cân bằng và chiếm giữ yếu đạo, hoàn toàn phù hợp với kỳ lý, vậy còn bên đen, cũng không tệ, xe và song mã của đen sau khi xuất động, lại đi một nước ngoài mã phân xa, mã ngoài chia xe, cũng rất phù hợp với kỳ lý.
+[2:12] Khi đi đến đây, bên đen phải đối mặt với khá nhiều lựa chọn.
+[2:16] Trong bài giảng này của chúng ta, tạm thời sẽ không đề cập đến, bởi vì ngũ thất pháo tiếng tam binh cũng sẽ là một trong những khai cuộc mà chúng ta sẽ giải thích trọng điểm tiếp theo.
+[2:25] Bài giảng này, thực ra là muốn giới thiệu cho mọi người một biến hóa khác.
+[2:30] Đó là khi bên đỏ đi mã 8 tấn 9.
+[2:34] Bên đen thực ra cũng có một số ý tưởng khác.
+[2:37] Ý tưởng gì?
+[2:38] Trong thế trận ngũ thất pháo tiến tam binh, quyền lựa chọn chủ yếu nằm ở bên đỏ, phải không?
+[2:43] Nếu bên đỏ không dựng trung pháo, thì không thể nào hình thành ngũ thất pháo tiến tam binh được.
+[2:48] Hoặc nói cách khác, nếu đỏ không tiến binh 3 này lên, mà chọn tiến binh 7, thì đó lại là một biến hóa khác rồi.
+[2:54] Vì vậy, việc lựa chọn khai cuộc là tự do, đặc biệt là bên đỏ, đã chiếm một phần lớn quyền chủ động, nhưng cũng không phải nói là bên đen không có quyền lựa chọn, phải không? Không phải cứ cầm tiên là có tự do, còn tôi đi sau thì không có.
+[3:09] Do đó, bên đen ở đây cũng đang suy nghĩ một vấn đề.
+[3:13] Vì anh đã chọn ngũ thất pháo tiếng tam binh, vậy thì có thể thấy, anh nhất định rất quen thuộc với biến hóa này.
+[3:19] Vậy thì tương đối mà nói, không phải kỳ thủ nào cũng đều rất quen thuộc với biến hóa này.
+[3:24] Vì vậy, với tư cách là bên đi sau, nếu như tôi đối với ngụ thất pháo tiếng tam binh, không hiểu rõ lắm, lúc này mà đi theo biến hóa đó, khó tránh khỏi sẽ bị thiệt thòi
+[3:35] Do đó, với tư cách là bên đi sau, có một lối tư duy rất quan trọng
+[3:39] Đó là nếu không giỏi, có thể cân nhắc thay đổi nước đi từ sớm
+[3:43] Tìm kiếm một số biến hóa mà mình có thể nắm bắt tốt hơn
+[3:47] Ví dụ như lúc này, bên đen không nhất thiết phải đi tốt một tấn một
+[3:53] Phải không? Bên đen có thể cân nhắc bay tượng 3 tấn năm.
+[3:57] Đây cũng là một loại biến hóa.
+[3:59] Việc bay tượng phải này, chúng ta xét từ góc độ kỳ lý.
+[4:03] Bản thân nó cũng không có vấn đề gì lớn, phải không?
+[4:06] Dù sao thì tôi cũng cố trung lộ một chút là điều hoàn toàn hợp lý.
+[4:09] Biến hóa này là một bộ khóa học trên nền tảng thiên thiên tượng kỳ do quốc tế Đại sư Nhíp Thiết Văn thực hiện.
+[4:15] Có tên là việc tiếng tam binh đối bình phong mã hữu tượng.
+[4:18] Biến hóa này, thực ra chính là để cho các kỳ hữu chúng ta một giải pháp.
+[4:21] Đó là khi bạn là bên đi sau, không muốn đi vào thế ngũ thất pháo tiếng Tam Binh, vì trong ngũ thất pháo tiếng Tam Binh, biển hóa tương đối nhiều, vậy thì tôi muốn thay đổi thế trận từ sớm.
+[4:31] Nước tượng 3 tấn năm này chính là một phương án khá tốt, được rồi, đối mặt với việc đen bay tượng, bên đó lại nên lựa chọn như thế nào? Chúng ta hãy giới thiệu sơ qua.
+[4:41] Lựa chọn thứ nhất là xe 9 tấn 1. À, nước xe 9 tấn 1 này chắc chắn cũng phù hợp với kỳ lý. Tôi xuất động quân chủ lực, đặc biệt là xuất xe. Điều này hoàn toàn không có vấn đề.
+[4:51] Sau khi xuất xe, nó chủ yếu có hai hướng. Hướng thứ nhất, xe 9 bình 6, chiếm lộ trong. Điều này thì không cần phải bàn. Hướng thứ hai, là chuẩn bị xe 9 bình 7, sau này binh 7 tấn 1, để đánh thông lộ 7. Các xuất xe này, trong các bài giảng sau của chúng ta, cũng sẽ có chuyên đề giới thiệu. Được rồi, vậy xe 9 tấn 1 không có vấn đề gì.
+[5:11] biến hóa mà chúng ta sẽ nói trong bài giảng này
+[5:13] là biến hóa thứ hai
+[5:14] gọi là pháo 8 tấn 4
+[5:16] nước này đã hình thành thế trận ngũ bác pháo
+[5:19] vậy ý nghĩa của nước cơ này là gì?
+[5:21] Thực ra, chính là nhắm vào sau khi đen bay tượng
+[5:23] đã để lại ẩn họa
+[5:25] À, chúng ta nói giai đoạn khai cuộc
+[5:27] củng cố trung lộ tất nhiên là điều hợp lý
+[5:29] nhưng tại sao trong 3 nguyên tắc lớn của khai cuộc
+[5:32] điều chúng ta nhấn mạnh lập đi lập lại
+[5:34] đều là tầm quan trọng của quân chủ lực
+[5:36] À, xuất động quân chủ lực, phải không?
+[5:39] Hai cánh cân bằng
+[5:40] bao gồm cả tranh chiếm yếu đạo, về cơ bản đều liên quan đến quân chủ lực, không hề đề cập đến việc củng cố trung lộ, v.v.
+[5:48] À, mọi người có thể suy nghĩ về vấn đề này, thực tế thì, là như thế này.
+[5:53] Sĩ, tượng, so với xe, mã, pháo, chúng là các quân nhỏ.
+[5:58] Vì vậy, khi chúng ta hệ thống hóa các nguyên tắc khai cuộc, chắc chắn phải bỏ nhỏ bắt lớn, phải không?
+[6:04] Trước tiên hãy xem xét những điểm trọng yếu, nhưng tác dụng của sĩ, tượng cũng không thể xem nhẹ, phải không?
+[6:09] Nếu đối phương thực sự tấn công trung lộ của bạn, sỉ, tượng không thể không bổ, phải không?
+[6:15] Việc bổ sỉ, tượng là có nguyên tắc
+[6:17] Sau này chúng ta sẽ còn đề cập đến một câu ngạng ngữ về khai cuộc, gọi là việc cờ dở hay bổ tượng loạn
+[6:23] Tất nhiên, về việc sử dụng sỉ, tượng, chúng ta có thể sẽ nói đến trong vài bài cuối của bộ khóa học này
+[6:28] Vì trước đó, trọng tâm vẫn là phải nói về cách sử dụng tốt các quân chủ lực
+[6:33] Nhưng ở đây, cũng nên đề cập một chút, việc đen bay tượng 3, nước cờ này trông có vẻ rất hợp lý
+[6:38] Vì bay tượng lên là để củng cố, tương lai có khả năng xe một bình bốn tạo thế thiếp thân xa, phải không?
+[6:44] Nhưng một khi tượng này bay lên, mọi người hãy nhớ, nhất định là có lợi có hại.
+[6:49] Ví dụ như sau khi tượng này bay lên, đỏ liền theo đó một nước pháo 8 tấn 4, nước cơ này có ý gì?
+[6:56] Nước sau, đỏ sẽ chuẩn bị pháo 8 bình 3 để đánh tốt.
+[6:59] Sau khi đánh tốt xong, nó không chỉ đơn giản là ăn một con tốt, một mặt nó ép mã, mặt quan trọng hơn là nó nhắm vào tượng đáy của đen.
+[7:09] Điều này vô cùng quan trọng, nói cách khác, cũng là nước pháo này đánh vào con tốt đó, nhưng do đen bay tượng 3, nên nó có tác dụng em một mũi tên trúng 3 đích, ghiệt bắt tốt, ép mã và nhòm tượng.
+[7:21] Giá trị của nó đã trở nên rất lớn.
+[7:24] Vậy ở đây chúng ta hãy tự hỏi lại.
+[7:26] Nếu như trước khi đen bay tượng,
+[7:29] đỏ đã đi pháo 8 tấn 4, thì lúc đó đen sẽ bay tượng nào?
+[7:33] Mọi người có thể suy nghĩ về vấn đề này, hãy viết câu trả lời của bạn trong phần bình luận nhé.
+[7:38] Được rồi
+[7:40] Chúng ta tiếp tục
+[7:42] Sau khi đỏ tấn pháo
+[7:43] Bền đèn rõ ràng không thể chấp nhận để pháo của đỏ đánh qua
+[7:47] Vì vậy đã tiến hành đổi quân
+[7:51] Nước đổi quân này cũng có nguyên tắc của nó
+[7:53] Sau khi đổi quân xong
+[7:55] Bền đèn đã bay một con tượng cao
+[7:58] Chúng ta biết trong giai đoạn khai cuộc
+[8:00] Bay tượng cao thật ra là không tốt lắm
+[8:02] Nhưng so với việc để đỏ đi pháo 8 bình 3 đánh qua vài một mũi tên trúng 3 đích
+[8:07] thì đây chỉ có thể nói là ở trong 2 cái hại, chọn cái ít hại hơn.
+[8:11] Vì vậy, đèn vẫn vui vẻ chấp nhận kết quả này.
+[8:14] Sau khi bay tượng xong, đó lại đối mặt với vài lựa chọn khá quan trọng.
+[8:18] Ở đây khá nhiều sự lựa chọn, ví dụ như pháo 8 bình 7, hoặc là pháo 8 bình 1.
+[8:24] Hai nước cờ này, mục đích khá là thống nhất, đó là tôi chuẩn bị xe 9 bình 8 để xuất động.
+[8:28] À, xuất 1 trực xa, lựa chọn thứ 3 là mã 3 tấn 4.
+[8:33] Vậy ở đây, chúng ta giới thiệu 2 biến hóa.
+[8:36] Biến hóa thứ nhất, pháo bình bậy ép mã. Sau khi ép mã, đèn xuất xe, đỏ xuất xe. Đây đều là những nước đi theo sách vỡ rồi. Sau khi xuất xe, đèn tất nhiên đối mặt với lựa chọn. Đèn khả năng cao sẽ đi pháo 2 tấn 4, bởi vì lúc này với tư cách là bên đèn, quần pháo này chắc chắn phải di chuyển. Vậy thì chắc chắn sẽ xem xét việc phong tỏa. Phong tỏa xe nào là một vấn đề? Tất nhiên vấn đề này không cần phải nói sâu, vì đèn rõ ràng không thể đi pháo 8 tấn 4, phải không?
+[9:04] Nếu đi pháo 8 tấn 4, tôi đi mã 3 tấn 4 lại là nước tiên, như vậy là bị bắt hỏng ngay, vì vậy bình thường chắc chắn là pháo 2 tấn 4
+[9:12] Tất nhiên, ở đây ngoài pháo 2 tấn 4, Đại sư Nhít trong khóa học cũng đã đề cập, pháo 2 tấn 5 không lý tưởng lắm, vì nếu bạn đi pháo 2 tấn 5, lại giúp người ta mã 3 tấn 4 nhảy ra
+[9:23] Nước nhảy ra này, nước sau mã 4 tấn 6, lại mã 6 tấn 4, mã đi như rồng bay, khá là nguy hiểm, do đó, đen phải đi pháo 2 tấn 4, tạm thời tránh việc bạn mã 3 tấn 4, đồng thời lại phong tỏa được xe của bạn, được rồi, sau khi phong tỏa ở đây, đỏ nhất định phải xem xét, xe này tạm thời bị phong tỏa, vậy thì bên này tôi không thể để anh phong tỏa nữa.
+[9:44] Quân trực xa này, chúng ta nói, trong khai cuộc tấn công chậm có thể phát huy tác dụng gì, thật ra cũng khá tương tự với khai cuộc tấn công nhanh đã đề cập trước đó. Chỉ có điều tác dụng mà nó phát huy không hoàn toàn giống nhau, bởi vì trong khai cuộc tấn công nhanh, khả năng cao chắc chắn là phải ép qua, phải không? Điều này phải thể hiện thái độ tấn công.
+[10:02] Nhưng lúc này mà ép qua, vì là tấn công chậm, áp lực của bạn lên đen ở các phương diện khác không mạnh như vậy
+[10:09] Vậy thì bên đen, có khả năng sẽ mã 7 tấn 6 song ra, sau khi song ra, nước sau còn có nước tiên tượng 7 thoái 5, nhân tiện giải quyết luôn vấn đề tượng cao
+[10:21] Vì vậy, nước xe 2 tấn 6 của đỏ, tuy không phải là không được, nhưng tác dụng của nước cờ này dường như không rõ ràng lắm
+[10:28] Tác dụng nào mới rõ ràng, thực ra xem xếp tuần hà sa sẽ tốt hơn một chút.
+[10:35] Vì bên này tạm thời bị phong tỏa, vậy tuần hà sa có hai mục đích. Thứ nhất, binh 7 tấn 1, phải không? Sau khi đổi quân xong, xe sẽ tấn công qua. Thứ hai, binh 9 tấn 1, sau này mã 9 tấn 8. Điều này chúng ta cũng đã đề cập trong khóa học lý thuyết Trung Quốc.
+[10:51] Vấn đề về xe phong tỏa, nước xe 2 tấn 4 này, mục đích thì rõ ràng, nhưng về mặt thủ pháp, chưa đủ dài dặn, ý là sao?
+[11:00] Nếu bạn đi xe 2 tấn 4, đèn có thể sẽ pháo 8 bình 9 để đổi quân, đổi quân như vậy, đỏ hơi có chút khó xử, đỏ có nên đổi không? Nếu đổi đi, à, xe ở lộ 8 của đỏ tạm thời bị phong tỏa, thế cờ như vậy cũng không lý tưởng lắm. Còn nếu không đổi, lại phải xem xét vấn đề xe đi đâu.
+[11:18] Ví dụ bạn đi xe 2 bình 4 một cách bình thường, đen có thể sẽ theo đó đi một nước xe 8 tấn 6. Một khi theo vào, nước sau sẽ trực tiếp dọa xe 8 bình 7 để ép mã. Bạn đi binh 9 tấn 1, không kịp nữa, hơi chậm, có kỳ hữu lại hỏi, thế tôi đi xe 2 bình 3 thì sao? Tôi bên này tấn công tượng của anh, vậy nước sau, tôi sẽ tiến binh.
+[11:40] Đen có thể vui vẻ chấp nhận, cứ bay một tượng, bạn tấn binh, đen nhảy mã. Nếu bạn lại nhảy tiếp, đen có thể mã ăn tốt trung tâm rồi bên này lại bắt xe của bạn, tức là vị trí xe 2 bình 3 của bạn, cuối cùng sẽ bị người ta lợi dụng, cũng không lý tưởng lắm.
+[11:55] Vì vậy ván cờ này, bên đỏ đã rất già dặn, sau khi đen đi pháo 2 tấn 4, đã đi một nước cờ hiệu suất rất cao, đó là binh 7 tấn 1. À, binh 7 tấn 1, bạn đi tốt 3 tấn 1, đây là chắc chắn phải ăn. Sau khi ăn xong, đỏ tiếp tục đi một nước xe 2 tấn 4. Nước này, chính là một chiến lược rất phổ biến của trực sa khi tranh đoạt trên các lộ xe.
+[12:16] Điều này rất quan trọng, mọi người nhất định phải lĩnh hội, đó là về mặt thứ tự. Nếu nâng xe lên trước, đèn chắc chắn sẽ đổi, nhưng nếu bạn thông qua việc thí binh trước rồi mới nâng xe lên, đèn sẽ không thể đổi được nữa, bởi vì lúc này bạn mà đổi, đỏ thuần thế tấn công qua ngay, hiệu suất này rất cao. Họ không cần phải né đi một nước.
+[12:37] Vì vậy đối với bên đen mà nói
+[12:40] Lúc này tuyệt đối không thể tiến hành đổi quân nữa
+[12:42] Ở đây có một vấn đề cốt lõi
+[12:45] Đó là đỏ muốn thí binh
+[12:46] Nó phải có tính khả thi
+[12:47] Tức là con binh này
+[12:49] Nó chạy không thoát, phải không?
+[12:52] Bây giờ nếu đen đi tốt 3 tấn 1
+[12:53] Đỏ có thể trực tiếp ăn mất
+[12:56] Vì đen không thể đánh tốt trung tâm
+[12:59] Đánh tốt trung tâm
+[13:00] Tôi ăn một nước
+[13:01] Anh ăn lại
+[13:02] Tôi trực tiếp rút mất xe
+[13:04] Như vậy là đen sẽ thiếu một quân
+[13:06] Vì vậy, sau khi tấn xe bắt
+[13:08] Tốt của đen khó mà giữ
+[13:10] Còn nếu đen đi tốt 3 bình 2 để né
+[13:13] Đỏ có nhiều cách đối phó
+[13:16] Ví dụ như binh 9 tấn 1
+[13:18] Để ăn chết con tốt này
+[13:20] Cách này khá phổ biến
+[13:21] Hoặc là, mã 9 tấn 7 nhảy ra
+[13:24] Cũng khả thi
+[13:25] Tóm lại
+[13:26] Tốt của đen sau khi qua sông
+[13:28] Có chút y gân gà
+[13:31] Ăn không ngon, bỏ thì tiếc
+[13:33] Vì vậy, đây là một thủ đoạn rất phổ biến của đỏ để tranh giành hiệu suốt suốt xe.
+[13:38] Được rồi, đây là ví dụ đầu tiên chúng ta giới thiệu về cách sử dụng trực sa.
+[13:43] Chúng ta hãy xem ví dụ thứ hai, đó là khi đen bay tượng, đỏ không chọn pháo 8 bình 7, mà chọn trước một nước mã 3 tấn 4.
+[13:51] Đại sư Nhíp trong bộ khóa học này về biến hóa đó, đã dạng rất đặc sắc, chúng ta hãy xem qua một chút.
+[13:57] Mã 3 tấn 4, đen bổ sĩ, lúc này bên đỏ, đã chọn pháo 8 bình 1
+[14:03] Đánh tốt
+[14:05] Sau khi đánh tốt, bên đen đã đi một nước pháo 8 tấn 5, bởi vì nước pháo 8 tấn 5 này trông có vẻ là một nước tiên, bên này dọa bắt pháo của anh, phải không?
+[14:15] Đen bên này cũng giữ pháo, bên đỏ đã đi một nước pháo 1 bình 3
+[14:21] Ván cờ được chọn này, là của Hồ Vinh Hoa, tiền thắng từ xuyên
+[14:25] Ván cờ này cũng là một trận kinh điển của năm đó
+[14:27] Góc độ chúng ta phân tích ván cờ này
+[14:30] Vẫn là đứng trên góc độ của trực sa
+[14:32] Chúng ta hãy xem
+[14:33] Sau khi đỏ đi pháo một bình ba
+[14:35] Đã có nước xe 2 tấn 2 ăn pháo
+[14:37] Vì vậy ở đây không thể không nhắc đến
+[14:41] Trực sa trong cuộc tranh đoạt trên các lộ xe
+[14:43] Ngoài việc đối kháng giữa phong tỏa và phản phong tỏa
+[14:47] Còn có một cái gọi là kiềm chế và phản kiềm chế
+[14:51] Tức là dù xe pháo của anh phong tỏa tôi là đúng
+[14:55] Nhưng ngược lại, tôi cũng đang kiềm chế xe pháo của anh, phải không?
+[14:59] Tôi đi pháo một bình ba, tôi nhắm vào tuyến đáy của anh
+[15:01] Tôi ngay lập tức có nước tiên xe 2 tấn 2 chém pháo, giống như trong định lực vật lý
+[15:06] Tác dụng của lực là tương hổ, vì vậy cuộc tranh đoạt trên lộ này cũng là tương hổ
+[15:11] Anh ép tôi, tôi kiềm chế anh, rốt cuộc ai mạnh hơn, nói chung là không rõ ràng lắm
+[15:17] Được rồi, sau pháo một bình ba, đèn lúc này, trong thực chiến đã đi pháo 2 tấn 5
+[15:22] Trong bài giảng này của chúng ta, chủ yếu muốn nói về nước cờ tượng bảy thoái năm.
+[15:28] Nước cờ này, có thể nói là một nước yếu, nhưng chúng ta phải giải thích rõ tại sao nó yếu.
+[15:34] Sau khi lùi tượng, tác dụng của nó là để ngăn xe của anh chém pháo.
+[15:37] Điều này hoàn toàn hợp lý, nhưng tại sao nước cờ này lại không tốt?
+[15:41] Tại sao tôi chỉ đơn giản là lùi một tượng?
+[15:44] Tôi đối phó với đòn mộng cung pháo của anh lại không tốt.
+[15:46] Thực tế là, là như thế này, bởi vì sau khi anh lùi tượng, đỏ liền theo đó một nước xe 8 tấn 6.
+[15:52] Nước cờ này có thể coi là một nước cờ đẳng cấp. Nước cờ này, những kỳ hữu có trình độ nhất định của chúng ta là nhất định phải đi ra được. Nếu nước cờ này không đi ra được, chứng tỏ sự hiểu biết của chúng ta về cuộc diện chưa đủ nhạy bén. Nước ép cờ này, giá trị cực lớn, và mọi người, bây giờ cũng có thể đứng ở phía bên đi sau để suy nghĩ, cảm nhận xem hình thế như thế nào.
+[16:13] Bề ngoài thì, tôi bên này ép anh, anh bên này ép tôi, xem ra cũng tương đương nhau, nhưng thực tế, xe của đỏ ép qua, đen cực kỳ khó chịu, vấn đề chính là mã lộ 3 của đen quá yếu.
+[16:26] Ví dụ, đen bây giờ đổi xe, đỏ tất nhiên không thể đổi, chắc chắn sẽ ép vào, sau khi ép vào, đen mà bảo vệ, đỏ liền mã 4 tấn 6, xong vào, được rồi, từ đây, chúng ta đã thấy, cái gọi là khai cuộc tấn công chậm, tuyệt đối không phải là không tấn công, phải không?
+[16:43] Mà là nắm bắt nhịp độ tấn công một cách cân bằng hơn, tiến công một cách vững chắc, trong quá trình tấn công, trực xa qua sông, áp dụng chiến lược kiềm chế.
+[16:51] Iểm trợ cho các quân phía sau tiến lên, vẫn là một phương thức tấn công vô cùng hiệu quả
+[16:57] Chỉ khác với tấn công nhanh ở chỗ, tấn công nhanh về đại thể vẫn là tấn công từ trung lộ, nhưng tấn công chậm, hướng tấn công của nó lại phong phú hơn
+[17:06] Ví dụ như sau khi mã này vào, nước sau, mã 6 tấn 4, phải không?
+[17:11] Tấn công ở lộ trong của anh, cùng với mã ngoà tàu, và pháo ở lộ 3, nó cũng là một hướng tấn công rất tốt
+[17:17] Tương lai nếu có khả năng, Đỏ sẽ có thủ đoạn pháo 5 bình 3 để đánh mã
+[17:22] Thậm chí, trong nhiều khai cuộc tấn công chậm
+[17:28] Cũng không nhất thiết phải ngay lập tức hình thành thế công
+[17:31] Nhiều khi, tôi cứ đưa xe này qua, vì xe của tôi tạm thời đang ép mã, pháo của anh
+[17:37] Về mặt so sánh lực lượng, tôi đã chiếm được lợi thế, phải không?
+[17:42] Vậy tôi sẽ đưa những quân dư thừa này, đầu tư vào các khu vực khác, để tạo ra uy hiếp cho anh
+[17:47] Còn bên này, tôi dù không xuất động, cũng đã chiếm được lợi thế, giành được một số yêu thế về không gian, khi có thế công, thì tổ chức tấn công, khi không có thế công, tìm cách chiếm một chút thực lợi cũng không tồi. Vì vậy, về đại thể, tư duy là như vậy, chúng ta hãy tổng kết lại bài giảng này. Bài giảng này chúng ta đã nói về vấn đề sử dụng trực sa trong khai cuộc dạng tấn công chậm.
+[18:09] Vậy tổng kết lại 3 điểm tác dụng
+[18:12] Điểm thứ nhất, tất nhiên là phổ biến nhất, đó là phong tỏa và phản phong tỏa
+[18:17] Nếu anh không phong tỏa tôi, tôi sẽ kiềm chế anh
+[18:20] Nếu anh phong tỏa tôi, tôi sẽ phản phong tỏa, tấn công lại anh
+[18:24] Điểm thứ hai, là kiềm chế và phản kiềm chế
+[18:27] Bên này tôi giữ xe pháo của anh, thực ra cũng là bị tôi kiềm chế
+[18:31] Có cơ hội là tôi vẫn sẽ ăn pháo của anh
+[18:33] Đặc biệt, ván cờ thực chiến này là một ví dụ rất kinh điển
+[18:36] Cuối cùng đỏ đã thông qua thủ pháp kiềm chế mạnh mẽ để ăn mất một quân của đối phương
+[18:42] Ván cờ này, chúng tôi cũng đã đặt ở phía dưới bài giảng này để mọi người thưởng thức
+[18:48] Điểm thứ ba, không gian phát huy lớn nhất của trực sa
+[18:55] Vẫn là quá hà sa, chiếm lĩnh tuyến tốt của đối phương, tạo ra một thế trận kiềm chế, sau đó phối hợp với các quân phía sau, tấn công nhiều điểm
+[19:04] Tất nhiên, ngoài cách tấn công cứng rắn của quá hà sa, cũng có cách đi tuần hà sa, bài giảng trước chúng ta cũng đã đề cập đến tuần hà sa, nó cũng có nhiều cách xuất quân. Ví dụ như tôi thông qua việc thí binh trước, như vậy hiệu suất xuất quân sẽ nhanh hơn.
+[19:18] Được rồi, ba điểm này, chính là những điểm khá quan trọng mà tôi đã tổng kết cho mọi người về giá trị của trực sa trong khai cuộc dạng tấn công chậm
+[19:26] À, đã nói về trực sa, chúng ta hãy xem lại xem, trong khai cuộc tấn công chậm, hoành sa lại có điểm gì khác biệt
+[19:33] Các bạn kỳ hữu thân mến, chúng ta hẹn gặp lại ở bài giảng tiếp theo

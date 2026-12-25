@@ -1,0 +1,497 @@
+[0:00] Chào các bạn kỳ hữu. Hai bài giảng trước chúng ta đã lần lượt nói về cách phong tỏa xe của đối phương. Dù là đơn pháo phong sa hay sòng pháo phong sa, bản chất đều là dùng cả xe pháo để tiến hành phong tỏa. Vậy có cách nào vừa phong tỏa được xe của đối phương, lại vừa có thể để xe của mình tự do hành động không? Bài giảng này chúng ta sẽ giới thiệu phương pháp đó, gọi là ngoại mã phong sa.
+[0:28] Trước khi bắt đầu, mong các bạn hãy dành một giây để ủng hộ kênh Cờ Tướng 360 bằng cách nhấn like, theo dõi kênh và chia sẻ video bài giảng cho bạn bè cùng theo dõi
+[0:37] Ok, chúng ta hãy xem trước một ví dụ về khai cuộc dạng tấn công
+[0:42] Tất nhiên, đó là thế ngũ thất pháo tiếng tam binh mà chúng ta khá quen thuộc
+[0:46] Bàn cơ này, thực ra chúng ta trước đây cũng đã nói đến
+[0:50] Chỉ có điều trọng tâm, không biết mọi người còn có ấn tượng không?
+[0:54] Chúng ta đã nói về cách đi đại xuất xa của bên đen, đồng thời cũng đã đề cập đến
+[0:58] Đen ngoài tốt 1 tấn 1 đại xuất xa
+[1:01] Còn có xe 1 tấn 3
+[1:03] Biển hóa này tôi gọi là tiểu xuất xa
+[1:05] Tất nhiên còn có cách ra quân hoành xa như vậy
+[1:08] Ưu thế của ngoại mã phong xa chính là như vậy
+[1:11] Tương lai, xe có thể tùy tình hình mà xuất động
+[1:15] Mà không cần phải như đơn pháo phong xa
+[1:17] Ở các lộ 2, lộ 8 tranh đoạt vô cùng quyết liệt
+[1:21] Đây là một ưu thế hiển nhiên
+[1:24] Nhưng chúng ta cũng đã đề cập
+[1:26] Bất kỳ chiến thuật nào cũng có lợi có hại, yêu thế rất rõ ràng
+[1:30] Vậy nhược điểm ở đâu?
+[1:32] Đây là vấn đề chính chúng ta cần thảo luận trong bài giảng này
+[1:35] Mọi người cũng có thể suy nghĩ về vấn đề này
+[1:38] Cảm nhận trực quan nhất về ngoại mã phong xa
+[1:40] Là mã này dù sao cũng đã nhảy ra ngoài
+[1:44] Thế bình phong mã, bây giờ nó chỉ có một mã giữ trung lộ
+[1:47] Điều đó có nghĩa là
+[1:49] Đỏ có khả năng sẽ tấn công ở trung lộ
+[1:51] Vì vậy, nếu nói về nhược điểm của ngoại mã phong xa
+[1:55] Có khả năng trung lộ của mình sẽ tương đối yếu hơn một chút
+[1:58] Đỏ có cách tấn công nào hiệu quả không?
+[2:01] Mọi người nếu còn nhớ bài giảng về đại xuất xa thì sẽ rất rõ ràng
+[2:05] Đúng vậy, đỏ xuất xe
+[2:07] Nếu đèn đi đại xuất xa
+[2:09] Đỏ có một khả năng là mã 3 tấn 4
+[2:12] Một biến hóa như vậy
+[2:14] Biến hóa này chúng ta tạm chưa nói nó có ổn hay không
+[2:17] Nhưng tư tưởng mà nó thể hiện là
+[2:19] Đỏ có thể hy sinh một mã
+[2:21] Để tấn công trung lộ của đối phương
+[2:23] Từ đó có thể thấy, trung lộ của đen vì ngoại mã phong sa quả thực tương đối trống trải
+[2:29] Một chiến thuật, sau khi đã liệt kê ra yêu và nhược điểm của nó
+[2:33] Theo logic của bộ khóa học này, bắt buộc phải đặt nó vào các loại hình khác nhau để đánh giá
+[2:39] Nhược điểm của ngoại mã phong sa chính là trung lộ
+[2:42] Mọi người có thể suy nghĩ xem, trong loại hình khai cuộc nào nhược điểm của nó sẽ không rõ ràng như vậy
+[2:48] Hiển nhiên là trong cờ tán thủ, phải không?
+[2:51] dạng tấn công, người ta bày một trung pháo
+[2:54] anh sau khi ngoại mã phong xa
+[2:55] trung lộ tất yếu sẽ có một số trống trải
+[2:58] đây là một vấn đề
+[2:59] trong cờ tán thủ
+[3:01] vì nhịp độ tấn công của hai bên không nhanh như vậy
+[3:04] nên vấn đề gọi là trung lộ trống trải
+[3:06] của ngoại mã phong xa
+[3:07] sẽ không quá nổi bật
+[3:08] chúng ta hãy lấy vài ví dụ đơn giản
+[3:11] ví dụ như trong thế tiên nhân
+[3:14] chỉ lộ đối binh cục
+[3:15] sau khi biến thành một thế trận tán thủ
+[3:17] đen xuất xe
+[3:19] Lúc này đỏ có cách đi pháo 2 bình 4
+[3:22] Sau pháo 2 bình 4, đen về cơ bản chắc chắn phải mã 7 tấn 8
+[3:26] Ngoại mã phong xa bởi vì đen đã đi hoành xa rồi, phải không?
+[3:31] Vậy không thể nào lại ra trực xa nữa
+[3:33] Vì vậy để phong tỏa đường ra của xe, về cơ bản là phải ngoại mã phong xa
+[3:37] Tất nhiên, ngoài việc phong tỏa, nó cũng có một tư duy
+[3:41] Là anh muốn ra thì cứ ra, tôi mặc kệ
+[3:43] Tôi xe 9 bình 3, đây cũng là một cách ra quân bình thường
+[3:47] Anh ra xe, tôi bình pháo
+[3:50] Quay lại đây, nước mã 7 tấn 8 phong xa này
+[3:54] Chúng ta đã thấy, thực ra trung lộ sẽ không có vấn đề gì
+[3:57] Bởi vì hai bên đều bay tượng
+[3:59] Nhịp độ tấn công tương đối chậm
+[4:02] Sau khi ngoại mã phong xa
+[4:04] Bình thường, đó có thể sẽ xe 1 tấn 1
+[4:06] Dù sao cũng là ra quân thông thường
+[4:09] Tương lai xe 1 bình 6
+[4:11] Hoặc xe 1 bình 3
+[4:12] Từ lộ 3 tiến lên
+[4:14] Đây là một thế trận tổng thể
+[4:16] Lấy một ví dụ nhỏ đơn giản như vậy đã giải thích rằng trong cờ tán thủ vì cuộc đối công ở trung lộ không căng thẳng lắm, nên tầng suất của ngoại mã phong xa cao hơn rất nhiều. Tất nhiên, cũng không phải nói trong cờ tán thủ sẽ không đối mặt với vấn đề trung lộ.
+[4:32] Tiếp theo chúng ta sẽ lấy 2 ví dụ
+[4:35] Ví dụ chúng ta lấy là phi tượng đối quá cung pháo
+[4:40] Quá cung pháo đối phó với phi tượng cũng là một cách đi rất chính thống
+[4:44] Đỏ ở đây, tất nhiên có cực kỳ nhiều lựa chọn
+[4:48] Chúng ta lấy 2 ví dụ thôi
+[4:50] Thứ nhất là theo bài bản
+[4:51] Đỏ nhảy 1 chánh mã, mã 2 tấn 3
+[4:54] Điều này rất bình thường
+[4:55] Đen nhảy mã, đỏ xuất xe, đen bình xe
+[4:59] Đỏ pháo 2 tấn 4
+[5:01] Đen tốt 7 tấn 1
+[5:02] Mấy nước đi theo bài bản này
+[5:04] Nếu mọi người ở 2 bài giảng trước
+[5:07] Đã học tương đối vững chắc
+[5:08] Về cơ bản là một cách đối phó thuận theo tự nhiên
+[5:11] Sau đơn pháo phong xa
+[5:13] Chúng ta đã đề cập
+[5:14] Tốt 7 tấn 1 có thể tấn lên
+[5:16] Thì vẫn nên thúc lên
+[5:18] Phải không?
+[5:20] Tương lai có cơ hội sẽ có mã 7 tấn 6 để phản công
+[5:22] Được rồi
+[5:23] Sau khi đen binh 7 tấn 1
+[5:26] Đỏ cũng là nước đi theo thói quen
+[5:28] Anh tấn binh 7
+[5:29] Tôi cũng binh 7 tấn 1
+[5:31] Đen mã 2 tấn 1
+[5:33] Đỏ mã 8 tấn 7
+[5:35] Đi đến đây
+[5:36] Thực ra hai bên đều ra quân bình thường
+[5:38] Tiếp theo
+[5:39] Hướng ra quân chính của đen là gì?
+[5:42] Tất nhiên là phải tìm cách để xe này phát huy tác dụng
+[5:45] Đúng không?
+[5:46] Được rồi
+[5:47] Vậy ra xe
+[5:48] Đại khái cũng có mấy cách
+[5:50] Chúng ta trước đây cũng đã đề cập
+[5:52] Cách trực quan nhất
+[5:53] Tất nhiên là ra hoành xa
+[5:55] Đúng không?
+[5:55] Trực xa bây giờ không ra được
+[5:57] Được rồi
+[5:58] Vậy ra hoành xa
+[5:59] Có thỏa đáng không?
+[6:00] Phải nói là trong các giải đấu
+[6:01] Nước ra hoành xa này
+[6:03] Tương đối ít
+[6:05] Nguyên nhân chính tương đối trực quan
+[6:06] Điểm thứ nhất là
+[6:08] Quá cung pháo này đã chiếm giữ lộ trong này rồi
+[6:10] Vì vậy đen không thể đi xe 1 bình 4
+[6:13] Phải không?
+[6:14] Tiếp theo
+[6:15] Chỉ còn xe 1 bình 6
+[6:16] Một đường này
+[6:17] Tất nhiên đường xe 1 bình 6 này
+[6:20] Có vấn đề nhỏ nào không?
+[6:22] Đây là điều đỏ cần suy nghĩ
+[6:23] Được rồi
+[6:24] Nếu đen xuất xe
+[6:26] Đỏ có một lựa chọn
+[6:27] Là xe 9 tấn 1
+[6:29] Anh ra hoành xa
+[6:30] Tôi cũng ra hoành xa
+[6:31] Ở đây đen phải lựa chọn
+[6:33] Có nên đi xe 1 bình 6 không?
+[6:36] Sau khi đi xe 1 bình 6
+[6:37] Có vấn đề nhỏ nào không?
+[6:40] Đỏ có thể sẽ đi một nước xe 9 bình 2
+[6:42] Nước xe 9 bình 2 này
+[6:45] Mọi người có thể nhớ lại
+[6:46] Trong thế tả pháo phong xa
+[6:48] Có một nước đen xe 2 tấn 4
+[6:50] Rồi xe 2 bình 8 qua
+[6:51] Mục đích của nó là
+[6:53] Lợi dụng 2 xe
+[6:54] Ở lộ 2 tạo chút áp lực
+[6:56] Nước sau có một nước tiên pháo 2 bình 3
+[6:59] Ví dụ như
+[7:00] Đèn xe 6 tấn 3
+[7:02] Đỏ pháo 2 bình 3
+[7:03] Nước cờ này tuyệt đối chiếm được tiên thủ
+[7:05] Bởi vì tôi bên này đang nhắm vào tuyến đáy của anh
+[7:08] Phải không?
+[7:10] Anh mà ăn
+[7:10] Tượng này của tôi được ăn không?
+[7:13] Bên này ngay lập tức có thế công
+[7:14] Đèn nấu vào trong
+[7:16] Thì đã bị thiệt số nước đi
+[7:18] Phải không?
+[7:19] Xe 9 bình 8 rồi xe 8 bình 9
+[7:21] Thiệt rồi
+[7:23] Vì vậy nước xe 9 bình 2 này
+[7:25] là một thủ đoạn chiến thuật tương đối hiệu quả
+[7:27] được hình thành
+[7:29] sau khi đơn pháo phong xa
+[7:31] Tất nhiên, đỏ xe 9 bình 2 qua đây
+[7:34] họ nhắm vào điểm gì?
+[7:36] Thực ra ở đây mọi người phải chú ý một chi tiết
+[7:38] Đó là bình thường
+[7:40] sau khi xe này qua đây
+[7:41] uy hiếp mà đối phương tạo ra không lớn lắm
+[7:44] Tại sao?
+[7:45] Bởi vì đối phương nói chung
+[7:47] nếu có thể bay tượng này lên
+[7:48] đỏ sẽ không còn nước tiên pháo 2 bình 3 nữa
+[7:51] Phải không?
+[7:53] Trực quan nhất
+[7:53] Giả sử xe này của đen nếu ở đây, nếu đỏ đi một nước cờ thừa, đen bay tượng này một cái, đỏ đã không còn nước tiên này nữa, không còn nước tiên này.
+[8:04] Đối với đen mà nói, không có uy hiếp gì, xe 9 bình 2 qua đây, cũng chưa chắc đã là nước cờ hay.
+[8:11] Nhưng vừa hay, sau khi đen xe 1 bình 6, tượng này không bay lên được.
+[8:16] Điểm tinh vi này, chính là điều mà kỳ thủ chuyên nghiệp, khi phân tích khai cuộc, cần phải xem xét.
+[8:22] Vô cùng tinh vi
+[8:24] Được rồi
+[8:25] Ở đây có kỳ hữu hỏi
+[8:27] Xe này của tôi qua đây
+[8:29] Tạm thời chặn mắt tượng
+[8:31] Bị anh xe 9 bình 2 có một nước tiên cục bộ
+[8:34] Không hài lòng
+[8:36] Vậy tôi bay trước một tượng đi
+[8:38] Nước sau
+[8:39] Tôi xe qua
+[8:40] Không phải rất tốt sao
+[8:42] Nhưng vấn đề nằm ở chỗ
+[8:44] Anh lúc này nếu bay tượng
+[8:46] Đỏ sẽ đi xe 9 bình 6
+[8:48] Tôi đi tấn công sĩ giác pháo của anh
+[8:50] Đen bình thường chắc chắn phải bổ sĩ
+[8:53] Phải không?
+[8:54] Một khi bổ sĩ như vậy
+[8:55] Chúng ta phát hiện xe không qua được nữa
+[8:58] Không qua được
+[8:59] Có nghĩa là việc xuất hoành xa này tương đối thất bại
+[9:02] Do đó
+[9:03] Việc đỏ bắt pháo như thế này
+[9:05] Ép đối phương bổ sĩ để phá hoành xa của họ
+[9:08] Là một thủ đoạn vô cùng hiệu quả
+[9:10] Sau mã 8 tấn 7
+[9:12] Đen ra hoành xa có thể đối mặt với xe 9 tấn 1
+[9:15] Một đòn tấn công tương đối tinh dịu
+[9:18] Vậy phải làm sao?
+[9:19] Trong thực chiến, phổ biến nhất là pháo 2 bình 3
+[9:22] Pháo 2 bình 3 rất trực quan
+[9:24] Có 2 tác dụng
+[9:26] Thứ nhất, tôi chuẩn bị ra xe
+[9:28] Tác dụng thứ 2
+[9:30] Tôi tương lai có nước tốt 3 tấn 1 phản công
+[9:32] Vì đen có tốt 3 tấn 1 để phản công
+[9:35] Đỏ lúc này
+[9:36] Trong đa số trường hợp cũng sẽ không muốn ra xe nữa
+[9:39] Tuy nói ra xe cũng chưa chắc đã có vấn đề gì lớn
+[9:42] Nhưng đen đã bình pháo cho anh biết
+[9:45] Họ muốn xong binh
+[9:47] Anh lúc này mặc kệ
+[9:48] Cũng có chút không hay lắm
+[9:49] Vì vậy lúc này
+[9:51] Đỏ trong đa số trường hợp
+[9:53] Sẽ chọn mã 7 tấn 8
+[9:55] Bởi vì nước cờ này một công đôi việc
+[9:57] Phải không?
+[9:58] Vừa ngăn anh tốt 3 tấn 1
+[9:59] Vừa ngăn anh xe 1 bình 2
+[10:01] Phải không?
+[10:02] Tìm đâu ra chuyện tốt như vậy
+[10:04] Vì vậy mã 7 tấn 8 là cách đi phổ biến nhất
+[10:07] Nước mã 7 tấn 8 này
+[10:09] Tất nhiên chính là chủ đề của bài giảng này
+[10:11] Ngoại mã phong xa
+[10:13] Được rồi
+[10:14] Sau khi mã này nhảy lên
+[10:16] Chúng ta đứng trên góc độ của đen để suy nghĩ một vấn đề
+[10:19] Nước pháo 2 bình 3 này
+[10:21] Ý đồ quả thực quá rõ ràng
+[10:23] Đối thủ cũng đã nhìn thấy thấu
+[10:25] Nước nhảy mã này sau khi đã giải quyết một công đôi việc
+[10:28] Đen rốt cuộc muốn làm gì?
+[10:31] Bởi vì bây giờ sau khi ngoại mã phong xa
+[10:33] Xe này của anh quả thực không dễ xúc động
+[10:35] Thường đối mặt với tình huống này
+[10:37] Có khả năng sẽ phải ra hoành xa
+[10:39] Nhưng lúc nãy đen đã có thể ra hoành xa
+[10:42] Mà không ra
+[10:43] Bây giờ để đỏ nhảy thêm một bước mã
+[10:46] Rồi anh mới ra hoành sa
+[10:48] Dường như cũng không có nghĩ gì
+[10:50] Đỏ vẫn có thể xe 9 tấn 1
+[10:52] Nếu đã như vậy
+[10:53] Mục đích của pháo 2 bình 3 là gì?
+[10:56] Thực ra mục đích vô cùng đơn giản
+[10:58] Chính là điều chúng ta đã nói
+[11:00] Ngoài mã phong sa có lợi có hại
+[11:03] Yêu điểm không nói nữa
+[11:04] Nhược điểm là trung lộ tương đối trống trải
+[11:07] Kỳ hữu sẽ hỏi
+[11:08] Đây không phải là cờ tán thủ sao?
+[11:11] Trung lộ trống trải
+[11:12] Vấn đề đáng lẽ không lớn
+[11:14] Vậy chúng ta hãy xem trong các giải đấu
+[11:17] Kỳ thủ chuyên nghiệp thao tác như thế nào
+[11:19] Lúc này
+[11:20] Bên đen sẽ đi một nước mã 7 tấn 6
+[11:23] Nước cờ mã 7 tấn 6 này
+[11:25] Chúng ta cũng rất quen thuộc
+[11:27] Phải không
+[11:28] Đối phó với pháo phong xa
+[11:30] Mã 7 tấn 6 là thủ đoạn kinh điển
+[11:33] Nước sau dọa binh 7 tấn 1
+[11:35] Tất nhiên đỏ ở đây cũng có 2 lùng tư duy
+[11:38] Một là đối phó
+[11:39] Một là không đối phó
+[11:41] Không đối phó thì xe 9 tấn 1
+[11:43] Đen nếu tốt 7 tấn 1
+[11:45] Đỏ đi một nước pháo 2 bình 3
+[11:47] Đen ăn xe
+[11:49] Đỏ ăn xe
+[11:50] Đen lại ăn tốt
+[11:52] Tư duy này đối với đỏ mà nói
+[11:54] Tuy có chút tổn thất
+[11:56] Nhưng vì đỏ lúc nãy đã ra xe
+[11:58] Sẽ hình thành thế lấy nhanh đánh chậm
+[12:01] Vì vậy ván cờ này cũng là một biến hóa tương đối quyết liệt
+[12:05] Ngoài xe 9 tấn 1
+[12:07] Tất nhiên tương đối phổ biến là
+[12:09] Tôi nhẫn nhịn một chút
+[12:11] Pháo 2 thoái 2
+[12:12] Phải không?
+[12:13] Ý đồ của anh rõ ràng như vậy. Tôi bắt buộc vẫn phải đối phó một chút. Được rồi. Sau khi thoái pháo, vừa ngăn anh tốt 7 tấn 1. Nước sau còn có gì? Có pháo 2 bình 5 chiếu tướng rút xe. Phải không? Và anh bây giờ không thể bổ loại sỉ này. Nếu anh sỉ 4 tấn 5, thì tôi pháo 2 bình 3 dọa chiếu ép bắt xe. Đen cũng thiệt. Vì vậy nước thoái pháo này cũng rất lợi hại.
+[12:39] Sau khi thoái pháo xong
+[12:41] Đen đồ cùng chủ hiện
+[12:42] Hết đường
+[12:43] Lộ dao găm
+[12:44] Đi ra nước pháo 4 bình 5
+[12:46] Tại sao pháo này của đen
+[12:48] Đã bình sang sỉ giác
+[12:50] Giờ lại quay về trung lộ
+[12:52] Điều này rõ ràng là đã thiệt một bước
+[12:54] Phải không?
+[12:55] Tại sao lại vẫn đi như vậy?
+[12:57] Thực ra đen không thiệt
+[12:58] Bởi vì lúc nãy đỏ sau pháo 2 tấn 4
+[13:01] Lại thoái một pháo
+[13:03] Hai bên mỗi bên thiệt một nước
+[13:05] Coi như hòa nhau
+[13:06] Phải không?
+[13:08] Từ duy này của đen
+[13:09] Cơ sở lý luận chính của nó
+[13:11] Chính là điều tôi đã đề cập
+[13:13] Đỏ đã ngoại mã phong xa
+[13:15] Nên trung lộ trống trải
+[13:17] Lúc này
+[13:18] Đen lại dựng trung pháo
+[13:20] Là một thủ đoạn phản công có lợi
+[13:22] Bây giờ đen có thể sẽ bắt trung binh
+[13:25] Vì vậy đỏ bộ trước một sỉ
+[13:27] Đen bây giờ không thể bắt
+[13:28] Mọi người chú ý
+[13:30] Nếu bắt như vậy
+[13:31] Đỏ bên này có nước chiếu rút
+[13:33] Xe anh coi như xong
+[13:35] Còn nếu không bắt
+[13:36] Đen nên đi gì
+[13:38] Sau khi đã học, kỳ lý khai cuộc của chúng ta
+[13:41] Nhận thức này chắc chắn phải được hình thành
+[13:44] Đó là ra xe, phải không?
+[13:47] Xe này chắc chắn phải xuất động
+[13:48] Sau khi đỏ ngoại mã phong xa
+[13:50] Chắc chắn cũng phải giải quyết vấn đề xe này
+[13:53] Xe này ra như thế nào?
+[13:55] Đại khái cũng có mấy cách ra
+[13:57] Vẫn là tương đối thông thường
+[13:59] Điều đầu tiên, có lẽ là binh 9 tấn 1
+[14:02] Bởi vì lúc này binh 9 tấn 1
+[14:05] Lại xong qua
+[14:06] Đã hình thành một thế đại xuất xa
+[14:08] Một cách ra quân như vậy
+[14:10] Vẫn tương đối hiệu quả
+[14:11] Vì vậy nghĩ đến đây
+[14:13] Không biết mọi người có một cảm giác
+[14:15] Hình như có chút giống ngụ thất pháo tiếng tam binh
+[14:19] Phải không?
+[14:20] Quả thực rất giống
+[14:21] Khác biệt duy nhất là
+[14:22] Đỏ vốn dĩ là bình phong mã
+[14:24] Đáng lẽ là bên đi sau
+[14:26] Kết quả bây giờ đó là đi tiên
+[14:28] Tương đương với việc cầm một nước tiên
+[14:31] Đi thành một khai cuộc của bên đi sau
+[14:33] Tình huống này
+[14:34] Nói chung cũng được
+[14:36] Nếu như bên đi sau có thể chống đỡ
+[14:39] Thì bên đi tiên đi hơn một bước
+[14:41] Chắc chắn cũng hài lòng
+[14:43] Được rồi
+[14:44] Vậy đỏ đi đến đây
+[14:45] Binh 9 tấn 1 về cơ bản là tất yếu
+[14:48] Bởi vì đỏ xe 9 tấn 1 là không thể
+[14:51] Xe 1 bình 4 của đen
+[14:52] Xe này không ra được
+[14:54] Xe 9 bình 8
+[14:55] Tuy nói cũng có thao tác này
+[14:57] Nhưng trong đa số trường hợp
+[14:59] Ngoại mã phong xa
+[15:01] Mã pháo đều ở phía trước
+[15:03] Xe này của anh thật ra không có đường thông
+[15:05] Vì vậy lựa chọn này tương đối ít
+[15:08] Biến hóa này
+[15:09] Xin giới thiệu đơn giản với mọi người như vậy
+[15:11] Chúng ta tiếp tục xem một ví dụ khác
+[15:14] Ví dụ khác
+[15:17] Là sau khi đen pháo 8 bình 4
+[15:19] Đỏ đi một nước pháo 2 bình 4
+[15:21] Biến hóa này là trong mấy năm gần đây
+[15:24] Một biến hóa vô cùng phổ biến
+[15:26] Bao gồm nhiều kỳ thủ nghiệp dư
+[15:28] Cũng rất thích thú
+[15:29] Cảm giác tổng thể vẫn tương đối vững chắc
+[15:32] Bởi vì sĩ giáp pháo
+[15:34] Trong phần về pháo tiếp theo
+[15:36] Sẽ giới thiệu cho mọi người
+[15:37] Đây là một vị trí tương đối vững chắc
+[15:41] Đen mã 8 tấn 7
+[15:43] Ra quân bình thường
+[15:45] Đỏ tấn binh 7
+[15:46] Đen mã 2 tấn 1
+[15:48] Đỏ mã 8 tấn 7
+[15:50] Trong tình huống bình thường
+[15:51] Đen vẫn phải xe 9 bình 8
+[15:54] Đỏ mã 2 tấn 3
+[15:55] Nhưng trong quá trình diễn biến của khai cuộc
+[15:58] Đã xuất hiện một hiện tượng tương đối thú vị
+[16:01] Đó là mọi người khi nghiên cứu sâu
+[16:03] Sẽ một số điều chỉnh nhỏ
+[16:05] Về thứ tự ra quân
+[16:07] Vậy giá trị là gì?
+[16:09] Chúng ta hãy xem
+[16:10] Lúc này đen lại xuất hiện
+[16:12] Cách đi pháo 2 bình 3
+[16:13] Pháo 2 bình 3 có ý gì?
+[16:16] Chính là
+[16:16] Nếu đỏ bây giờ xuất xe
+[16:18] Đen lúc này xe 1 bình 2
+[16:20] Hai bên ra quân bình thường
+[16:22] Đỏ nhảy mã
+[16:23] Đen xuất xe
+[16:24] Tiếp theo
+[16:25] Nếu đỏ đi một nước đơn pháo phong xa
+[16:28] Pháo 8 tấn 4
+[16:29] Đen sẽ chọn xe 8 tấn 4
+[16:32] Sau xe 8 tấn 4
+[16:35] Họ có tốt 3 tấn 1 và tốt 1 tấn 1
+[16:38] Hai thủ đoạn phản công
+[16:39] Thế cơ này
+[16:40] Đỏ có thể sẽ đối mặt với một số thách thức
+[16:43] Vì vậy không được thoải mái lắm
+[16:45] Nhưng nếu pháo này không phong tỏa qua
+[16:49] Cũng có chút kỳ lạ
+[16:50] Ví dụ đỏ bây giờ bổ sĩ trước
+[16:53] Đen có khả năng
+[16:54] Sẽ trực tiếp tốt 3 tấn 1 để phản công
+[16:57] Đòn phản công này rất lợi hại
+[16:59] Anh mà ăn
+[17:00] Đen trực tiếp xe 8 tấn 4
+[17:02] Thao tác này
+[17:03] Chúng ta trong các khóa học trước cũng đã đề cập
+[17:06] Bởi vì bây giờ nếu anh bình xe đổi
+[17:08] Người ta trực tiếp ăn tốt
+[17:10] Tấn công qua
+[17:11] Bên này rất nguy hiểm
+[17:13] Anh chỉ có thể nhảy mã này lên
+[17:15] Đen xe 3 bình 4 lại cản 1 nước
+[17:18] Tóm lại
+[17:19] Thế cờ này về phía bên đi tiên
+[17:21] Không những không có ưu thế gì
+[17:23] Lại còn bị đen đi trước tấn công
+[17:25] Điều này cũng không hài lòng lắm
+[17:27] Do đó, quay lại nước đen pháo 2 bình 3 này
+[17:30] Đỏ dứt khoát mã 7 tấn 8
+[17:32] Ngoại mã phong xa cho xong
+[17:34] Tất nhiên sau khi phong tỏa
+[17:36] Về phía bên đen
+[17:38] Lợi ích của họ là gì?
+[17:40] Chính là nước pháo 4 bình 5
+[17:42] Phản công ở trung lộ
+[17:43] Thứ tự ở đây có nguyên tắc của nó
+[17:46] Đen lúc nãy tại sao không xuất xe?
+[17:49] Chính là không cho anh mã 2 tấn 3
+[17:50] Bởi vì sau khi anh mã 2 tấn 3
+[17:53] Tôi lại đánh
+[17:54] Pháo này của anh chỉ cần đi ra
+[17:56] Tốt giữa này của anh, tôi không đánh được nữa
+[17:59] Phải không? Bây giờ thì khác
+[18:02] Tốt giữa này, tôi có thể đánh được rồi
+[18:04] Vì vậy nói đi nói lại
+[18:06] Vẫn là như vậy
+[18:08] Chính là để đối phó với ngoại mã phong xa
+[18:10] Phản công ở trung lộ
+[18:12] Vẫn là một tư duy tương đối phổ biến
+[18:14] Được rồi
+[18:15] Về khai cuộc này, tôi ở bên dưới đã tìm cho mọi người hai ván cờ
+[18:20] Đều là những ván cờ tương đối đặc sắc
+[18:22] Mọi người cũng có thể tham khảo
+[18:24] Từ duy học tập 9 là sau khi đánh xong
+[18:27] Về phía bên đó, ngoại mã phong xa, nó để lại một vấn đề
+[18:31] Xe của mình nên xuất động như thế nào?
+[18:34] Đây là điều chúng ta sau khi ngoại mã phong xa bắt buộc phải suy nghĩ
+[18:37] Mọi người khi xem hai ván cờ này cũng hãy tập trung cảm nhận ở phương diện này, được chứ?
+[18:43] Được rồi
+[18:43] Chiến thuật ngoại mã phong xa trong thực chiến là vô cùng phổ biến và hiệu quả
+[18:48] Rất nhiều tình huống cụ thể liên quan cũng tương đối phức tạp
+[18:52] Hôm nay chúng ta cũng chỉ đơn giản đề cập đến vài điểm tương đối quan trọng
+[18:57] Mọi người sau này khi sử dụng cũng có thể cảm nhận thêm
+[19:00] Chúng ta hãy trao đổi nhiều hơn
+[19:02] Được rồi, bài giảng này xin tạm dừng ở đây
+[19:05] Hẹn gặp lại các bạn ở bài giảng tiếp theo
+[19:07] Một lần nữa, hãy ủng hộ kênh Cờ Tướng 360 bằng cách nhấn like
+[19:11] Theo dõi kênh và chia sẻ video bài giảng cho bạn bè cùng theo dõi
+[19:22] Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn

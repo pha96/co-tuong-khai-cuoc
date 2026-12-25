@@ -1,0 +1,201 @@
+[0:00] Chào các bạn kỳ hữu. Chúng ta đã nói xuất động quân chủ lực. Quân chủ lực chính là nói đến xe mã và pháo. Nói xong về xe, chúng ta tự nhiên phải nói về mã.
+[0:16] Trước tiên xin hỏi một câu hỏi lớn, mọi người có thể mang theo câu hỏi này để học bài giảng tiếp theo, đó là mã, trong khai cuộc rốt cuộc có thể đóng vai trò gì?
+[0:25] Vấn đề này, mọi người có thể tự mình suy nghĩ trước, đồng thời, mang theo vấn đề này trong quá trình theo dõi bài giảng, xem xem sau khi kết thúc bài giảng, so với suy nghĩ ban đầu có những khác biệt nào không? Được rồi, chúng ta hãy vào chủ đề chính.
+[0:40] Trước hết, chúng ta phải hệ thống lại, con mã này, hướng đi của nó ở đâu? Con mã này, và xe pháo không giống nhau lắm, bởi vì nó, không linh hoạt như vậy, vì vậy nước đi đầu tiên của nó, thực ra chỉ có ba điểm.
+[0:52] Biên mã
+[0:53] Chánh mã
+[0:55] Và còn một loại nữa
+[0:56] Là quả giác mã
+[0:58] Về cơ bản là 3 điểm này
+[1:00] Bài giảng tiếp theo của chúng ta
+[1:02] Sẽ thảo luận chi tiết về mấy điểm này
+[1:04] Trước hết xin nói rõ
+[1:07] Vậy trong 3 điểm này, điểm nào tốt nhất?
+[1:12] Rất nhiều khi, trả lời loại câu hỏi này
+[1:14] Chúng ta đều có một câu trả lời tiêu chuẩn
+[1:16] Gọi là, tùy tình huống
+[1:18] Nhưng lần này, tôi muốn khẳng định với mọi người là vị trí mà tốt nhất
+[1:22] Chính là chánh mã. Nghe cái tên này, mọi người đã biết, nó rất chuẩn kỳ lý phải không? Chơi cờ là phải đi cờ cho có bài bản. Nhưng trong thực chiến, chúng ta cũng thường thấy, nhảy biên mã cũng rất nhiều, quả giác mã cũng rất nhiều, vậy giải thích sao đây? Không vội, chúng ta hãy xem trước tại sao chánh mã lại tốt.
+[1:41] Mọi người nếu đối với các biến hóa, đã tìm hiểu sơ qua, không biết có khái niệm này không? Thực ra trong khai cuộc, xuất hiện nhiều nhất, có lẽ là thế trận song chánh mã
+[1:53] Thế nào là song chánh mã? Ví dụ anh là một trung pháo, đối phương nếu ứng một bình phong mã, thì đây thực ra chính là song chánh mã, vì vậy bình phong mã chính là song chánh mã
+[2:02] Bên đen song chánh mã, thế trận là nhiều nhất, điều này không cần phải nói nhiều
+[2:08] Bên đỏ khi tấn công, tình huống sông chánh mã có nhiều không? Trên thực tế, cũng rất nhiều, lấy một ví dụ bất kỳ
+[2:16] Giả sử chúng ta là một khai cuộc binh bẫy, vậy rất rõ ràng, anh dù là quá hà xa cũng được
+[2:25] Nhảy mã, phải không? Rất phổ biến, thế cấp tiếng trung binh, chúng ta nói, thuộc về một khai cuộc tương đối ngoại lệ
+[2:32] Tất nhiên biến hóa sau cấp tiến trung binh, cũng rất có khả năng diễn biến thành sông chánh mã
+[2:37] Chỉ có điều, mã này của đỏ sẽ sông lên tương đối sớm, vì vậy khi đỏ nhảy mã, họ đã không phải là sông chánh mã nữa
+[2:44] Nhưng thực tế, nó cũng là một thế trận sông chánh mã
+[2:47] Chưa kể, lúc này nhảy mã là phổ biến nhất
+[2:50] Thế ngụ cựu pháo kinh điển, cũng là sông chánh mã
+[2:54] Vậy binh 7, sông chánh mã chắc chắn rất phổ biến, bởi vì dù sao tôi cũng đã tiến một binh 7, lúc này không nhảy mã, cảm giác không hay lắm
+[3:02] Phải không? Thực tế, trong khai cuộc binh ba, cũng có tình huống sông chánh mã. Ví dụ như, lúc này có nước trực tiếp nhảy mã, nước này cũng là tương đối phổ biến trong mấy năm gần đây. Trong giới nghiệt dư của chúng ta, hình như xuất hiện cũng tương đối nhiều. Còn nữa, là ngũ báp pháo, sau khi ngũ báp pháo xong, đi một nước nhảy mã, đây cũng là sông chánh mã.
+[3:24] Phải nói là trong thế trận binh ba, tuy nói, sát xuất sông chánh mã, tương đối mà nói, sẽ ít hơn một chút. Nhưng mấy biến hóa chính thống cũng có. Dù sao chúng ta biết binh ba kinh điển nhất vẫn là ngũ thất pháo tiến tam binh. Phải không, đây là điều không cần phải bàn.
+[3:39] Được rồi, trung pháo đối bình phong mã, chúng ta biết, đại bộ phận là sông chánh mã
+[3:45] Vậy trung pháo đối phản công mã, tất nhiên cũng vậy, ví dụ phản công mã, đỏ ra một xe, lúc này bên đen, thực ra cũng là một sông chánh mã
+[3:54] Đỏ tấn công, tần suất của sông chánh mã cũng rất cao, ví dụ như binh 7, lúc này lại đi một nước ngủ lục pháo
+[4:01] Tất nhiên ở đây chúng ta phải nói một điều, tinh túy của phản công mã nằm ở chỗ, pháo này, kẹp ở lộ trong này, nó có tác dụng rất lớn
+[4:09] Ví dụ như lúc này bên đó, nếu muốn nhảy một sông chánh mã, có thể sẽ đối mặt với một đòn tấn công pháo 6 tấn 5 của đen
+[4:16] Điều này, phải nói, là ý đồ ban đầu của phản công mã
+[4:20] Về biến hóa này, mọi người có thể tham khảo các bài giảng của đặc cấp đại sư từ siêu
+[4:25] Biến hóa phản công mã
+[4:27] Ông cũng đã có những phân tích tương đối chi tiết đối với biến hóa này
+[4:33] Được rồi, nhưng dù sao đi nữa, chúng ta thấy trong khai cuộc trung pháo, đèn trong đa số trường hợp
+[4:39] đều là sông chánh mã. Còn đỏ khi tấn công, cũng là sông chánh mã chiếm đa số. Điều này đã giải thích một vấn đề.
+[4:46] Sông chánh mã, chắc chắn là phổ biến nhất. Chắc chắn, cũng là một chiến lược tấn công hiệu quả hơn.
+[4:53] Nếu không tại sao mọi người đều đi, đúng không? Vấn đề là, tại sao sông chánh mã lại phổ biến như vậy, đồng thời, lại được anh nói là hiệu quả như vậy?
+[5:02] Trong phạm vi bài giảng này, chúng ta chủ yếu sẽ nói về lý do tại sao mọi người lại thích dùng sông chánh mã.
+[5:09] Ví dụ này vẫn phải tiếp nối từ bài giảng trước
+[5:12] Mọi người còn nhớ không, khi chúng ta nói về các lộ 3, lộ 7, thực ra đã để lại một chút bí mật, chính là hình thế này
+[5:21] Lúc đó trong khóa học tôi đã đề cập với mọi người rằng, bên đen, không hề có biện pháp nào ở trên lộ 7, để nổi mã 2 tấn 3 này của đỏ, nhảy lên vô cùng thoải mái
+[5:30] Vậy bây giờ, đã hình thành một sông chánh mã, bây giờ ưu thế của đỏ tương đối lớn
+[5:36] Tôi tin rằng, nhiều kỳ hiểu, thực ra hơi có khó hiểu, thậm chí đang nhìn tôi với ánh mắt nghi ngờ
+[5:42] Tại sao anh chỉ đơn giản nhảy một sông chánh mã, anh đã nói đỏ yêu thế tương đối lớn, có phải có chút nói quá lên không?
+[5:51] Vậy thì trong bài giảng này, chúng ta hãy trả lời câu hỏi này
+[5:55] Trước hết, chúng ta vẫn hãy nói trước
+[5:57] Hình cờ này là một hình cờ tán thủ
+[6:00] Trong cờ tán thủ, tôi cũng đã luôn nhấn mạnh, bởi vì cờ tán thủ, nó tương đối trừ tượng
+[6:05] Anh rất khó dùng một thủ đoạn trực quan để đánh giá rằng thế cờ này là tốt hay không tốt
+[6:10] Hai chánh mã của đỏ bây giờ đều rất linh hoạt
+[6:15] Vậy tại sao lại nói yêu thế tương đối lớn
+[6:17] Ánh mắt của chúng ta vẫn phải tập trung vào khu vực trung tâm
+[6:21] Bởi vì chúng ta trong khóa học lý thuyết Trung Quốc đã phân tích từng lộ
+[6:25] Nói chung vị trí càng gần trung tâm thì nói chung lại càng quan trọng
+[6:30] Dù sao thì mục tiêu của chúng ta ở trung lộ
+[6:33] Vì đỏ đã nhảy ra hai sông chánh mã
+[6:36] Tiếp theo, cuộc tranh đoạt sẽ ở toàn bộ khu vực trung tâm, đèn sẽ ở trong thế yếu cực lớn.
+[6:42] Quan điểm này, mọi người có thể cảm nhận kỹ một chút.
+[6:45] Tôi nói như vậy, mọi người chắc chắn vẫn cảm thấy trừ tượng, phải không?
+[6:50] Vậy thì tiếp theo, chúng ta hãy xem, một vài cách đối phó tiếp theo của đèn sẽ có kết quả như thế nào.
+[6:56] Thứ nhất, tương đối trực quan, đèn đã ra một xe ở lộ trong.
+[7:01] Một cách bình thường thì có thể đèn muốn chiếm giữ tuần hà, phải không?
+[7:04] Lúc này chiếm tuần hà, thì có vấn đề
+[7:07] Bởi vì đỏ liền theo đó một nước mã 7 tấn 6, là một nước tuyệt đối tiên thủ
+[7:12] Nước dọa bắt xe này, đèn tương đối đau đầu
+[7:15] Xe này, cũng không có vị trí nào tốt để đi
+[7:18] Ví dụ như anh xe 6 bình 4 cản lại, đỏ thuần thế lại pháo 8 bình 6 đuổi một nước
+[7:23] Anh chỉ có thể xe 4 bình 2
+[7:25] Đỏ lại mã 3 tấn 4 lao lên
+[7:28] Sau mã này mọi người đã thấy, ngay lập tức
+[7:30] Đã xong lên rồi, phải không?
+[7:33] Đường này rất thông thoáng
+[7:34] Tiếp theo, có thể mã bắt binh ở trung lộ, hoặc là, dưới sự iểm trợ của pháo ở lộ 6, đi một nước mã 4 tấn 6, rồi mã 6 tấn 4, về cơ bản đều là hoạt động ở khu vực trung tâm
+[7:45] Và các thủ đoạn tấn công này, cũng rất nhiều
+[7:48] Ngược lại, bên đen, đang ở trong trạng thái bị tấn công, điều này đã thiệt thòi rồi
+[7:54] Vậy cũng có kỳ hữu lại nói, nước xe 6 tấn 3 này rõ ràng là tạo cơ hội cho anh nhảy mã lên bắc
+[7:59] Điều này không hợp lý lắm, chắc chắn không thể đi như vậy
+[8:02] Thế thì ta lại có phương án thứ 2
+[8:04] Ví dụ như đen sỉ 6 tấn 5
+[8:06] Nước này cũng rất bình thường, phải không?
+[8:09] Và cố trung lộ một chút
+[8:10] Tương lai có cơ hội xe 9 bình 6 có thể ra xe
+[8:13] Nếu đi như vậy, đỏ sẽ không mã 7 tấn 6 nữa
+[8:16] Lúc này mã 7 tấn 6, anh có thể sẽ pháo 8 thoái 2
+[8:20] Tương lai sau khi đánh xong, lúc nào cũng có pháo 2 tấn 3, kiềm chế
+[8:24] Nước cờ này không lý tưởng lắm
+[8:26] Lúc này, đỏ có thể xem xét đi mã 3 tấn 4
+[8:29] Ngược lại nước này lại rất lợi hại
+[8:32] Mã này một khi nhảy lên, toàn bộ hình cờ của đen, cảm giác bị ép vô cùng bí bách
+[8:37] Không ra được
+[8:38] Ví dụ như bây giờ đen trước hết là không thể xe 9 bình 6
+[8:42] Bởi vì anh xe 9 bình 6 bắt, tôi pháo 2 bình 4 đánh 1 nước
+[8:46] Nếu anh xe bắt mã, tôi pháo bắt xe anh
+[8:49] Bởi vì xe này của tôi có tượng giữ, vì vậy đen chỉ có thể ăn lại pháo
+[8:53] Lúc này bị ép đổi 1 xe lấy 2, là tương đối thiệt
+[8:57] Đặc biệt ở giai đoạn khai cuộc đổi như vậy, chắc chắn không thể chấp nhận
+[9:01] Không hài lòng với biến xe 9 bình 6
+[9:03] Cách đi thứ 2 là xe 6 tấn 3 nâng lên tuần hà
+[9:06] Nếu không tôi bị anh vào bắt
+[9:08] Xe này của tôi phải chạy vào chỗ tối, không thoải mái
+[9:11] Xe 6 tấn 3 lên hà, đó thuần thế lại một nước mã 7 tấn 6
+[9:16] Một khi đuổi xe, đen lại đau đầu
+[9:18] Khi anh xe 6 bình 5, nói không chừng tôi bên này lại bắt tốt đuổi xe
+[9:23] Anh lại ăn tốt, tôi lại mã 4 tấn 6 lại đuổi anh tiếp
+[9:26] Lần này, đó là, vận mã như rồng
+[9:29] Xe này của đen về cơ bản là không kịp trở tay, lại tương đối thiệt thôi
+[9:33] Đến nỗi xe này không dám cản lên nữa
+[9:36] Vậy chúng ta cùng xem biến hóa thứ 3
+[9:39] Đen nghĩ dứt khoát tôi không lên xe nữa, cứ bị anh bắt không thoải mái
+[9:43] Tôi mã 7 tấn 8 đổi với anh, nhân tiện, quy hiếp mã này của anh một chút
+[9:47] Không cho anh đứng ở chỗ này nữa
+[9:49] Đỏ chắc chắn sẽ đổi
+[9:51] Sau khi đổi xong, đỏ có thể mã 4 tấn 5 bắt trung binh
+[9:55] Được rồi, ở đây chúng ta thấy một vấn đề gì?
+[9:57] Do mã này của đen, một là chánh mã, một là biên mã
+[10:01] Tất nhiên ở đây không phải nói biên mã không tốt
+[10:04] Trên thực tế trong cờ tán thủ, một chánh mã và một biên mã là một cấu trúc chính thống
+[10:09] Nhưng lúc này, biên mã có nhược điểm của biên mã
+[10:13] Nhược điểm gì?
+[10:15] Anh chánh mã này một khi bay đi, bình ở trung lộ này của anh không có ai phòng thủ, phải không?
+[10:20] Vì vậy đó, thuận tiện đã bắt tốt ở trung lộ này
+[10:23] Ở đây có kỳ hữu lại hỏi, một tốt ở trung lộ này thì có gì to tác?
+[10:27] Phải không? Bị anh bắt thì cứ bắt, có sao đâu.
+[10:31] Vậy tốt, ở Trung Lộ thực sự không có gì to tá sao?
+[10:34] Mọi người nếu đã nghe qua khóa lý thuyết Trung Quốc của tôi, đặc biệt là mấy bài giảng về Trung Lộ, ví dụ như, Trung Lộ áp đảo, thậm chí là, chiến thuật giành binh ở Trung Lộ, đều đã luận bàn một quan điểm, binh ở Trung Lộ vô cùng quan trọng.
+[10:47] Binh ở Trung Lộ, không chỉ là vấn đề lực lượng, quan trọng hơn là binh ở Trung Lộ mất đi.
+[10:53] Hàng phòng thủ Trung Lộ của anh có phải đã thiếu đi một lớp không? Càng dễ bị đối phương tấn công hơn.
+[10:57] Vì vậy, đỏ có thể thuận lợi ăn được binh ở trung lộ, yêu thế cũng không nhỏ
+[11:02] Được rồi hãy trở lại nước cờ sau khi đen bổ một sỉ, bị đỏ bay mã lên, toàn bộ quân lực không triển khai ra được, có chút bị ép
+[11:10] Vậy phải làm sao?
+[11:12] Lúc này, đen lút trước pháo, mất bò mới lo làm chuồng
+[11:15] Trước đó không lùi pháo, lúc này mới lùi, đáng tiếc, đã quá muộn
+[11:20] Đỏ thuận thế lại mã 3 tấn 4, đen bình pháo đuổi xe, đỏ lại xe 3 bình 2
+[11:25] Thực ra đen cũng không giải quyết được vấn đề gì cơ bản
+[11:28] Lúc bình pháo đuổi xe không có giá trị gì
+[11:30] Bởi vì nó không hạn chế được đỏ nhảy mã
+[11:33] Vì mã của đỏ đã nhảy lên rồi
+[11:35] Mã này của đỏ ở vị trí này
+[11:37] Hướng tấn công tiếp theo
+[11:38] Tương đối nhiều
+[11:39] Ví dụ nước sau có thể mã 4 tấn 6
+[11:41] Mã 6 tấn 4
+[11:43] Đây là mã ngoà tàu
+[11:44] Hoặc là phối hợp với pháo 8 tấn 4
+[11:47] Hoặc xe 2 tấn 2
+[11:48] Có thể đưa tốt ở trung lộ này
+[11:50] Thu vào túi
+[11:51] Hoặc là tôi cứ để ở đây không động
+[11:53] Tôi dùng lối đánh khống chế
+[11:55] Để xe này của anh
+[11:56] Không dám hoạt động ở khu vực trung tâm
+[11:58] Tóm lại
+[11:59] Sông mã ở khu vực trung tâm
+[12:01] Có thể hình thành uy hiếp cực lớn
+[12:03] Nói đến đây
+[12:04] Mọi người nếu vẫn cảm thấy
+[12:05] Đỏ không có ưu thế gì
+[12:07] Không sao
+[12:08] Có thể đứng trên góc độ của đen để suy nghĩ
+[12:11] Đen tiếp theo
+[12:12] Ra quân như thế nào
+[12:13] Phản công như thế nào
+[12:15] Có lẽ
+[12:15] Sẽ có thể cảm nhận được một chút bất lực của đen
+[12:18] Được rồi
+[12:20] Nói đến đây
+[12:21] Chúng ta cần phải xem lại
+[12:22] Xong chánh mã, có lẽ quả thực có một chút lợi hại
+[12:25] Vì vậy, chúng ta trong khóa học cũng đã đề cập
+[12:28] Lúc này đen nói chung là phải thoái pháo trước
+[12:31] Đỏ tấn binh 3, đen ăn lên, đỏ tấn xe ăn tốt
+[12:35] Đen ngay lập tức pháo 8 bình 7 đuổi xe
+[12:38] Sau khi đuổi xe này đi, không để đỏ thuận lợi đi mã 2 tấn 3
+[12:42] Vì vậy sách cờ chính thống là đi như vậy
+[12:44] Hai bên ra xe, đen xe 1 tấn 1
+[12:47] Đỏ cũng ra 1 hoành xa, mỗi bên được việc của mình
+[12:50] Vì vậy, trong một số sách khai cuộc chính thống, mọi người bắt buộc phải hiểu ý nghĩa sâu xa của nó
+[12:56] Tại sao lúc nãy đen lại phải lùi pháo, mà không phải xe một tấn một?
+[13:01] Cả hai trông có vẻ không có khác biệt gì lớn, thậm chí nói ra xe, chúng ta xuất động quân chủ lịch
+[13:06] Có thể nghe qua, lại càng phù hợp với kỳ lý hơn
+[13:09] Nhưng thực tế, chúng ta phải xem xét một số yếu tố tổng hợp
+[13:12] Phải xem xét những nguyên lý hình thành đằng sau
+[13:15] Như vậy, mới là một cách học khai cuộc đúng đắn
+[13:18] Được rồi, bài giảng này, chúng ta xin tạm thời nói đến đây
+[13:23] Tiếp theo, chúng ta hãy xem
+[13:25] So với sông chánh mã, còn có một thế trận khác
+[13:28] Là một thế trận mà nhiều kỳ thủ lại càng yêu thích hơn
+[13:31] Tin rằng mọi người cũng có thể đoán ra
+[13:34] Vậy thế trận đó, tại sao cũng rất được mọi người chào đón
+[13:37] Chúng ta sẽ cùng nhau trao đổi ở bài giảng tiếp theo
+[13:40] Hãy like, đăng ký kênh để ủng hộ chúng tôi
+[13:43] Xin chào và hẹn gặp lại
+[13:48] Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn

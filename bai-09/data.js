@@ -1,0 +1,336 @@
+// Dữ liệu bài 9: thế cờ dựng lại từ khung hình video và lời giảng (bộ quân nền trắng nên nhận dạng tự động kém, đã soát bằng khung hình).
+// Toạ độ nước đi [x1, y1, x2, y2, chú giải]: x 0..8 từ trái sang phải, y 0..9 từ trên (Đen) xuống dưới (Đỏ).
+(function (g) {
+  const ring = (x, y, warn) => ({ t: 'ring', at: [x, y], rpx: 29, warn });
+  const arrow = (a, b, warn) => ({ t: 'arrow', a, b, warn });
+
+  // Phi tượng đối Sĩ giác pháo, năm nước đầu (1:03–3:18).
+  const OPEN = [
+    [6, 9, 4, 7, 'Phi tượng: một khi tượng đã lên, thế trận gần như định hình là vững chắc.'],
+    [1, 2, 3, 2, 'Sĩ giác pháo: biến chính thống nhất của mười mấy năm gần đây.'],
+    [1, 9, 2, 7, 'Đỏ xuất động cánh trái trước.'],
+    [2, 3, 2, 4, 'Đen lên tốt 3 trước. Nếu nhảy mã trước, Đỏ có thể Binh 7 tiến 1.'],
+    [0, 9, 1, 9, 'Đỏ ra xe trái.'],
+    [1, 0, 2, 2, 'Đen ra mã.'],
+    [6, 6, 6, 5, 'Đen đã lên tốt 3 thì Đỏ cũng lên binh 3, đi theo bài bản.'],
+    [0, 0, 1, 0, 'Đen cũng phải xuất xe.'],
+    [7, 9, 6, 7, 'Đỏ ra mã phải.'],
+    [7, 0, 6, 2, 'Hình trận hai bên đều bài bản, vững chắc. Còn xe phải của Đỏ thì chưa có đường ra.'],
+  ];
+  // Mã 3 tiến 4, Đen đưa xe qua hà (4:11–5:00).
+  const MA34 = OPEN.concat([
+    [6, 7, 5, 5, 'Theo sách vở: mã ra trước. Nước sau Đỏ doạ đưa pháo lên phong toả, mã Đen cũng không nhảy ra được.'],
+    [1, 0, 1, 6, 'Vì thế nhiều khả năng Đen đưa xe qua hà ép trước.'],
+  ]);
+  // Pháo 8 thoái 1 đến Xe 1 bình 2 (5:45–7:37).
+  const THOAI = MA34.concat([
+    [1, 7, 1, 8, 'Pháo ra biên không đánh được tốt biên. Vậy lùi một bước, chuẩn bị điều pháo sang cánh phải.'],
+    [6, 0, 4, 2, 'Đen bay tượng.'],
+    [7, 7, 5, 7, 'Pháo 2 bình 4: nhường lộ cho xe, kèm một cái bẫy nhỏ.'],
+    [5, 0, 4, 1, 'Đen bổ sĩ trước, tránh bẫy.'],
+    [8, 9, 7, 9, 'Xe phải của Đỏ ra thành trực xe.'],
+  ]);
+  // Đen đi Xe 9 bình 8 và bị phản phong toả (9:02–11:50).
+  const X98 = [
+    [8, 0, 7, 0, 'Nước thông thường: thấy đối phương ra trực xe thì ra xe đối lại.'],
+    [1, 8, 6, 8, 'Pháo từ hàng 2 sang lộ 3, đồng thời mở đường đổi xe.'],
+    [1, 6, 1, 9, 'Đen phải đổi. Xe tiến vào thì bị đánh, mất xe ngay.'],
+    [2, 7, 1, 9, 'Mã ăn lại.'],
+    [7, 2, 7, 7, 'Bình pháo đổi xe là thiệt tiên, nên Đen đưa pháo lên phong toả. Tiến 4 thì Đỏ Binh 3 tiến 1; tiến 5 còn ngăn Đỏ bổ sĩ.'],
+    [5, 5, 6, 3, 'Mã ăn tốt, giấu sẵn một thủ đoạn.'],
+    [2, 2, 3, 4, 'Mã Đen lao ra, có hai binh để bắt. Nước này nhìn không tồi.'],
+    [6, 3, 8, 2, 'Nước khéo: mã bắt xe. Xe Đen không đi ngang được vì pháo đang bị xe Đỏ kiềm chế.'],
+    [7, 0, 7, 2, 'Chỉ còn đi thẳng lên. Đi chỗ khác thì Đỏ chiếu ngọa tào.'],
+    [7, 9, 7, 7, 'Nước hay: xe ăn pháo. Nhờ pháo đã nằm sẵn ở hàng 2, Đen không ăn lại xe được.'],
+    [7, 2, 8, 2, 'Đen đành ăn mã.'],
+    [1, 9, 2, 7, 'Mã nhảy ra. Đỏ không hơn quân nào, nhưng chiếm ưu thế lớn.'],
+  ];
+  const FULL = THOAI.concat(X98);
+  // Đen ăn binh 7, Đỏ Xe 2 tiến 1 (14:01–18:00).
+  const X21 = [
+    [3, 4, 2, 6, 'Đen mặc kệ cánh phải, ăn trước một binh. Không ăn bây giờ thì sau này Đỏ đổi mất binh đó.'],
+    [7, 7, 7, 6, 'Xe 2 tiến 1: không phô trương, nhưng xe đã giữ hàng binh và ngầm nhắm vào mã vừa ăn binh.'],
+    [8, 3, 8, 4, 'Giả sử Đen không đề phòng, lên tốt biên để sau này làm sống xe.'],
+    [6, 5, 6, 4, 'Binh 3 tiến 1: con binh này là mồi.'],
+    [4, 2, 6, 4, 'Đen phải bay tượng ăn, không thể để binh qua hà.'],
+    [6, 8, 2, 8, 'Pháo 3 bình 7 đánh mã. Mã không còn đường về.'],
+    [3, 2, 2, 2, 'Nước giải duy nhất: pháo sang giữ mã.'],
+    [2, 8, 2, 6, 'Pháo ăn mã.'],
+    [2, 2, 2, 6, 'Pháo Đen ăn lại.'],
+    [4, 6, 4, 5, 'Binh 5 tiến 1 mở hàng binh: xe bắt chết quân pháo.'],
+    [2, 4, 2, 5, 'Tốt lên giữ pháo.'],
+    [2, 9, 0, 7, 'Tượng 7 tiến 9, chuẩn bị ăn tốt. Pháo vẫn không chạy được.'],
+    [6, 2, 5, 4, 'Mã lên viện trợ từ phía sau.'],
+    [0, 7, 2, 5, 'Đỏ chưa vội ăn pháo: tượng ăn tốt trước, để Đen tưởng pháo còn chạy được.'],
+    [2, 6, 6, 6, 'Pháo chạy sang lộ 7, có mã giữ. Đen vừa kịp thở.'],
+    [7, 6, 7, 0, 'Xe xuống đáy chiếu.'],
+    [4, 1, 5, 0, 'Sĩ lùi về đỡ.'],
+    [7, 0, 5, 0, 'Xe ăn sĩ, chiếu tiếp. Tướng không ăn lại được vì pháo lộ 4 của Đỏ đang nhìn thẳng lên.'],
+    [4, 0, 4, 1, 'Tướng phải lên.'],
+    [5, 0, 5, 4, 'Xe ăn mã. Quân pháo mất chỗ dựa. Đen đã trúng bẫy và để Đỏ tuỳ ý bày bố.'],
+  ];
+
+  const art = {
+    hooch_courtyard: { file: 'tranh/hooch_courtyard.jpg', w: 1280, h: 1527, tall: true, title: 'Sân trong một ngôi nhà ở Delft', by: 'Pieter de Hooch, 1658',
+      comp: 'Bên trái là một lối đi có vòm chạy xuyên ngôi nhà ra phố. Một người đàn bà đứng ngay giữa lối đi ấy, quay lưng lại.',
+      chess: 'Lộ 2 là lối ra của xe phải. Đỏ vừa ra xe thì pháo Đen tiến lên đứng ngay trong lối: có đường mà không đi được.',
+      ov: [{ t: 'poly', pts: [[12, 27], [37, 27], [37, 81], [12, 81]] }, { t: 'arrow', a: [22, 76], b: [27, 45] }, { t: 'ring', at: [23, 57], r: 7, warn: true }] },
+    cardsharps: { file: 'tranh/cardsharps.jpg', w: 1280, h: 921, title: 'Những kẻ bạc bịp', by: 'Caravaggio, khoảng 1594',
+      comp: 'Chàng trai mải nhìn bài của mình. Kẻ đứng sau liếc bài và ra hiệu; kẻ ngồi đối diện giấu sẵn quân bài sau lưng.',
+      chess: 'Đen chỉ nhìn nước Pháo 2 bình 4 và nghĩ Đỏ muốn ra xe. Quân pháo đã lùi về hàng 2 từ nước trước mới là quân bài giấu sau lưng.',
+      ov: [{ t: 'ring', at: [35, 53], r: 6 }, { t: 'ring', at: [48, 27], r: 5, warn: true }, { t: 'ring', at: [85, 76], r: 6, warn: true }, { t: 'arrow', a: [42, 20], b: [36, 45], warn: true }] },
+    calling_matthew: { file: 'tranh/calling_matthew.jpg', w: 1280, h: 1315, title: 'Thánh Matthêu được gọi', by: 'Caravaggio, 1599–1600',
+      comp: 'Một vệt sáng chéo từ góc phải trên rọi xuống nhóm người quanh bàn. Người đứng bên phải thì gần như chìm trong bóng tối.',
+      chess: 'Cùng là một quân xe, nhưng xe Đỏ đứng ngoài sáng, đi đâu cũng thông; xe Đen nằm trong góc tối, nhất thời không ra được. Chênh lệch ấy có khi quyết định ván cờ.',
+      ov: [{ t: 'line', a: [99, 29], b: [47, 46] }, { t: 'ring', at: [41, 49], r: 13 }, { t: 'ring', at: [88, 60], r: 10, warn: true }] },
+    fogwarning: { file: 'tranh/fogwarning.jpg', w: 1280, h: 801, title: 'Báo hiệu sương mù', by: 'Winslow Homer, 1885',
+      comp: 'Người đánh cá đã có cá trong thuyền, nhưng con tàu mẹ chỉ còn là một chấm nhỏ ở chân trời, và dải sương đang dâng lên.',
+      chess: 'Mã Đen ăn được binh 7, nhưng đứng xa nhà. Khi đường về bị cắt, chính con binh vừa ăn thành gánh nặng.',
+      ov: [{ t: 'ring', at: [39, 22], r: 5 }, { t: 'arrow', a: [44, 22], b: [76, 32] }, { t: 'ring', at: [80, 33], r: 3.5, warn: true }] },
+    hunters: { file: 'tranh/hunters.jpg', w: 1280, h: 911, title: 'Thợ săn trong tuyết', by: 'Pieter Bruegel Cha, 1565',
+      comp: 'Nhóm thợ săn và đàn chó lầm lũi về làng. Đi cả một vòng, chiến lợi phẩm chỉ có một con cáo.',
+      chess: 'Rút một quân xe đang đứng tốt về chỉ để giăng bẫy: đối thủ phòng một nước là xong, còn mình mất nước đi. Trộm gà không thành lại mất nắm thóc.',
+      ov: [{ t: 'ring', at: [31, 71], r: 11 }, { t: 'arrow', a: [36, 72], b: [66, 62] }] },
+  };
+
+  g.LESSON = {
+    no: 9,
+    title: 'Trực xe trong khai cuộc tán thủ',
+    lede: 'Phi tượng đối Sĩ giác pháo: ra trực xe đúng lúc, phản phong toả, và quân xe giữ hàng binh.',
+    source: 'Bài 9 – Trực xe trong khai cục tán thủ',
+    art,
+    sections: [
+      { nav: 'Cờ tán thủ', title: 'Phi tượng đối Sĩ giác pháo: hình trận bài bản',
+        board: { type: 'line', moves: OPEN, startCap: 'Thế xuất phát. Đỏ sẽ mở đầu bằng một nước tượng.',
+          stages: [
+            { from: 1, ov: [ring(4, 7)] },
+            { from: 2, ov: [ring(3, 2)] },
+            { from: 3, ov: [] },
+            { from: 7, ov: [ring(6, 5), ring(2, 4)] },
+            { from: 10, ov: [ring(8, 9, true), arrow([7.5, 9], [7.5, 2.6], true)] },
+          ] },
+        body: [
+          ['p', 'Ba bài trước nói về tấn công nhanh, tấn công chậm và dạng linh hoạt. Còn lại <em>dạng tán thủ</em>, loại khiến nhiều người chơi đau đầu: cách bố trí và lối tư duy của nó không giống các loại khai cuộc khác, và bản thân nó cũng khó nắm bắt hơn.'],
+          ['p', 'Bài này chọn Phi tượng cục, nơi sinh ra nhiều biến tán thủ nhất. Tiên nhân chỉ lộ lúc nào cũng có thể quay lại dựng trung pháo; còn một khi đã bay tượng thì thế trận gần như định hình là vững chắc. Có đánh nhau quyết liệt hay không phần lớn do Đen chọn, ví dụ Đen cố dựng trung pháo. Nhưng đi sau mà muốn ép tấn công thì không dễ.'],
+          ['moves'],
+          ['dev'],
+          ['key', 'Mọi tư duy vẫn nên bắt đầu từ các khai cuộc chính thống. Ở đây hai bên ra quân rất tiêu chuẩn; việc còn lại của Đỏ là tìm cách đưa xe phải ra.'],
+          ['p', 'Ở nước thứ 4, Đỏ còn một cách khác là Pháo 8 bình 9 thành Tam bộ hổ để mở đường cho xe. Bài này không bàn đến.'],
+          ['src', 'Chuỗi nước đi theo bàn cờ trong video (1:03–3:18), đối chiếu với lời giảng.'],
+        ] },
+
+      { nav: 'Xe phải ra thế nào', title: 'Ba cách tìm đường cho xe phải',
+        board: { type: 'chips', art: 'hooch_courtyard', items: [
+          { name: 'Pháo 2 bình 1', pre: OPEN, moves: [
+              [7, 7, 8, 7, 'Pháo ra biên, nhường lộ cho xe.'],
+              [8, 0, 7, 0, 'Đen ra xe.'],
+              [8, 9, 7, 9, 'Đỏ ra xe.'],
+              [7, 2, 7, 7, 'Pháo Đen tiến lên phong toả (tiến 4 hoặc tiến 5).'],
+            ], ov: [ring(7, 7, true), ring(8, 7), ring(8, 3)],
+            say: '<em>Pháo 2 bình 1.</em> Đỏ ra xe thì Đen Pháo 8 tiến 4 hoặc tiến 5. Không thể nói Đỏ thiệt, nhưng hiệu suất của nước pháo ra biên không cao: Đen đã nhảy Mã 8 tiến 7, pháo biên không ăn được tốt biên. Vì thế nước này rất ít gặp ở giải đấu.' },
+          { name: 'Pháo 8 tiến 4', pre: OPEN, moves: [
+              [1, 7, 1, 3, 'Đỏ đưa pháo lên ép trước.'],
+              [3, 2, 3, 7, 'Đen có nước Pháo 4 tiến 5.'],
+            ], ov: [ring(1, 3), ring(3, 7, true)],
+            say: '<em>Ép ngay bằng pháo.</em> Đen có khả năng đáp Pháo 4 tiến 5. Biến này khá phức tạp; thầy Triệu từng cầm Đỏ thắng một ván ở giải cá nhân, nhưng nó không phải biến được ưa chuộng.' },
+          { name: 'Mã 3 tiến 4', pre: OPEN, moves: [
+              [6, 7, 5, 5, 'Mã ra trước, doạ nước sau đưa pháo lên phong toả.'],
+              [1, 0, 1, 6, 'Đen đưa xe qua hà ép trước.'],
+              [7, 7, 6, 7, 'Pháo 2 bình 3: pháo có chỗ đứng tốt, lộ 2 trống cho xe.'],
+              [6, 0, 4, 2, 'Đen phải bay tượng, không cho Binh 3 tiến 1.'],
+              [8, 9, 7, 9, 'Xe ra rất thuận.'],
+            ], ov: [ring(5, 5), arrow([6.45, 7], [6.45, 2.6]), ring(7, 9)],
+            say: '<em>Mã 3 tiến 4</em>, nước theo sách vở. Sau khi Đen ép xe qua hà, Đỏ Pháo 2 bình 3 rồi Xe 1 bình 2. Pháo ở lộ 3 uy hiếp Đen nhiều hơn hẳn pháo ở biên. Đây là biến được giới cờ chính thống công nhận.' },
+        ] },
+        body: [
+          ['p', 'Đỏ muốn đưa xe phải ra nhưng không dễ. Dời pháo đi thì Đen ra xe đối lại; ra xe rồi thì pháo Đen tiến lên phong toả.'],
+          ['hint', 'Bấm từng phương án để xem thế cờ.'],
+          ['chips'],
+          ['say'],
+          ['key', 'Ra xe không chỉ là dọn đường. Quân phải dời đi để nhường lộ cũng cần đến được một chỗ có giá trị.'],
+          ['src', 'Các phương án giảng ở 3:19–5:35.'],
+          ['artslot'],
+        ] },
+
+      { nav: 'Pháo 8 thoái 1', title: 'Pháo 8 thoái 1 và một cái bẫy nhỏ',
+        board: { type: 'line', pre: MA34, moves: [
+            THOAI[12], THOAI[13], THOAI[14],
+            [8, 0, 7, 0, 'Nếu Đen tưởng Đỏ chỉ bình pháo để ra xe, và theo lệ thường ra xe trước.'],
+            [1, 8, 7, 8, 'Pháo 8 bình 2 đánh xe, đồng thời xe lộ 8 của Đỏ cũng đang bắt xe Đen.'],
+            [1, 6, 1, 9, 'Đen đổi xe.'],
+            [7, 8, 7, 0, 'Pháo ăn xe, chiếu tướng.'],
+            [6, 2, 7, 0, 'Đen phải đỡ: mã ăn pháo.'],
+            [2, 7, 1, 9, 'Mã ăn nốt xe. Đỏ được xe đổi pháo, coi như thắng.'],
+          ], startCap: 'Sau Mã 3 tiến 4 và Xe 2 tiến 6. Xe Đen đang ép cánh trái của Đỏ.',
+          stages: [
+            { from: 0, ov: [ring(1, 6, true), ring(1, 7)], art: 'cardsharps' },
+            { from: 1, ov: [arrow([1, 8], [6.6, 8])] },
+            { from: 3, ov: [ring(5, 7), arrow([7.5, 9], [7.5, 7.6])] },
+            { from: 5, ov: [arrow([7, 8], [7, 0.6], true), arrow([1, 9], [1, 6.6], true)] },
+            { from: 7, ov: [arrow([7, 0], [4.6, 0], true)] },
+            { from: 9, ov: [ring(1, 9), ring(7, 0)] },
+          ] },
+        body: [
+          ['p', 'Bị xe Đen ép, Đỏ có hai giải pháp. Pháo 8 bình 9 rất thường gặp ở giải đấu. <em>Pháo 8 thoái 1</em> thì cao cấp hơn: pháo ra biên giá trị không lớn, cánh trái hai bên đều vững, không gian phát triển ít. Vậy lùi pháo về để điều sang cánh phải, xem bên đó làm được gì.'],
+          ['moves'],
+          ['p', 'Bẫy loại này ở trình độ cao thủ thì không đáng nhắc đến. Đen sẽ bổ sĩ trước, rồi Đỏ mới Xe 1 bình 2.'],
+          ['key', 'Pháo 2 bình 4 trước hết là nước nhường lộ cho xe. Cái bẫy chỉ là thứ đi kèm.'],
+          ['src', 'Video 5:36–7:26. Nước Mã 7 thoái 8 ăn pháo của Đen lấy theo khung hình ở 7:18.'],
+          ['artslot'],
+        ] },
+
+      { nav: 'Xe 9 bình 8?', title: 'Vì sao Đen không ra xe đối lại',
+        board: { type: 'line', pre: THOAI, moves: X98, startCap: 'Đỏ vừa Xe 1 bình 2. Đen chọn giữa Xe 9 bình 8 và Pháo 8 bình 9.',
+          stages: [
+            { from: 0, ov: [ring(7, 9), ring(8, 0), ring(7, 2)] },
+            { from: 1, ov: [ring(7, 0)] },
+            { from: 2, ov: [arrow([1, 9], [1, 6.6]), ring(6, 8)] },
+            { from: 4, ov: [ring(7, 2)] },
+            { from: 5, ov: [ring(7, 7, true), arrow([7, 9], [7, 7.6])] },
+            { from: 6, ov: [ring(6, 3)] },
+            { from: 7, ov: [ring(3, 4), ring(2, 6, true), ring(4, 6, true)] },
+            { from: 8, ov: [arrow([8, 2], [7.3, 0.5]), arrow([7, 9], [7, 7.6])] },
+            { from: 9, ov: [ring(7, 2), ring(8, 2, true)] },
+            { from: 10, ov: [ring(7, 7), ring(6, 8)] },
+            { from: 12, ov: [ring(7, 7), ring(8, 2, true)] },
+          ] },
+        body: [
+          ['p', 'Thông thường, đối phương ra trực xe thì ta ra xe đối lại; rất ít khi mở pháo biên trước, vì như thế là nhường hẳn lộ đó. Vậy mà ở thế này các kỳ thủ hầu như đều chọn <em>Pháo 8 bình 9</em>: nước sau có Pháo 9 tiến 4 đánh binh biên, và xe lộ 9 chưa chắc phải bình 8, sau này có thể Xe 9 bình 6 ra thiếp thân xe.'],
+          ['p', 'Hiểu vì sao Xe 9 bình 8 không tốt sẽ giúp hiểu yếu lĩnh dùng trực xe trong cờ tán thủ.'],
+          ['moves'],
+          ['key', 'Trên lộ 2 và lộ 8 luôn có phong toả và phản phong toả, kiềm chế và phản kiềm chế. Đỏ lợi dụng chính cặp xe pháo đang bị kiềm chế của Đen để làm nên chuyện.'],
+          ['src', 'Video 7:26–11:50; các thế then chốt đã đối chiếu bằng khung hình.'],
+        ] },
+
+      { nav: 'Xe sáng, xe tối', title: 'Đỏ không hơn quân, vì sao vẫn ưu',
+        board: { type: 'chips', art: 'calling_matthew', items: [
+          { name: 'Thế cờ', pre: FULL.slice(0, -1), moves: FULL.slice(-1), ov: [ring(7, 7), arrow([7, 7], [7, 0.6]), ring(8, 2, true)],
+            say: '<em>Xe sáng và xe tối.</em> Xe Đỏ đứng giữa lộ 2, rất thông thoáng. Xe Đen nằm ở biên, bị chính tốt biên của mình chắn trước mặt, chưa có đường ra.' },
+          { name: 'Nếu Đen ăn xe', pre: FULL.slice(0, 27), moves: [
+              [7, 2, 7, 7, 'Giả sử Đen ăn lại xe.'],
+              [8, 2, 6, 1, 'Mã chiếu ngọa tào.'],
+              [4, 0, 5, 0, 'Tướng chỉ còn một ô.'],
+              [6, 8, 5, 8, 'Pháo 3 bình 4: tuyệt sát.'],
+            ], ov: [ring(6, 1), arrow([5, 8], [5, 0.6], true)],
+            say: '<em>Vì sao Đen không ăn lại xe.</em> Ăn xe thì mã chiếu một nước, rồi Pháo 3 bình 4 là hết cờ. Quân pháo đã điều về hàng 2 từ trước chính là chỗ dựa của cả đòn này.' },
+          { name: 'Xe 9 thoái 2', pre: FULL, moves: [
+              [8, 2, 8, 0, 'Xe lùi về để tìm đường đổi xe.'],
+              [6, 5, 6, 4, 'Binh 3 tiến 1 qua hà ngay.'],
+            ], ov: [ring(6, 4), ring(6, 2, true), arrow([6, 8], [6, 4.6])],
+            say: '<em>Xe Đen không dễ xuất động.</em> Lùi xe về thì xe thôi giữ mã, Đỏ Binh 3 tiến 1 qua hà; Đen không bay tượng ăn được, mà để binh qua thì cũng không chịu nổi.' },
+        ] },
+        body: [
+          ['p', 'Nhiều người sẽ thắc mắc: Đỏ loay hoay cả buổi mà không được quân nào. Con mã đi bốn nước (Mã 2 tiến 3, Mã 3 tiến 4, Mã 4 tiến 3, Mã 3 tiến 1) chỉ để đổi lấy quân pháo mới đi một nước. Sao vẫn nói Đỏ ưu thế lớn?'],
+          ['chips'],
+          ['say'],
+          ['h', 'Ba lý do, đều thuộc về tranh tiên'],
+          ['list', [
+            '<b>Phản phong toả thành công:</b> qua cuộc trao đổi, Đỏ đã gỡ được quân pháo đang phong toả xe mình.',
+            '<b>Minh xa đối ám xa:</b> xe Đỏ là xe sáng, xe Đen là xe tối. Trong thực chiến, khác biệt này vô cùng lớn.',
+            '<b>Xe Đen khó ra:</b> ở góc cũ nó còn có thể Xe 9 bình 8 để đổi; bây giờ lùi về vừa khó chấp nhận về tâm lý, vừa bị Binh 3 tiến 1.',
+          ]],
+          ['p', 'Thêm nữa, mã lộ 7 của Đen cũng không nhảy ra được: nhảy ra thì xe Đỏ xuống đáy chiếu tướng. Theo thầy Triệu, nếu trước đó Đen bổ sĩ bên kia (Sĩ 4 tiến 5) thì có lẽ còn khá hơn.'],
+          ['key', 'Có khi chỉ vì bên ta xe sáng, bên địch xe tối mà thắng thua được định đoạt.'],
+          ['src', 'Video 11:21–13:57.'],
+          ['artslot'],
+        ] },
+
+      { nav: 'Xe giữ hàng binh', title: 'Xe 2 tiến 1: vị trí không tốt thì sớm muộn sẽ có chuyện',
+        board: { type: 'line', pre: FULL, moves: X21, startCap: 'Thế cờ cuối phần trước. Đến lượt Đen.',
+          stages: [
+            { from: 0, ov: [ring(3, 4), ring(2, 6)] },
+            { from: 1, ov: [ring(2, 6, true)] },
+            { from: 2, ov: [{ t: 'band', x0: 0, x1: 8, y0: 6, y1: 6 }, ring(2, 6, true)] },
+            { from: 4, ov: [ring(6, 4)] },
+            { from: 6, ov: [arrow([2, 8], [2, 6.6], true), ring(2, 6, true)] },
+            { from: 7, ov: [ring(2, 2)] },
+            { from: 9, ov: [ring(2, 6, true)] },
+            { from: 10, ov: [arrow([7, 6], [2.6, 6], true)] },
+            { from: 11, ov: [ring(2, 5), ring(2, 6, true)] },
+            { from: 13, ov: [ring(5, 4)] },
+            { from: 14, ov: [ring(2, 5), ring(2, 6, true)] },
+            { from: 15, ov: [ring(6, 6), ring(5, 4)] },
+            { from: 16, ov: [arrow([7, 0], [4.6, 0], true)] },
+            { from: 18, ov: [arrow([5, 7], [5, 0.6]), ring(5, 0)] },
+            { from: 20, ov: [ring(5, 4), ring(6, 6, true), ring(6, 4, true)] },
+          ] },
+        body: [
+          ['p', 'Nhiều người khi phân tích hay nói: cờ tôi vị trí không tốt, nhưng vị trí không tốt thì đã sao, cũng chưa xảy ra chuyện gì lớn. Đoạn này cho thấy vì sao vị trí không tốt luôn sinh ra vấn đề.'],
+          ['moves'],
+          ['p', 'Trước đây mã nhảy vào ăn binh thì không sao: nó lúc nào cũng quay về được, lại có Pháo 4 bình 3 yểm trợ. Nhưng vì hình cờ của Đen đang xấu, lần này mã vào rồi không ra được nữa.'],
+          ['h', 'Xe chiếm hàng binh của mình'],
+          ['p', 'Xe quá hà chiếm hàng tốt đối phương, hay xe tuần hà công thủ kiêm bị, thì trường hợp nào cũng hợp. Xe đứng ở hàng binh của mình thì ít gặp hơn ở các khai cuộc khác, nhưng trong cờ tán thủ lại vô cùng thường gặp: nó tăng hẳn lực phòng thủ, và xe đối phương không còn chiếm được hàng binh của ta.'],
+          ['key', 'Cờ tán thủ vững chắc, nên hai bên chú trọng vá lỗi của mình, làm cho hình trận thật tốt, rồi xem đối phương hở ở đâu mà thâm nhập từ từ. Nhìn thì không có vấn đề gì, đi vài bước là xảy ra chuyện.'],
+          ['src', 'Video 13:57–18:06. Ba nước cuối (sĩ lùi, xe ăn sĩ, xe ăn mã) dựng lại từ khung hình 17:50–17:55 vì bàn cờ đi rất nhanh.'],
+        ] },
+
+      { nav: 'Mã không đường về', title: 'Vì sao mã không quay về được',
+        board: { type: 'chips', art: 'fogwarning', items: [
+          { name: 'Mã 3 thoái 4', pre: FULL.concat(X21.slice(0, 6)), moves: [
+              [2, 6, 3, 4, 'Mã lùi về.'],
+              [2, 7, 1, 5, 'Mã 7 tiến 8: pháo lộ 7 mở ra đánh tượng đáy, mã lại bắt mã.'],
+              [3, 2, 2, 2, 'Pháo sang che tượng.'],
+              [1, 5, 3, 4, 'Mã ăn mã.'],
+              [2, 2, 2, 8, 'Pháo Đen ăn pháo.'],
+              [7, 6, 7, 8, 'Xe 2 thoái 2: quân pháo bị bắt chết.'],
+            ], ov: [ring(2, 8, true), arrow([7, 8], [2.6, 8], true), ring(3, 4)],
+            say: '<em>Mã 3 thoái 4.</em> Đỏ Mã 7 tiến 8, vừa mở pháo đánh tượng đáy vừa bắt mã. Đen Pháo 4 bình 3 che thì Đỏ ăn mã; pháo Đen ăn pháo xong bị Xe 2 thoái 2 bắt chết. Nếu mã lại nhảy vào thì Mã 8 tiến 6 cũng bắt chết mã.' },
+          { name: 'Mã 3 thoái 2', pre: FULL.concat(X21.slice(0, 6)), moves: [
+              [2, 6, 1, 4, 'Mã lùi sang phía biên.'],
+              [2, 7, 3, 5, 'Mã 7 tiến 6: lý lẽ tương tự.'],
+            ], ov: [ring(1, 4, true), arrow([2, 8], [2, 0.6], true), ring(3, 5)],
+            say: '<em>Mã 3 thoái 2.</em> Cũng vậy: Mã 7 tiến 6, pháo đánh tượng đáy và mã bắt mã cùng lúc.' },
+        ] },
+        body: [
+          ['p', 'Sau Pháo 3 bình 7, mã Đen bị đánh. Con binh 3 vừa hiến là mồi: tượng Đen bay lên ăn nó thì tượng đáy lộ 3 không còn được giữ, và đường lui của mã thành ra có vấn đề.'],
+          ['chips'],
+          ['say'],
+          ['key', 'Không về được, Đen chỉ còn Pháo 4 bình 3 giữ mã. Lúc đó mới thấy nước Xe 2 tiến 1 trông vô hại đã nhắm sẵn vào con mã này.'],
+          ['src', 'Video 15:56–16:53.'],
+          ['artslot'],
+        ] },
+
+      { nav: 'Đừng vì bẫy', title: 'Đừng vì bẫy mà đi bẫy',
+        board: { type: 'chips', art: 'hunters', items: [
+          { name: 'Nước phải đi, kèm bẫy', pre: FULL.concat(X21.slice(0, 1)), moves: X21.slice(1, 2), ov: [{ t: 'band', x0: 0, x1: 8, y0: 6, y1: 6 }, ring(7, 6)],
+            say: '<em>Xe 2 tiến 1 trong bài.</em> Nước này có giăng bẫy, nhưng bản thân nó là nước phải đi: xe chuyển từ một hàng kém sang hàng binh, một vị trí rất quan trọng. Đen không trúng bẫy thì Đỏ cũng chẳng mất gì.' },
+          { name: 'Lùi xe chỉ để bẫy', fen: '..bak..../....a..../...cb.n.r/p...p..R./..p.....p/......P../P.n.P...P/..N.BC.../......C../..BAKA...',
+            moves: [[7, 3, 7, 6, 'Rút xe về hàng binh, chỉ mong nước sau Binh 3 tiến 1 lừa được mã Đen.']], ov: [arrow([7, 3.4], [7, 5.6], true), ring(7, 6, true)],
+            say: '<em>Một kịch bản giả định.</em> Xe Đỏ đang đứng tốt ở hàng tốt của Đen, Đen vừa lên tốt biên. Nếu Đỏ rút xe về chỉ để bẫy thì giá trị của xe không tăng lên chút nào. Đen phòng đơn giản một nước là xong.' },
+        ] },
+        body: [
+          ['p', 'Loại cờ có bẫy được nhiều người chơi bàn tán, dùng thấy rất đã. Nhưng thầy Triệu nhắc: tuyệt đối đừng vì bẫy mà đi bẫy.'],
+          ['chips'],
+          ['say'],
+          ['p', 'Nghĩ một chiều, luôn cho rằng đối phương sẽ phạm lỗi, là sai lầm người mới học hay mắc. Muốn tiến tới hàng ngũ cao thủ thì cố đừng đi những nước như vậy.'],
+          ['key', 'Lý tưởng nhất: đi một nước bài bản, chính đáng, rồi mới đính kèm cạm bẫy vào đó.'],
+          ['p', 'Về trực xe còn vài điểm đáng nói, thầy để dành sang bài sau, khi bàn về hoành xe trong cờ tán thủ.'],
+          ['src', 'Video 18:06–21:59. Thế giả định lấy theo khung hình ở 20:48.'],
+          ['artslot'],
+        ] },
+
+      { type: 'quiz', nav: 'Tự kiểm', title: 'Tự kiểm',
+        openTitle: 'Những câu đáng ngẫm',
+        openq: [
+          'Ở thế sau Xe 1 bình 2, vì sao Pháo 8 bình 9, vốn là nước nhường lộ, lại tốt hơn Xe 9 bình 8?',
+          'Con mã Đỏ đi bốn nước để đổi một quân pháo mới đi một nước. Đếm nước thì lỗ, vậy Đỏ lãi ở đâu?',
+          'Trong ván của bạn, có lần nào bạn thấy “vị trí không tốt nhưng chưa sao”, rồi vài nước sau thì có chuyện?',
+          'Làm sao phân biệt một nước phải đi có kèm bẫy với một nước đi chỉ vì bẫy?',
+        ],
+        goals: [
+          'Biết ba cách tìm đường cho xe phải trong Phi tượng đối Sĩ giác pháo và vì sao Mã 3 tiến 4 được ưa chuộng.',
+          'Nhìn một cặp xe pháo trên lộ 2 hoặc lộ 8 và nhận ra bên nào đang phong toả, bên nào đang bị kiềm chế.',
+          'Hiểu giá trị của xe sáng so với xe tối, và của quân xe giữ hàng binh trong cờ tán thủ.',
+        ],
+        mcq: [
+          { q: 'Vì sao Pháo 2 bình 1 để ra xe phải bị coi là hiệu suất không cao?', a: ['Vì pháo biên dễ bị xe Đen ăn', 'Vì Đen đã nhảy Mã 8 tiến 7, pháo biên không đánh được tốt biên', 'Vì Đỏ mất quyền bổ sĩ'], ok: 1 },
+          { q: 'Ý đồ của Pháo 8 thoái 1 là gì?', a: ['Điều pháo sang cánh phải, vì cánh trái hai bên đều vững, ít không gian', 'Giữ tượng đáy', 'Chuẩn bị đổi xe ở lộ 8'], ok: 0 },
+          { q: 'Sau Pháo 2 bình 4, nếu Đen đi ngay Xe 9 bình 8 thì Đỏ đáp thế nào?', a: ['Xe 1 bình 2 đổi xe', 'Mã 4 tiến 3 ăn tốt', 'Pháo 8 bình 2 đánh xe, sau đó pháo ăn xe chiếu tướng'], ok: 2, why: 'Hai xe Đen bị bắt cùng lúc; Đỏ được xe đổi pháo.' },
+          { q: 'Sau Xe 2 tiến 2 ăn pháo, vì sao Đen không ăn lại xe?', a: ['Vì xe Đen bị ghim', 'Vì mã chiếu ngọa tào rồi Pháo 3 bình 4 là tuyệt sát', 'Vì Đen sẽ mất tượng'], ok: 1 },
+          { q: 'Điều nào KHÔNG nằm trong ba lý do Đỏ ưu thế sau cuộc trao đổi?', a: ['Đỏ hơn một quân', 'Đỏ đã phản phong toả thành công', 'Xe Đỏ sáng, xe Đen tối và khó ra'], ok: 0, why: 'Quân số ngang nhau. Ưu thế của Đỏ là về tranh tiên.' },
+          { q: 'Vì sao xe đứng ở hàng binh của mình lại hay gặp trong cờ tán thủ?', a: ['Vì từ đó xe chiếu tướng nhanh hơn', 'Vì luật cờ tán thủ yêu cầu', 'Vì nó tăng lực phòng thủ và không cho xe đối phương chiếm hàng binh'], ok: 2 },
+          { q: '“Đừng vì bẫy mà đi bẫy” nghĩa là gì?', a: ['Không bao giờ được giăng bẫy', 'Nước đi trước hết phải có giá trị tự thân; bẫy chỉ là thứ đính kèm', 'Chỉ giăng bẫy khi đang kém thế'], ok: 1 },
+        ] },
+    ],
+  };
+})(typeof window !== 'undefined' ? window : globalThis);

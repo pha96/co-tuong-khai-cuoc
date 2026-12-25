@@ -1,0 +1,1 @@
+document.querySelectorAll('section.active .ctrl button[title="Tới thế cờ cuối"]').forEach(b=>b.click());document.querySelectorAll('section.active .textcol').forEach(c=>{c.scrollTop=c.scrollHeight});

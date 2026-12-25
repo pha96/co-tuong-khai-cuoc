@@ -1,0 +1,268 @@
+[0:00] Đơn pháo phong xa
+[0:02] Đơn pháo phong xa
+[0:04] Đơn pháo phong xa
+[0:06] Chào các bạn kỳ hiểu, bài giảng trước chúng ta đã nói về đơn pháo phong xa, phải nói rằng, đơn pháo phong xa là một trạng thái thông thường trong thực chiến.
+[0:16] Gần như có thể thấy ở khắp nơi.
+[0:18] Vậy bài giảng này, chúng ta hãy nói về, song pháo phong xa lại là một tình huống như thế nào?
+[0:24] Trước hết xin nói rõ, trong thực chiến, tình huống song pháo phong sa tương đối ít gặp
+[0:29] Vậy tại sao?
+[0:33] Đây là vấn đề chúng ta sẽ nói rõ trong bài giảng này
+[0:36] Chúng ta hãy tiếp nối bài giảng trước, chúng ta cũng đã để lại một chút bí mật, đó là sau khi thúc binh, nhảy mã, bay tượng, tôi cũng đã nói
+[0:46] Ngoài biến pháo 8 tấn 2 và mã 3 thoái 1, đó thực ra còn một biến hóa khác, phổ biến hơn và cũng kinh điển hơn
+[0:53] Tất nhiên, tại sao tôi lại để đến bài giảng này, là vì biến hóa này sẽ hình thành thế trận song pháo phong sa
+[0:59] Nước cờ đó là gì? Chính là pháo 8 tấn 7 đánh mã
+[1:05] Trước hết chúng ta vẫn phải đánh giá nước cờ pháo 8 đánh mã này
+[1:09] Thực ra khi tôi chuẩn bị khóa học, khi nói về một loại thủ đoạn nào đó, tôi rất thận trọng, bởi vì sợ sẽ gây hiểu lầm cho mọi người
+[1:18] Ví dụ như nước pháo 8 đánh mã này là điều đặc biệt đáng để mọi người chú ý
+[1:23] Mọi người phải hiểu, nhiều thủ đoạn chỉ xuất hiện trong những tình huống cụ thể
+[1:27] Chúng ta không thể coi nó là chiến thuật thông thường
+[1:31] Điều này nghĩa là sao?
+[1:33] Ví dụ như E0 thành kế của gia các lượng
+[1:35] Trong tình huống cụ thể sử dụng sẽ có chút kỳ diệu
+[1:38] Nhưng nếu chúng ta coi E0 thành kế là chiến thuật thông thường
+[1:45] Thì có thể hình dung được kết quả chắc chắn sẽ thua rất thảm
+[1:48] Loại pháo đánh mã này có chút giống với chiến lược ở không thành kế
+[1:52] Trong một số tình huống cụ thể dùng một chút, hình như còn có thể tạo ra bất ngờ, nhưng nếu thường xuyên đánh như vậy, thì chắc chắn không được
+[2:03] Tại sao? Bởi vì ở giai đoạn khai cuộc, pháo đổi mã có một vài vấn đề
+[2:08] Thứ nhất, pháo tương đối linh hoạt
+[2:11] Đặc biệt là ở giai đoạn khai cuộc, tác dụng mà nó có thể phát huy tương đối lớn, còn ở giai đoạn khai cuộc, con mã này thường phải tốn rất nhiều công sức để triển khai nó
+[2:20] Vì vậy xét về mặt hiệu suất, pháo đổi mã không hợp lý lắm
+[2:24] Điểm thứ hai quan trọng hơn
+[2:27] Đỏ ở đây pháo đánh mã tương đương với việc để đen trực tiếp đưa xe này ra
+[2:32] Vì đỏ pháo đánh mã, đặc biệt là ở giai đoạn khai cuộc là không hợp thời
+[2:38] Vậy tại sao lúc này đỏ lại đánh?
+[2:42] Biến hóa này lẽ nào thực sự có người đi?
+[2:44] Trên thực tế, biến hóa này không chỉ có người đi, mà còn vô cùng kinh điển và cổ xưa
+[2:50] Các kỳ hữu có kinh nghiệm lâu năm về cờ tướng
+[2:54] Nên biết rằng năm 1960 đã xảy ra một trận chiến kinh điển
+[2:59] Đó là Dương Quang Lân Tiên thua hồ vinh hoa
+[3:02] Ván cờ này phải nói là, gần như là một ván đấu mà mỗi kỳ thủ chúng ta đều phải học
+[3:08] Ván cờ đó là lúc thầy hồ 15 tuổi xuất hiện một cách ngoạn mục
+[3:11] Ván cờ đó được coi là kinh điển
+[3:13] Chúng ta hãy ghi nhớ ván cờ này rồi xem tiếp
+[3:16] Nước đánh mã chúng ta đã nói có ngàn vạn điều không tốt
+[3:21] Tại sao đỏ lại vẫn đánh
+[3:23] Thực ra mục đích chính là có một nước xe 9 bình 8
+[3:26] Để kiềm chế cặp xe pháo này của đen
+[3:28] Về cặp xe pháo này có một kiến thức cơ bản
+[3:31] Đó là bên có xe pháo chắc chắn phải phong tỏa qua
+[3:35] Không thể để đỏ ép qua như vậy
+[3:37] Ép qua có khả năng pháo này sau này sẽ bị ăn mất
+[3:40] Tất nhiên cũng không phải nói pháo này ép qua sẽ không bị ăn mất
+[3:43] Chỉ có điều sau khi ép qua, sát suất bị ăn sẽ nhỏ hơn rất nhiều
+[3:47] Được rồi, sau khi pháo này ép qua phong tỏa xe
+[3:51] Đã hình thành chủ đề của bài giảng này, gọi là song pháo phong xa
+[3:54] Sau khi pháo này của đen phong tỏa qua, đỏ lại nên đối phó như thế nào?
+[4:00] Ở đây tất nhiên biến hóa tương đối nhiều
+[4:02] Chúng ta hãy xem trước ván cờ kinh điển kia
+[4:05] Thầy Dương đã đi một nước mã 7 tấn 6
+[4:08] Nước mã 7 tấn 6 này phải nói vẫn là một nước cờ rất chuẩn bài
+[4:13] Đối phó với sự phong tỏa của đối phương
+[4:16] Điều đầu tiên chắc chắn là nhảy mã, phải không?
+[4:20] Bài giảng trước chúng ta cũng đã đề cập, lúc này nhảy cũng là một cách đi phù hợp với kỳ lý
+[4:25] Nhưng đen lại đã có sự chuẩn bị công phu
+[4:30] Có thể nói đỏ đã trúng một phi đao nhỏ của đen, vậy cụ thể như thế nào?
+[4:34] Lúc này đen đã sỉ 6 tấn 5
+[4:36] Đối với huy hiếp này của anh
+[4:38] Tôi mặc kệ
+[4:39] Đây là một thanh phi đao mà đen đã chuẩn bị công phu
+[4:42] Lúc này
+[4:43] Đỏ đã chọn binh 7 tấn 1
+[4:44] Nước này cũng là không thể nhượng bộ
+[4:46] Nếu không tấn lên
+[4:48] Luôn cảm thấy không hợp lý
+[4:50] Phải không?
+[4:51] Mã này đã nhảy lên rồi
+[4:52] Trong tình huống bình thường
+[4:53] Tấn binh này đều là nước tiên
+[4:55] Nhưng trong cuộc diện hiện tại lại có một chút vấn đề
+[4:59] Nước cờ tiếp theo của đen
+[5:00] Vô cùng hiểm ác
+[5:02] Đó là xe 2 tấn 5
+[5:03] để đối phó với tuần hà mã này.
+[5:06] Rồi chiến thuật đã về, nước xe 2 tấn 5 là tương đối phổ biến.
+[5:10] Tất nhiên chiến thuật này, nó có một rủi ro nhất định,
+[5:13] bởi vì rất rõ ràng, nó là một chiến thuật thí quân.
+[5:16] Khi bị xe đuổi bắt, đó chắc chắn mã 6 thoái 8 ăn pháo, phải không?
+[5:20] Vì vậy mục đích của nước đuổi mã này, là S anh phải bắt pháo, quay lại.
+[5:24] Vậy vấn đề là, đen tự nhiên, tại sao nhất định phải thí pháo này?
+[5:28] Chắc chắn là có nguyên nhân.
+[5:29] Sau khi thí pháo, đen liền theo đó một nước pháo 7 bình 5, ở đây không thể không nói, mỗi một bước đi của đen, nó đều có sự liên kết
+[5:39] Vì vậy nếu mọi người xem lại
+[5:42] Khi đỏ mã 7 tấn 6, chúng ta nói đen mặc kệ, nhưng họ mặc kệ, chắc chắn là có nguyên nhân
+[5:49] Nước bổ sỉ này trước đó của họ, thực ra là để pháo đánh tốt giữa này, bởi vì nếu không lên sỉ, đèn không thể đánh tốt giữa này. Điều này chúng ta nhất định phải chú ý hiểu rõ, vì sau này sẽ xuất hiện rất nhiều cuộc diện như vậy.
+[6:02] Đó là vì đỏ, có pháo đánh tốt phản chiếu, anh chỉ cần lên sỉ, đỏ bên này ăn ăn xe, đèn mã bắt xe, đỏ mã ăn pháo. Chiến thuật này tất nhiên chúng ta cũng đã đề cập ở bài giảng trước, lần này xin củng cố lại. Vì vậy, việc việc đen bổ sỉ lúc này, chính là để pháo đánh binh.
+[6:19] Sau khi bình pháo chiếu, đỏ sỉ 6 tấn 5, đen đánh xe, đỏ thoái mã bắt lại xe, bên này đổi xe, có nghĩa là, đen tương đương với việc chủ động chiếm được lợi thế của một hoa sa, đồng thời, bên này đã đánh được một trung binh, đi đến đây, trong thực chiến đen đã chọn mã 7 tấn 6.
+[6:36] Nước này, sau này chúng ta phân tích lại, cho rằng còn có một cách đi đơn giản hơn, đó là trực tiếp pháo 5 bình 9 đánh binh biên
+[6:43] Cách đi này, có lẽ thỏa đáng hơn một chút, pháo đánh binh, đồng thời huy hiếp mã bên này, vì vậy đỏ chắc chắn sẽ tấn binh
+[6:50] Đen tiếp tục cười, ăn luôn, sau khi tốt, liền theo đó lại có một tốt 7 tấn 1, bên này lại huy hiếp mã này của đỏ
+[6:57] Vì vậy đỏ bên này xe mã bị kiềm chế, vẫn rất khó chịu
+[7:00] May mắn là, bây giờ còn có một nước xe 8 tấn 1, sau xe 8 tấn 1, anh tất nhiên không thể xuống tốt nữa. Nếu xuống tốt đỏ bây giờ mã 8 thoái 6, là có nước đổi quân rồi, đen bên này, cũng không thể làm gì hơn, vì vậy đen ở đây sẽ đi một nước pháo 9 bình 3, để cản mã lại.
+[7:18] Sau khi cản mã, mã này không về được nữa, xe mã này của đỏ nhất thời, nó không thể làm gì được, sau khi ép mã, đỏ nếu thuốc binh 7 ăn tốt, đèn mã 7 tấn 6, nước sau, có thủ đoạn mã 6 tấn 4, để ăn mã này, tóm lại, thế cờ này đi đến đây, đèn hơn tốt, còn đỏ, quân lực hoàn toàn rút lui, đặc biệt là bên cánh trái, xe mã ở lộ 8, còn đang bị phong tỏa, lúc nào cũng có nguy cơ bị truy sát, vì vậy phần khai cuộc của đỏ, là thất bại, được rồi, biến hóa này.
+[7:48] Giới thiệu đơn giản với mọi người đến đây
+[7:50] Về ván thực chiến kinh điển này
+[7:51] Chúng tôi cũng đã đặt ở bên dưới video
+[7:54] Đề nghị mọi người nhất định phải xem
+[7:56] Vô cùng kinh điển
+[7:57] Được rồi, nếu như đỏ chỉ có thể mã 7 tấn 6
+[8:00] Thì biến hóa này khả năng cao
+[8:02] Là sẽ không thể hình thành
+[8:04] Bởi vì chúng ta vừa nói lập đi lập lại
+[8:07] Loại cờ pháo 8 tấn 7 đánh mã đối phương
+[8:09] Nếu không phải trong tình huống cụ thể
+[8:11] Nói chung, sẽ bị cho là không biết chơi cờ
+[8:14] Đây là một cách đi thiệt hại rất lớn
+[8:17] Nhưng kỳ thủ chuyên nghiệp đi như vậy, chắc chắn có lý do.
+[8:21] Ờ, chúng ta thấy thầy Dương lúc đó sau khi đánh xong.
+[8:24] Là mã 7 tấn 6.
+[8:26] Nhưng rất đáng tiếc.
+[8:28] Nước mã 7 tấn 6 này đã bị phá giải.
+[8:30] À, nói cách khác, nếu đỏ không có ý tưởng tốt hơn, thì biến hóa này về cơ bản là không hiệu quả.
+[8:36] May mắn là, về sau, người ta lại tìm ra một hướng đi, dường như có thể thu được lợi ích to lớn.
+[8:42] Đó chính là xe 2 tấn 1.
+[8:44] Được rồi, nước xe 2 tấn 1 này, chúng ta phải thưởng thức kỹ một chút
+[8:49] Bởi vì, trong thế trận song pháo phong xa, nâng hoành xa là một thủ đoạn rất phổ biến
+[8:55] Nước cờ này thường có 2 mục đích
+[8:59] Mục đích thứ nhất, 2 pháo này của anh, đã phong tỏa xe này của tôi, nhưng xe này của tôi cũng phải phát huy tác dụng
+[9:06] Vì vậy, việc nâng hoành xa, tương đương với, tôi cũng không cần trực xa nữa, tôi muốn đổi thành một hoành xa, tương lai chiếm lộ trong, v.v.
+[9:14] Tôi vẫn ra đây, lộ 6 hoặc lộ 4, tác chiến với anh, đây là một tư duy tương đối phổ biến.
+[9:20] Thứ 2, chính là mục đích chính của nước pháo đánh mã của đỏ lúc nãy.
+[9:24] Sau khi pháo đánh mã, lợi ích duy nhất của nó là gì?
+[9:27] Là có thể kiềm chế xe pháo của anh, xe này của anh, không có căng, không có căng, đỏ đã có cơ hội.
+[9:34] Giả sử, bây giờ nếu như đen bổ một sỉ, đỏ có thể đi xe 2 bình 8.
+[9:39] Một khi đuổi bắt, đèn sẽ mất quân, đèn nếu như pháo đánh xe, đỏ sẽ ăn xe, phải không?
+[9:48] Pháo này không có chỗ nào để chạy, nó chỉ có một đường là pháo 2 bình 1
+[9:52] Một khi đi pháo 2 bình 1, đỏ thoái xe bắt một nước, vì mã này, đã giữ điểm này rồi
+[9:57] Vì vậy một khi bắt, pháo này của đèn vô phương cứu chữa
+[10:03] Vì vậy chiến thuật này, trong thực chiến là rất phổ biến và hiệu quả
+[10:07] Tất nhiên, ở đây chúng ta cũng không thể không nói, sau khi đỏ xe 2 bình 8 bắt quân, đèn trong các giải đấu, lại còn xuất hiện nước pháo 2 bình 7 đánh binh
+[10:16] Tương đương với việc đã thí xe này
+[10:22] Tất nhiên thủ pháp thí xe này, được cho là rủi ro quá lớn, về biến hóa này, tôi cũng đã tìm cho mọi người một ván, một ván đấu tương đối đặc sắc
+[10:30] Mọi người có thể tham khảo
+[10:32] Nhưng kết luận tổng thể
+[10:34] Cho rằng dù sao cũng là thí một xe, vẫn là áp lực có chút lớn.
+[10:39] Được rồi, quay lại tình huống sau khi đỏ xe 2 tấn 1, mắt thấy nước sau dọa xe 2 bình 8, đèn chắc chắn vẫn phải đối phó một chút.
+[10:46] Cách giải quyết, đại khái có 2, chúng ta hãy nói về cách thứ nhất trước, đó là xe 8 tấn 5.
+[10:52] Tư duy tổng thể này, về cơ bản cũng là nhất quán, dựa vào cặp xe pháo bên này, tự lực cánh sinh, e rằng khó khăn.
+[10:59] Dù sao đỏ bây giờ tiếp theo, hai xe qua đây vây bắt, cách duy nhất là phải điều động quân lực cánh trái, qua đây chi viện một chút. Điều đầu tiên, chính là nước xe 8 tấn năm này, nước cờ này, phải nói vẫn là một cách đi rất có chủ đích. Nước sau, tôi ngay lập tức xe 8 bình 3 ăn binh, vô cùng lợi hại, lúc này, sông pháo của đen đều đã qua sông.
+[11:19] Đỏ nếu như, bình 3 tấn một cản lại, nước này là vô hiệu, bởi vì đen sẽ bình xe ăn ngay, đỏ tuy nói có thể ăn pháo, bởi vì bên này nó không có căng, nhưng đen đơn giản đổi quân xong, chúng ta sẽ phát hiện, thế cờ này của đỏ là cực kỳ thua thiệt.
+[11:34] Một mặt, bình 3 này là cho không, sự kiềm chế bên này, cũng đã được giải trừ.
+[11:40] Mặt khác, xe này của đen tấn công qua, phối hợp của cặp xe pháo này, ở cánh phải của đỏ, đã hình thành huy hiếp to lớn.
+[11:49] Vì vậy, Đỏ chắc chắn không thể chấp nhận, nhưng anh nếu không thể cản lại, cứ trơ mắt nhìn họ tấn công qua, dường như cũng không thỏa đáng lắm. Vậy Đỏ làm thế nào? Đỏ có nước cờ hay? Nước cờ gì? Đỏ đi trước một nước mã bậy thoái chính, bắt pháo. Nước cờ này vô cùng khéo léo. Một đuổi pháo. Pháo này của Đen chắc chắn phải chạy, phải không? Nói một cách bình thường, là phải tấn một. Sau khi tấn một, Đỏ lại đi một nước binh ba tấn một. Một khi xông lên, là lợi hại rồi.
+[12:17] Lúc này, đen cũng chỉ có thể ăn, nếu không, anh mà lùi, người ta lại ăn qua, không có tác dụng gì. Đỏ ăn pháo, đen ăn mã, lúc này đỏ, tiếp tục đi một nước mã 9 tấn 8. Sau khi đổi như vậy, đã hình thành một cuộc diện mới, đỏ thông qua việc thí binh ba, đã giải trừ được sự phong tỏa ở cánh phải.
+[12:37] Tiếp theo, vấn đề xe pháo của đen bị kiềm chế, vẫn chưa được giải quyết.
+[12:41] Tức là, đỏ trong tương lai, lúc nào cũng còn có thể tồn tại, thủ đoạn xong xe qua đây, bắt pháo của anh
+[12:48] Đen muốn xử lý vấn đề này, dường như cũng không dễ dàng như vậy
+[12:53] Đi đến đây, đen sẽ tương đối lép vế
+[12:56] Về biến hóa này, tôi cũng đã chọn cho mọi người một ván thực chiến tương đối thú vị, để mọi người xem
+[13:05] Được rồi, nói đến đây, chúng ta lại phải xem rồi, đỏ xe 2 tấn 1, hình như rất lợi hại
+[13:11] Phải không? Vậy đen làm thế nào?
+[13:14] Vậy có phải nói là, biến hóa pháo 8 tấn 7 này của đỏ, trong tình hình hiện tại, đen vẫn tương đối đau đầu không?
+[13:21] Bởi vì pháo này của anh hình như không chạy được.
+[13:24] À, may mắn là, đen, lại tìm ra một cách tương đối tốt.
+[13:28] Cách này, được coi là một thủ pháp kinh điển để giải trừ các mối đe dọa tương tự.
+[13:33] Thực ra cũng tương đối đơn giản.
+[13:35] Đó là xe 8 tấn 1, anh đi xe 2 tấn 1, tôi đi xe 8 tấn 1, anh muốn qua đây.
+[13:41] Tôi cũng qua đây, mỗi người một nước, đèn chắc chắn không thiệt, đỏ không chấp nhận được, vì nếu bây giờ, đèn pháo đánh xe, là nước tiên rồi, vì vậy nước cờ này, cũng tương đối vô vị, vì vậy đỏ không thể qua được, nếu không qua, tạm thời, uy hiếp của anh đối với đèn, cũng đã được hóa giải.
+[13:58] Trong thực chiến cũng đã từng xuất hiện một số thực chiến như thế này
+[14:02] Ví dụ như đỏ đi mã 7 tấn 6
+[14:05] Lúc này lại nhảy lên
+[14:07] Bởi vì lúc này lại nhảy
+[14:08] Đèn tất nhiên không thể bổ sĩ như thầy hồ được
+[14:11] Phải không?
+[14:11] Đỏ xe 2 tấn 1
+[14:12] Nó thông rồi
+[14:13] Đèn xe 8 tấn 1
+[14:15] Nước cờ này coi như đi vô ích
+[14:17] Nước bổ sĩ này đã chặn đường xe
+[14:19] Vì vậy mã 7 tấn 6 cũng là một cách đi tùy cơ ứng biến
+[14:24] Lúc này đen cũng có rất nhiều lựa chọn
+[14:27] Ví dụ như xe 2 tấn 1, v.v.
+[14:31] Nói chung, biến hóa này là một bàn cờ mà hai bên đều có thể chấp nhận
+[14:35] Tương đối mà nói, đen, dễ chấp nhận hơn một chút
+[14:40] Được rồi, chúng ta hãy quay lại
+[14:42] Đối với biến hóa này là một tổng kết nhỏ, đỏ pháo đánh mã
+[14:48] Biến hóa này vẫn phải nhấn mạnh lại một lần nữa
+[14:52] Đối với đa số kỳ hữu chúng ta, có thể không đi nước cờ này thì cố gắng không đi
+[14:57] Đi đến đây, đèn là song pháo phong sa
+[15:00] Quay lại câu hỏi chúng ta đã nêu lúc đầu
+[15:02] Tại sao trong thực chiến, chúng ta thấy sát suốt song pháo phong sa không nhiều
+[15:07] Bởi vì thế trận song pháo phong sa này
+[15:09] Nếu trong thực chiến hình thành, trong tình huống không có vấn đề gì
+[15:12] Bên bị ép, rất khó chấp nhận
+[15:14] Khai cuộc này của đỏ, sở dĩ lại chủ động chấp nhận
+[15:17] Tức là chủ động pháo đánh mã, là vì, đỏ thấy
+[15:21] Có thể xe 2 tấn 1, tương lai tùy thời cơ, tấn công pháo này của anh
+[15:26] Nếu có thể ăn được pháo này, thì tất nhiên, thủ đoạn pháo đánh mã, đều biến thành một thủ đoạn tốt
+[15:32] Nhưng chúng ta lại thấy, đèn vẫn có xe, vì vậy đó, ý đồ này cũng không dễ thực hiện
+[15:38] Tóm lại, trong biến hóa này, việc pháo đánh mã, và việc, bị đối phương song pháo phong xa, đều là những tình huống không có lợi
+[15:45] Vì vậy biến hóa này, về phía đỏ, chủ động lựa chọn cũng không nhiều
+[15:50] Được rồi, để giải thích rõ hơn lợi ích của song pháo phong xa, chúng ta vẫn phải xem thêm một khai cuộc kinh điển khác, tin rằng mọi người sẽ có sự hiểu biết sâu sắc hơn
+[16:00] Được rồi, biến hóa này, chính là biên mã ngũ thất pháo kinh điển, chúng ta trong lúc nói về nguyên tắc khai cuộc, thực ra đã nhấn mạnh ví dụ này
+[16:09] Tiếp theo, chúng ta sẽ nói sâu hơn một chút, bởi vì đen bây giờ
+[16:13] Đang đối mặt với lựa chọn, nhưng chúng ta cũng đã đề cập, đen bây giờ song xe song mã đều đã động, vậy tiếp theo
+[16:20] Phải động gì? Tất nhiên là phải động pháo, phải không?
+[16:24] Vậy theo tư duy của bài giảng trước, chắc chắn là phải pháo phong sa.
+[16:28] Vì vậy ở đây, đèn đại khái có 3 cách đi.
+[16:31] Chúng ta hãy xem cách cuối cùng trước.
+[16:33] Cách cuối cùng là pháo 2 tấn 2, tuần hạ pháo.
+[16:36] Biến hóa này là liên quan đến tuần hạ pháo.
+[16:39] Chúng ta khi nói về tuần hạ pháo sau này, sẽ lại thảo luận.
+[16:42] Chúng ta trọng điểm, sẽ nói về pháo 8 tấn 4 phong sa và pháo 2 tấn 4 phong sa.
+[16:49] Tóm lại, hai loại này, đèn bây giờ chắc chắn phải chọn một, phong tỏa qua, điều này là bắt buộc.
+[16:56] Được rồi, chúng ta hãy xem trước, nếu là pháo 2 tấn 4, đỏ phải làm thế nào?
+[17:00] Đỏ tất nhiên là xe này phải nâng lên, đúng không?
+[17:03] Dựa theo lý thuyết của chúng ta lúc nãy, đỏ không có khả năng đi nước cờ khác.
+[17:07] Ví dụ như anh lúc này thúc một binh biên, bị đèn hai pháo này toàn bộ ép qua, đã hình thành song pháo phong xa.
+[17:13] Sau khi song pháo phong xa, quân lực này của đỏ, mọi người đã thấy, quả thực, không dễ triển khai, xe này của anh không ra được, phải không? Và lúc này anh xe 2 tấn 1 không hợp lý lắm, người ta trực tiếp một nước công trung binh, xe này rất khó xử, vì vậy trong thực chiến, gần như không thể hình thành thế trận như vậy.
+[17:31] Cách đi bình thường của đỏ, tất nhiên là xe 2 tấn 4, đưa xe này lên trước, mục đích của việc nâng lên, mọi người cũng đã rõ ràng, chúng ta trước đây cũng đã nói lặp đi lặp lại, chính là chuẩn bị binh 9 tấn 1, mã 9 tấn 8, để tấn công pháo này của anh, giải trừ sự phong tỏa ở cánh này, đen đi đến đây, lựa chọn cũng rất nhiều, ví dụ như tôi đổi trước một chút, phải không?
+[17:54] Đỏ chạy một nước, đen đi một nước xe 8 tấn 1 để ứng phó, anh xong một nước, tôi xe 8 bình 2 qua, tóm lại, lộ này tôi vẫn phải phong tỏa anh, đây là một tư duy, được rồi, ngoài pháo 2 tấn 4, tất nhiên còn có cách đi pháo 8 tấn 4, cũng đáng để nói, nước pháo 8 tấn 4 này, dù sao cũng phong tỏa xe này, lúc này đỏ, có xe 8 tấn 4 và xe 8 tấn 6, hai lựa chọn, ở chỗ này, thường sẽ chọn xe 8 tấn 6, phổ biến hơn, lý do, cũng rất đơn giản.
+[18:24] Bởi vì tốt 3 này của đen, chưa tấn qua, vì vậy một khi ép qua, phối hợp với pháo lộ 7 tương lai tấn công vào, đối với mã lộ 3 này có huy hiếp to lớn, đen thường, sẽ tiếp tục đi đổi xe, đỏ ăn một nước, đen xe 8 tấn 2, giữ mã này trước.
+[18:39] Nói chung, đây cũng là một khai cuộc tương đối cân bằng, hai bên, cũng là mỗi bên được việc của mình, đen ở cánh này, đã ép được đỏ, đỏ ở cánh này, đã ép được đen, đây là trạng thái thông thường của khai cuộc.
+[18:51] Được rồi, nói đến đây, chúng ta hãy làm một tổng kết cuối cùng về song pháo phong xa
+[18:57] Điểm thứ nhất là, cố gắng đừng để bị đối phương song pháo phong xa
+[19:02] Ví như ván này, một pháo của đen đã ép qua, xe còn lại của anh vẫn phải nâng lên
+[19:08] Đây là điểm thứ nhất
+[19:09] Điểm thứ hai, sau khi song pháo phong xa, nếu xe pháo của đối phương không có căng
+[19:14] Chúng ta có thể thông qua việc à, nhảy mã để uy hiếp họ
+[19:17] Hoặc là, điều động một xe, chạy sang bên kia
+[19:20] À, để bắt họ, một thủ đoạn chiến thuật như vậy để giải trừ phong tỏa
+[19:25] Tư duy này, trong thực chiến, xuất hiện cũng tương đối nhiều
+[19:28] Và thường, cũng có thể thu được hiệu quả không tồi
+[19:31] Điểm thứ 3, chính là, nước pháo 8 tấn 7 đánh mã
+[19:35] Bởi vì loại cờ này, trừ khi bất đắc dĩ
+[19:38] Nếu không, cố gắng không đánh
+[19:40] Đối với đa số kỳ hữu mà nói
+[19:42] Thẳng thắng mà nói, nói chung cũng rất ít gặp tình huống không đánh không được
+[19:46] Vì vậy nói đơn giản, là không nên pháo 8 tấn 7 đánh mã
+[19:50] đi ra loại cờ này.
+[19:52] Được rồi, chúng ta đã dùng hai bài giảng
+[19:54] để nói về đơn pháo phong sa
+[19:56] và song pháo phong sa.
+[19:58] Cốt lõi của nó vẫn là nói về
+[20:00] một khái niệm phong tỏa và phản phong tỏa.
+[20:03] Cũng đã đề cập đến
+[20:04] đó khi giải trừ phong tỏa
+[20:05] còn có chiến lược nhảy mã tương lai tấn binh
+[20:08] để phản công.
+[20:09] Và cả việc điều động một xe ở một bên
+[20:11] sang bên kia để tham gia tấn công.
+[20:14] Một số tư duy như vậy.
+[20:16] Tất nhiên, loại pháo phong sa này
+[20:18] trong các giải đấu, trong thực chiến
+[20:19] Gần như là của các kỳ thủ chúng ta
+[20:21] Một thủ đoạn chiến thuật bắt buộc phải có
+[20:23] Cũng hy vọng mọi người có thể nắm vững thành thạo
+[20:27] Được rồi, hai bài giảng này
+[20:28] Chúng ta xin tạm dừng ở đây
+[20:30] Bài giảng tiếp theo
+[20:31] Chúng ta hãy xem
+[20:32] Ngoài pháo này, phong tỏa xe ra
+[20:34] Còn có những chiến lược phong tỏa xe nào khác không
+[20:37] Được rồi, bài giảng này
+[20:38] Xin tạm thời trao đổi với mọi người đến đây
+[20:41] Bài giảng tiếp theo chúng ta sẽ nói về
+[20:43] Sông pháo phong xa lại là một tình huống như thế nào
+[20:45] Nếu các bạn thấy video hay và bổ ích
+[20:47] Hãy ủng hộ cờ tướng 360 bằng cách like và theo dõi kênh nhé.
+[20:51] Xin cảm ơn và hẹn gặp lại các bạn ở bài giảng tiếp theo.
